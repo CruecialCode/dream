@@ -1,0 +1,4 @@
+interface:
+  display_name: "Judge"
+  short_description: "Find what sets exceptional work apart and test for it"
+  default_prompt: "Use $judge to study the best work of this kind and design an assessment that reveals what makes it exceptional."
