@@ -60,12 +60,12 @@ if (!reduce.matches && 'IntersectionObserver' in window) {
 const swap = document.querySelector('.swap')
 const insight = document.querySelector('#story-insight')
 function edit() {
-  const [coat, hall] = swap.children
+  const [coat, house] = swap.children
   coat.hidden = !coat.hidden
-  hall.hidden = !coat.hidden
-  swap.setAttribute('aria-label', coat.hidden ? 'Change the hall to my coat' : 'Change my coat to the hall')
+  house.hidden = !coat.hidden
+  swap.setAttribute('aria-label', coat.hidden ? 'Change the house to my coat' : 'Change my coat to the house')
   insight.children[0].hidden = coat.hidden
-  insight.children[1].hidden = hall.hidden
+  insight.children[1].hidden = house.hidden
 }
 swap.addEventListener('click', edit)
 document.querySelector('.swap-hint').addEventListener('click', edit)
@@ -96,7 +96,7 @@ const briefs = {
   own: '',
   recipe: 'I’m editing a cookbook for first time bakers. The ingredients list says “60 g chopped walnuts.” Which line should we print? Give me a test I could use on the next recipe too. Keep the answer under 150 words.\n\nA. Fold in the walnuts, reserving half for the topping.\n\nB. Set aside half the walnuts for the topping. Fold the rest into the batter.',
   photography: 'I’m choosing a cover for a story about the scale of a place. Compare the crops I attach. What tells you how big the place is? Identify the smallest edit that would lose that feeling. What change to the assignment would reverse your choice?',
-  writing: 'Read my short story twice. Which two words would you fight to keep? Replace them with an equally natural alternative. Show me what survives on a second reading and what disappears. Give me a test I can use on the next story.',
+  writing: 'Read my short story twice. Which two words would you fight to keep? Replace them with an equally natural alternative. Show me what survives on a second reading and what disappears. Give me a test I can use on the next story.\n\nAfter the funeral\n\nI rang Dad’s mobile to hear his voice. Somewhere in my coat, his phone started ringing.',
   queue: 'Two versions of our ticket scanner get the last person through the door at the same time. How should I judge which one serves the line better? Show me what to record, how to count the cost of a stall and a case where the outcome changes.',
   taste: 'I’ll show you a few things I picked, the alternatives and my reasons. What do I notice that another admirer might not? Make a prediction I can check against a choice I’ve kept back. Separate my taste from general craft.',
   code: 'I’m reviewing error messages for new programmers. Find a real case where two plausible fixes compile but only one preserves the intended behavior. Design a test that distinguishes a helpful message from a convincing shortcut.',
@@ -209,6 +209,7 @@ copyCommand.addEventListener('click', async () => {
 function followLink() {
   if (location.hash === '#privacy') document.querySelector('#privacy').open = true
   if (location.hash === '#recipe') openBrief('recipe')
+  if (location.hash === '#story') openBrief('writing')
 }
 addEventListener('hashchange', followLink)
 followLink()

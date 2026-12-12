@@ -2,9 +2,7 @@
 
 # Judge
 
-An AI agent can give almost anything a score out of ten. The interesting question is what a great editor, engineer or barista would catch that the score missed.
-
-**Judge** studies the best work in a field and turns what sets it apart into a test you can run on yours.
+**Judge** is an AI skill that studies the best work in a field and turns what sets it apart into a test you can run on yours. What would a great editor, engineer or barista catch that a score out of ten would miss?
 
 [Try the interactive examples](https://cruecialcode.github.io/judge/) · [Copy into any chat](https://cruecialcode.github.io/judge/#recipe) · [Read the skill](skills/judge/SKILL.md)
 
@@ -20,13 +18,19 @@ Here’s a whole story. It’s called *After the funeral*.
 
 > I rang Dad’s mobile to hear his voice. Somewhere in my coat, his phone started ringing.
 
-Move the phone to *the hall*. The sentence still reads well. The surprise survives.
+Move the phone to *the house*. The sentence still reads well. The surprise survives.
 
 **My coat. His phone.** His things have started changing hands. The pronouns haven’t caught up.
 
 When [Philip Hensher explained why Kelly Doran’s *FYI* won a prize for fiction in 25 words](https://www.bathspa.ac.uk/news-and-events/news/2017/novel-in-25-words-winner-announced/), he pointed to the glimpse of two lives in its last few words.
 
-That gave us a test for our story, and for the next one. **Read it again knowing the ending. Which detail still changes what you understand?**
+That gave us a test. **Read it again knowing the ending. Which detail still changes what you understand?**
+
+We gave a fresh agent the story and Judge. It picked the same two words and showed us something we’d missed.
+
+> And now, when I go back to the first sentence, I can picture the narrator already carrying both ends of the call.
+
+[Read the exchange](examples/story.md) · [Run it yourself](https://cruecialcode.github.io/judge/#story)
 
 ## Try a close call
 
