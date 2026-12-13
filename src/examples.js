@@ -115,7 +115,7 @@ const drafts = new Map()
 function refresh() {
   manual.hidden = true
   feedback.textContent = ''
-  $('#copy-brief span').textContent = brief.value.trim() ? 'Copy Dream and brief' : 'Copy Dream'
+  $('#copy-brief span').textContent = brief.value.trim() ? 'Copy Dream + brief' : 'Copy Dream'
 }
 function choose(key) {
   starter.value = key

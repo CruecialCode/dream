@@ -194,13 +194,13 @@
       </div>
       <div id="install" hidden>
         <h2>Get Dream</h2>
-        <p>Run this in your project folder. Choose the agents you use.</p>
+        <p>Run in your project folder and pick your agents.</p>
         <button class="command" id="command"><span class="visually-hidden">Copy</span><code>npx skills add CruecialCode/dream</code><svg class="ic"><use href="#copy"/></svg></button>
-        <p>Type <code>$dream</code> in Codex or <code>/dream</code> in Claude Code, then say what you’re working on.</p>
+        <p>Start with <code>$dream</code> in Codex or <code>/dream</code> in Claude Code.</p>
         <p class="resources"><a href="https://github.com/CruecialCode/dream/releases/latest/download/dream.zip">Download ZIP</a><a href="https://github.com/CruecialCode/dream/blob/main/skills/dream/SKILL.md">Read the skill <svg class="ic"><use href="#north"/></svg></a></p>
         <hr>
-        <p>Prefer to paste it into a chat?</p>
-        <button class="pill" data-brief="recipe">Try an example <svg class="ic"><use href="#arrow"/></svg></button>
+        <p>Want to try it in chat first?</p>
+        <button class="pill" data-brief="recipe">Try a sample <svg class="ic"><use href="#arrow"/></svg></button>
         <button class="line" data-brief="own">Use your work</button>
       </div>
       <div id="try" hidden>
@@ -208,24 +208,24 @@
         <label for="starter">Pick a starting point</label>
         <select id="starter">
           <option value="own">Your own work</option>
-          <option value="recipe">Cookbook · Which recipe is easier?</option>
-          <option value="story">Fiction · Two words worth keeping</option>
-          <option value="writing">Fiction · Compare two versions</option>
+          <option value="recipe">Baking · Which step first?</option>
+          <option value="story">Fiction · After the funeral</option>
+          <option value="writing">Fiction · Compare endings</option>
           <option value="queue">Systems · Time in line</option>
-          <option value="photography">Photography · The crop</option>
+          <option value="photography">Photo · The crop</option>
           <option value="taste">Taste · Predict a favorite</option>
-          <option value="code">Code · A fix that compiles</option>
+          <option value="code">Code · Both fixes compile</option>
           <option value="coffee">Coffee · The blind tasting</option>
         </select>
         <textarea id="brief" aria-label="Your brief" rows="6" placeholder="What are you making? Who’s it for?"></textarea>
         <p id="frames" class="fine" hidden><button class="policy" id="save-frames">Save both frames</button> and attach them to your chat.</p>
         <details>
-          <summary>See the skill included with your brief</summary>
+          <summary>Read the included skill</summary>
           <pre id="instructions"></pre>
         </details>
         <p class="fine">Your writing stays in this tab. <button class="policy" data-open="privacy">Privacy</button></p>
         <button class="pill" id="copy-brief" disabled><span>Copy Dream</span><svg class="ic"><use href="#copy"/></svg></button>
-        <button class="line" data-open="install">Install instead</button>
+        <button class="line" data-open="install">Install</button>
       </div>
       <div id="privacy" hidden>
         <h2>What stays here?</h2>

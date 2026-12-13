@@ -238,6 +238,7 @@ dialog::backdrop { background: #040713a6; backdrop-filter: blur(16px) }
   background: #070d19;
   padding: 1em;
 }
+.panel .command, select { min-height: 44px }
 .panel .command { justify-content: space-between; padding: 1rem .9rem; gap: .25rem; font-size: clamp(.71rem, 3.4vw, .97rem) !important }
 code { color: var(--gold); font-family: ui-monospace, monospace; letter-spacing: -.025em; line-height: 1.15; overflow-wrap: anywhere }
 .resources { display: flex; align-items: center; gap: 2em; font-size: .89rem }
@@ -284,6 +285,22 @@ blockquote { font-size: clamp(1.85rem, 5.1svh, 2.55rem); letter-spacing: -.031em
 #photography img { width: 100% }
 #photography label { display: flex; align-items: center; font-size: .87em; gap: 1em; margin: .6em 0 1.5em }
 
+@media (max-width: 440px), (max-height: 680px) {
+  .panel { padding-block: 18px }
+  .top { margin-bottom: .15em }
+  #install p { margin: .68em 0; line-height: 1.4 }
+  #install hr { margin: 1.1em 0 }
+  #install .command { padding: .85em .7em; font-size: clamp(.67rem, 3.2vw, .87rem) !important }
+  #install .pill { padding-inline: 1.12em }
+  #install .line { margin-left: .8em }
+  #install .pill .ic { display: none }
+  .panel h2 { font-size: 2.15rem }
+  .switch { margin-bottom: 1rem }
+  #try textarea { height: calc(7.1em + 2px); padding-block: .75em; margin-top: .4em }
+  #try p, #try details { margin: .75em 0 }
+  #try .line { margin-left: .6em; font-size: .87rem }
+  #try .pill { padding-inline: 1em }
+}
 @media (max-aspect-ratio: 6/5) {
   .stage { --pan: 64% }
   .story .opening { width: 50vw; left: 5vw; top: 49% }
@@ -363,7 +380,7 @@ blockquote { font-size: clamp(1.85rem, 5.1svh, 2.55rem); letter-spacing: -.031em
 }
 @media (max-width: 355px) {
   .home { width: 39px }
-  .panel .command { padding-inline: .6rem; font-size: .68rem !important }
+  #copy-brief .ic { display: none }
   .panel { padding: 18px }
   .switch button { font-size: .83rem !important }
   .links, footer { font-size: .82rem }
