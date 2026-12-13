@@ -1,4 +1,4 @@
-import './examples.js'
+import './examples.js?v=aefd237af0'
 
 const $ = s => document.querySelector(s)
 const stage = $('.stage')
