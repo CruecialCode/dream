@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dream"
+  short_description: "Find what sets great work apart and test it on yours"
+  default_prompt: "Use $dream to study the best work of this kind, challenge the premise and show me how to test the difference."

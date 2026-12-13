@@ -4,7 +4,7 @@ A compiler message can help someone clear an error and still teach them to write
 
 Here’s a small test for anyone designing diagnostics, coding tutors or automated fixes.
 
-> $judge We’re writing error messages for new Rust programmers. What separates a message that explains a rule from one that helps someone make the right edit? Give me a case I can run.
+> $dream We’re writing error messages for new Rust programmers. What separates a message that explains a rule from one that helps someone make the right edit? Give me a case I can run.
 
 ## Try it before reading the answer
 
@@ -61,7 +61,7 @@ The revealing mark in the original error is on the first print. That’s [where 
 
 </details>
 
-## Judge the message
+## Which message helps?
 
 Give people new to Rust the original program and the requested output. Randomly give each person one of these two messages we wrote for the trial. Hide the author. Keep the editor, hints and time limit the same.
 
@@ -81,4 +81,4 @@ Then change the assignment. Ask for the updated string twice. A reader who under
 
 **Choose the message that helps more people preserve the requested behavior on both tasks.** If the results are close, try fresh readers and a different example of the same rule. If you only ran the compiler, you’ve verified the trap. You still need readers to tell you which message helps.
 
-[Back to Judge](../README.md)
+[Back to Dream](../README.md)

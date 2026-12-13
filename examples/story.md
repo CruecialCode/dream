@@ -1,37 +1,52 @@
-# Both ends of the call
+# Two words after a funeral
 
-We gave a fresh Codex agent the [Judge instructions](../skills/judge/SKILL.md), the question below and one version of the story. We supplied neither our own reading nor the alternative we’d tried. The reply is reproduced in full.
+[Try the edit](https://cruecialcode.github.io/dream/#writing) or [take this brief to your own chat](https://cruecialcode.github.io/dream/#story).
 
-## The question
+Two fresh Codex sessions got the same 150-word assignment. One also got [Dream](../skills/dream/SKILL.md). Both worked from the story alone. We shuffled their replies and gave the brief and both answers to a third session without saying where either came from.
 
-Read my short story twice. Which two words would you fight to keep? Replace them with an equally natural alternative. Show me what survives on a second reading and what disappears. Give me a test I can use on the next story.
+Which answer would you keep?
 
-**After the funeral**
+## The brief
+
+I need to decide which version of this short story to print.
+
+After the funeral
 
 I rang Dad’s mobile to hear his voice. Somewhere in my coat, his phone started ringing.
 
-## The reply
+The other draft has “the house” where this one has “my coat”.
 
-I’d fight for **“my coat.”**
+What should I print if I want the last line to make someone reread the first? And if the assignment is to make a room feel empty? Decide each on its own. Show me the thing I might miss and give me a test I can actually use on my next story. Keep the reply under 150 words.
 
-Try the alternative.
+## L
 
-> I rang Dad’s mobile to hear his voice. Somewhere in the house, his phone started ringing.
+For the reread, print **“my coat.”** Both endings let you hear *rang* two ways, first as *called*, then as *made the phone ring*. The coat pulls you back one word further, to *I*. The caller has Dad’s end of the line, too.
 
-On the first reading, both versions get me. I’m waiting to hear Dad’s recorded voice. The only sound I hear from his end is one the narrator has made.
+For the empty room, print **“the house.”** Listen to what happens to *somewhere*. In a coat, you wonder which pocket. In a house, you listen for footsteps going to answer.
 
-On the second reading, the house still has an ache to it. I can imagine all the rooms Dad won’t come out of to answer.
+Next time, give each version to different readers without telling them the aim. Ask them to mark any words they went back to, then describe the next five seconds. Here I’d look for a mark under *I rang* or a reader still waiting for those footsteps.
 
-But look what happens to **“Somewhere.”** In a house, it’s an ordinary uncertainty. In a coat, it’s almost bewildering. How can something so close be so hard to place?
+## R
 
-And now, when I go back to the first sentence, I can picture the narrator already carrying both ends of the call.
+For the reread, print **“my coat.”** Read “I rang Dad’s mobile” again. The caller was carrying both ends of the call all along. Even tucked inside *my* coat, it’s still *his* phone.
 
-**A test for the next story**
+For the empty room, print **“the house.”** The ring comes from somewhere out of sight. I find myself listening for Dad’s footsteps on the way to answer it. Keep *started*. It gives me time to listen.
 
-Give the ending a good, ordinary alternative that preserves the surprise. Read both versions again, knowing how they end. Go back to the opening and ask, *What can I see happening here now that I couldn’t see the first time?*
+On your next story, cover the last line and sketch the opening. Uncover it. What do you have to draw into that first picture now? That’s your reason to reread. Then let the scene run another five seconds. Whose ordinary next move are you waiting for? That’s the absence you’ve made felt.
 
-Fight for the words that give you a second answer.
+<details>
+<summary>See the blind review and reveal the authors</summary>
 
----
+We asked which answer the reviewer would keep as the author, what decided it, where each answer fell short and what might change the call. A tie was allowed.
 
-[Run the same question](https://cruecialcode.github.io/judge/#story) · [Try the edit](https://cruecialcode.github.io/judge/#writing) · [Back to Judge](../README.md)
+> I’d keep **L**. “Both endings let you hear *rang* two ways” shows me what survives the swap. Then the shift from *rang* to *I* explains what the coat alone buys me. Asking separate readers what they went back to could prove me wrong, which is what I want before printing.
+>
+> L overreaches in expecting a mark under *I*. Someone might reread the whole opening. R’s “Keep *started*” is terrific, but its sketch test misses rereads sparked by a word changing meaning.
+>
+> If I were revising alone on deadline, I’d take **R**. I could run both tests immediately.
+
+**L had Dream. R worked unaided.** They made the same two choices. The practical difference was who could run each test. This is one comparison with one model reviewer. We haven’t tested either ending with readers.
+
+</details>
+
+[Back to Dream](../README.md)

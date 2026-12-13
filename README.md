@@ -1,84 +1,55 @@
-[![Judge. Give your agent better taste.](assets/judge.jpg)](https://cruecialcode.github.io/judge/)
+[![Dream. A diver in scarlet stands above a sea of stars.](assets/dream.jpg)](https://cruecialcode.github.io/dream/)
 
-# Judge
+# Dream
 
-**Judge** is an AI skill that studies the best work in a field and turns what sets it apart into a test you can run on yours. What would a great editor, engineer or barista catch that a score out of ten would miss?
+Dream is an open-source skill for teaching an AI agent what exceptional work looks like in a field. It studies the choices great practitioners make and gives you a way to test those choices on your own work.
 
-[Try the interactive examples](https://cruecialcode.github.io/judge/) · [Copy into any chat](https://cruecialcode.github.io/judge/#recipe) · [Read the skill](skills/judge/SKILL.md)
+[Take the dive](https://cruecialcode.github.io/dream/) · [Try it in chat](https://cruecialcode.github.io/dream/#recipe) · [Read the skill](skills/dream/SKILL.md)
 
 ```sh
-npx skills add CruecialCode/judge
+npx skills add CruecialCode/dream
 ```
 
-Run this in your project folder and choose your agents. Type `$judge` in Codex or `/judge` in Claude Code. You can also [download the skill](https://github.com/CruecialCode/judge/releases/latest/download/judge.zip) and put the `judge` folder in `.agents/skills/` or `.claude/skills/`.
+Run that in your project folder. Choose your agents, then type `$dream` in Codex or `/dream` in Claude Code. You can also [download the skill](https://github.com/CruecialCode/dream/releases/latest/download/dream.zip) and put the `dream` folder in `.agents/skills/` or `.claude/skills/`.
 
-## Which two words would you fight for?
+## What would you fight to keep?
 
-Here’s a whole story. It’s called *After the funeral*.
+[Jimmy Chin describes placing a person in a landscape to give it scale.](https://www.commarts.com/features/jimmy-chin) We tried that underwater.
 
-> I rang Dad’s mobile to hear his voice. Somewhere in my coat, his phone started ringing.
+[<img src="assets/film/medusa.webp" alt="A diver beside a giant jellyfish" width="49%">](https://cruecialcode.github.io/dream/#film)
+[<img src="assets/film/vanish.webp" alt="The same jellyfish without the diver" width="49%">](https://cruecialcode.github.io/dream/#film)
 
-Move the phone to *the house*. The sentence still reads well. The surprise survives.
+Take the diver away. The jellyfish fills just as much of the frame. Could it fit in your hand?
 
-**My coat. His phone.** His things have started changing hands. The pronouns haven’t caught up.
+Now try it again.
 
-When [Philip Hensher explained why Kelly Doran’s *FYI* won a prize for fiction in 25 words](https://www.bathspa.ac.uk/news-and-events/news/2017/novel-in-25-words-winner-announced/), he pointed to the glimpse of two lives in its last few words.
+[<img src="assets/film/abyss.webp" alt="The diver and a sea dragon meet each other’s gaze" width="49%">](https://cruecialcode.github.io/dream/#film)
+[<img src="assets/film/alone.webp" alt="Tiny fish swim around the dragon. The diver is gone." width="49%">](https://cruecialcode.github.io/dream/#film)
 
-That gave us a test. **Read it again knowing the ending. Which detail still changes what you understand?**
+The fish still tell you the dragon is enormous. So why keep her?
 
-We gave a fresh agent the story and Judge. It picked the same two words and showed us something we’d missed.
+> What the test missed is the look between them. Her chin tips up toward that amber eye. Suddenly I’m waiting to see which of them moves first.
 
-> And now, when I go back to the first sentence, I can picture the narrator already carrying both ends of the call.
+That came from a [fresh Codex session with Dream and six frames](https://cruecialcode.github.io/dream/#film). A useful test should tell you where it stops working.
 
-[Read the exchange](examples/story.md) · [Run it yourself](https://cruecialcode.github.io/judge/#story)
+## Give it a close call
 
-## Try a close call
+Attach your work. If you have an earlier version, a rejected alternative or a reason someone fought for a detail, include it.
 
-[Copy this example with Judge](https://cruecialcode.github.io/judge/#recipe) and paste it into your usual chat.
+> $dream What would make the best people in this field wish they’d made it? Show me where my draft falls short. Give the strongest alternative a real try. What would you change, what would you defend, and how could I tell if you’re right?
 
-> I’m editing a cookbook for first time bakers. The ingredients list says “60 g chopped walnuts.” Which line should we print? Give me a test I could use on the next recipe too. Keep the answer under 150 words.
->
-> A. Fold in the walnuts, reserving half for the topping.
->
-> B. Set aside half the walnuts for the topping. Fold the rest into the batter.
-
-<details>
-<summary>See one agent’s actual answer with Judge</summary>
-
-A fresh Codex agent read [the skill](skills/judge/SKILL.md) and the brief above. Here’s its entire reply, unedited.
-
-> Print **B**. A baker following A as they read could fold in all 60 g before reaching “reserving half.” B puts 30 g safely aside before any walnuts go into the batter.
->
-> **Test for the next recipe:** Reveal one instruction at a time, stopping as soon as you have enough information to act. Do what it says, then read on. If a later phrase makes you wish you could take something back out of the bowl, move that phrase earlier.
-
-The part worth keeping is the stopping point. A check for clarity at the end of the sentence would let A through. This is a paper test. We haven’t watched bakers use either version.
-
-</details>
-
-## Bring your own work
-
-Attach a draft. If you have an earlier version and someone’s reason for changing it, include those too.
-
-> $judge Find great work that had to solve the same problem as this draft. What did its makers notice that a good reviewer might miss? Show me one change you’d make, one thing you’d fight to keep and how I could tell if you were right.
-
-| You’re deciding | Start here |
+| Your decision | Try it |
 | --- | --- |
-| Which photograph belongs on a cover? | [Make the diver bigger.](https://cruecialcode.github.io/judge/#photography) What happens to the dive? Now change the assignment to a portrait. |
-| Which slowdown should we fix? | [Move a stall through a queue.](https://cruecialcode.github.io/judge/#queue) The last ticket always scans at 75 seconds. How much time did everyone lose? |
-| Which compiler error helps a beginner? | [Run the two fixes.](examples/compiler.md) Both compile. Only one leaves the program doing what the programmer asked. |
-| Which coffee should we serve? | We sell flat whites with a sweet bun. Design a blind tasting for ten regulars. What would a score of eight out of ten actually mean? |
-| Which one would **I** pick? | Here are three edits I kept and the alternatives I passed over. Predict what I’ll put back in a fourth draft. I’ve already made the choice. |
+| Which ending earns a reread? | [Move a phone from a coat to a house.](https://cruecialcode.github.io/dream/#writing) Then change the assignment to making a room feel empty. |
+| Which slowdown costs more? | [Move a five-second stall through a queue.](https://cruecialcode.github.io/dream/#queue) The last person always gets in at 75 seconds. |
+| Which fix actually works? | [Run two repairs to a Rust program.](examples/compiler.md) Both compile. Only one prints what was asked for. |
+| Will a beginner get this recipe right? | [Try the walnut test.](https://cruecialcode.github.io/dream/#recipe) Stop reading at the first moment you can act. |
+| Which one would **I** pick? | [Show it decisions you’ve made.](https://cruecialcode.github.io/dream/#taste) Hold back one choice and see if it can predict it. |
 
-## Whose taste?
+## Does Dream help?
 
-A jury’s pick, a crowd favorite and the thing you’d hang in your kitchen can be three different pictures. Say which decision you’re making.
+We gave two fresh sessions the same story and two editorial assignments. Only one had Dream. Both picked the same endings. The difference was how they proposed testing them. [Read both replies before revealing which was which.](examples/story.md)
 
-For personal taste, a purchase or a bookmark is a clue. A choice between known alternatives tells you more. Keep one decision back, ask Judge to predict it and compare with an unaided guess. A sharp explanation can still be a bad prediction.
+That’s one comparison with one model reviewer. We’d love a case where you got a beautifully reasoned answer and still made a different choice. [Share the alternatives and the detail Dream missed.](https://github.com/CruecialCode/dream/issues/new) Only post work you can make public.
 
-Judge has no fixed scorecard. The whole method lives in [one short file](skills/judge/SKILL.md). Your agent brings its own research tools and ability to inspect the work. Give it the material it can’t reach.
-
-## Help improve Judge
-
-The most useful contribution is a close call it got wrong. [Bring the alternatives](https://github.com/CruecialCode/judge/issues/new), your choice and the detail it missed. Only share material you can publish.
-
-[MIT](LICENSE) · [Site credits](assets/credits.md)
+[MIT](LICENSE) · [Film, sources and site credits](assets/credits.md)

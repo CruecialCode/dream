@@ -2,237 +2,233 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Judge · Give your agent better taste</title>
-  <meta name="description" content="An open source AI skill for spotting what separates great work from good. Reframe a photograph, edit a story and test a queue. Then try Judge on your own work.">
-  <meta name="theme-color" content="#062059">
-  <link rel="canonical" href="https://cruecialcode.github.io/judge/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d1e">
+  <title>Dream — An AI skill for better taste</title>
+  <meta name="description" content="Dream studies exceptional work in any field and turns the choices that set it apart into tests for your own work. Free and open source.">
+  <link rel="canonical" href="https://cruecialcode.github.io/dream/">
   <link rel="icon" href="assets/eye.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/judge.css">
-  <meta property="og:title" content="Judge · Give your agent better taste">
-  <meta property="og:description" content="An open source skill that turns what the best in a field notice into a test you can use.">
+  <link rel="preload" as="image" href="assets/film/empress.webp" fetchpriority="high">
+  <link rel="preload" as="font" href="assets/geist.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/dream.css">
+  <meta property="og:title" content="Dream — An AI skill for better taste">
+  <meta property="og:description" content="What separates the best work in a field from the merely good? Teach your agent to see the difference.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cruecialcode.github.io/judge/">
-  <meta property="og:image" content="https://cruecialcode.github.io/judge/assets/judge.jpg">
-  <meta property="og:image:alt" content="A diver poised above a vast blue sea. Judge. Give your agent better taste.">
+  <meta property="og:url" content="https://cruecialcode.github.io/dream/">
+  <meta property="og:image" content="https://cruecialcode.github.io/dream/assets/dream.jpg">
+  <meta property="og:image:alt" content="Dream. A diver in red stands above a sea of stars.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script src="assets/judge.js" defer></script>
-  <noscript><style>
-    .requires-js { display: none !important }
-    .sheet .swap { color: inherit; pointer-events: none }
-    .sheet .swap::after { display: none }
-  </style></noscript>
+  <script type="module" src="src/dive.js"></script>
+  <noscript><style>button,.meter,.stage section:not(.opening){display:none!important} main{height:auto!important} .stage{position:relative!important} .links{justify-content:end}</style></noscript>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="eye" viewBox="0 0 48 36">
-      <path d="M0 18C12-3 36-3 48 18C36 39 12 39 0 18ZM8 18a16 13.5 0 1 0 32 0a16 13.5 0 1 0-32 0" fill-rule="evenodd"/>
-      <circle cx="24" cy="18" r="11"/>
-      <circle cx="20" cy="14" r="3.5" fill="#062059"/>
-    </symbol>
-    <symbol id="i-arrows-left-right" viewBox="0 0 256 256"><path d="M213.66,181.66l-32,32a8,8,0,0,1-11.32-11.32L188.69,184H48a8,8,0,0,1,0-16H188.69l-18.35-18.34a8,8,0,0,1,11.32-11.32l32,32A8,8,0,0,1,213.66,181.66Zm-139.32-64a8,8,0,0,0,11.32-11.32L67.31,88H208a8,8,0,0,0,0-16H67.31L85.66,53.66A8,8,0,0,0,74.34,42.34l-32,32a8,8,0,0,0,0,11.32Z"/></symbol>
-    <symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
-    <symbol id="i-arrow-down" viewBox="0 0 256 256"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
-    <symbol id="i-copy-simple" viewBox="0 0 256 256"><path d="M184,64H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H184a8,8,0,0,0,8-8V72A8,8,0,0,0,184,64Zm-8,144H48V80H176ZM224,40V184a8,8,0,0,1-16,0V48H72a8,8,0,0,1,0-16H216A8,8,0,0,1,224,40Z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
-    <symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 256 256"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></symbol>
+    <symbol id="north" viewBox="0 0 24 24"><path d="M5 19 18.8 5.2M6.5 5h12.4v12.4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0C12.8 10 14 11 23 12 14 13 12.8 14 12 24 11.2 14 10 13 1 12 10 11 11.2 10 12 0Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6q0-2.1 1.8-1L20 10.9q1.8 1.1 0 2.2L7.8 20.4q-1.8 1.1-1.8-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7 5v14m10-14v14"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 4.5a2 2 0 0 0-2-2H4.5a2 2 0 0 0-2 2V13a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="exchange" viewBox="0 0 24 24"><path d="M3 8h18l-5-5M21 16H3l5 5"/></symbol>
   </svg>
-  <main id="main">
-    <section class="hero" id="photography" aria-labelledby="title">
-      <div class="scene">
-        <picture>
-          <source media="(max-width: 720px)" srcset="assets/dive-tall.webp" width="941" height="1672">
-          <img class="dive" src="assets/dive.webp" width="1672" height="941" fetchpriority="high" alt="A diver in red stands with her toes over the lip of a pale platform. Open sea fills most of the frame.">
-        </picture>
+  <main>
+    <div class="stage" data-scene="0">
+      <div class="ocean" aria-hidden="true">
+        <img id="still" src="assets/film/empress.webp" fetchpriority="high" alt="">
+        <video id="descent" muted playsinline preload="none" disablepictureinpicture></video>
+        <video id="tide" muted playsinline loop preload="none" disablepictureinpicture></video>
+        <div id="substitution"></div>
       </div>
-      <header class="mast">
-        <a class="logo" href="./" aria-label="Judge home"><svg><use href="#eye"/></svg>Judge</a>
-        <nav aria-label="Main">
-          <a href="#examples">Examples</a>
-          <a href="https://github.com/CruecialCode/judge" class="github">GitHub<svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      <canvas id="sea" aria-hidden="true"></canvas>
+      <div class="shade"></div>
+
+      <header>
+        <button class="home" aria-label="Dream, back to the surface" data-step="0">
+          <svg viewBox="0 0 80 60" fill="none" stroke="currentColor" aria-hidden="true">
+            <g stroke-linecap="round" stroke-width="1.5">
+              <path d="M3 30Q40 -5 77 30Q40 65 3 30ZM3 30Q40 3 77 30"/>
+              <path d="M40 4v4M31 6l1 4M22 10l2 3.5M13 16l2.5 2.5M49 6l-1 4M58 10l-2 3.5M67 16l-2.5 2.5M40 51v5M30 49l-1 4M50 49l1 4"/>
+              <circle cx="40" cy="30" r="14"/>
+            </g>
+            <path class="pupil" fill="currentColor" stroke="none" d="M40 17Q41 29 51 30 41 31 40 43 39 31 29 30 39 29 40 17Z"/>
+          </svg>
+        </button>
+        <nav class="links" aria-label="Dream">
+          <button data-open="examples">Examples</button>
+          <a href="https://github.com/CruecialCode/dream">GitHub <svg class="ic"><use href="#north"/></svg></a>
+          <button class="pill" data-open="install">Get Dream</button>
         </nav>
       </header>
-      <div class="pitch">
-        <h1 id="title">Give your agent<br>better taste.</h1>
-        <p>An open source AI skill that studies great work and builds a test for what sets it apart.</p>
-        <a class="cta" href="#install">Get Judge <svg class="ic"><use href="#i-arrow-down"/></svg></a>
+
+      <div class="story">
+        <section class="opening">
+          <h1><img src="assets/signature.webp" alt="Dream" fetchpriority="high"><i aria-hidden="true"></i></h1>
+          <p>An open-source skill that teaches AI <br>what great looks like.</p>
+        </section>
+        <section class="framing" inert>
+          <h2>Can you feel <br>the drop?</h2>
+          <p>We wanted you to hold your breath. Dream compared two ways to open this film.</p>
+          <button class="line" id="closeup" aria-pressed="false"><svg class="ic"><use href="#exchange"/></svg><span>Go closer</span></button>
+        </section>
+        <section class="spark" inert>
+          <h2>Who makes <br>the magic?</h2>
+          <p>Light the water a frame early and she discovers it. Wait for her fingertips and she makes it.</p>
+          <button class="line" id="impact"><svg class="ic"><use href="#play"/></svg>Watch in slow motion</button>
+        </section>
+        <section class="scale" inert>
+          <h2>How big is <br>the jellyfish?</h2>
+          <p>Photographer Jimmy Chin puts people in vast landscapes to show their scale. Try the same idea underwater.</p>
+          <button class="line" id="disappear" aria-pressed="false"><svg class="ic"><use href="#exchange"/></svg><span>Hide the diver</span></button>
+        </section>
+        <section class="encounter" inert>
+          <h2>Now look at <br>the dragon.</h2>
+          <p>Dream takes the same test to a new shot. Hide her again. Does he still feel enormous?</p>
+          <button class="line" id="transfer" aria-pressed="false"><svg class="ic"><use href="#exchange"/></svg><span>Hide the diver</span></button>
+        </section>
+        <section class="return" inert>
+          <h2>What would <br>you keep?</h2>
+          <p>Dream studies the best work in a field and turns what sets it apart into a test for yours.</p>
+          <button class="pill" data-open="install">Get Dream <svg class="ic"><use href="#arrow"/></svg></button>
+          <button class="line" data-brief="own">Try in chat</button>
+        </section>
       </div>
-      <button type="button" class="frame requires-js" aria-label="Zoom in on the diver" aria-pressed="false"></button>
-      <div class="camera requires-js">
-        <div class="reading"><span class="label">01 &nbsp;/&nbsp; Photography</span>
-          <strong id="crop-reading" aria-live="polite">You feel the drop.</strong>
-        </div>
-        <div class="zoom">
-          <button type="button" data-zoom="0" aria-label="1× wide crop">1×</button>
-          <label class="lens"><span class="sr-only">Reframe the photograph</span>
-            <input id="crop" type="range" min="0" max="100" value="0" aria-valuetext="1 times, wide crop">
-            <span class="ticks" aria-hidden="true"></span>
-          </label>
-          <button type="button" data-zoom="100" aria-label="2× tight crop">2×</button>
-        </div>
-        <button class="hint" type="button">Try a tighter crop</button>
-        <a class="next" href="#examples" aria-label="Explore the examples"><svg class="ic"><use href="#i-arrow-down"/></svg></a>
-      </div>
-    </section>
-<section class="opening" id="examples" aria-labelledby="scale-title">
-      <h2 id="scale-title" class="reveal">The bigger you make the diver, the smaller you make the dive.</h2>
-      <div class="text">
-        <p>Ask a photo editor to make the dive look terrifying. Now ask for a portrait of the athlete. You might get two crops of the same picture.</p>
-        <p><a href="https://www.outsideonline.com/outdoor-gear/tools/jimmy-chins-9-tips-adventure-photography/">Jimmy Chin</a> describes using people to give a landscape scale. Here, the diver is how you measure all that empty water.</p>
-        <p class="test">Try it on the next shot. Crop away the empty space. What can you no longer feel?</p>
-        <button class="link requires-js" type="button" data-brief="photography">Use this test <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-      </div>
-    </section>
-    <section class="case" id="writing" aria-labelledby="story-title">
-      <div class="sheet">
-        <img src="assets/page.webp" width="1254" height="1254" loading="lazy" alt="">
-        <figure>
-          <figcaption>After the funeral</figcaption>
-          <p>I rang Dad’s mobile<br>to hear his voice.<br>Somewhere in<br><button id="replace" class="swap" type="button" aria-label="Change my coat to the house"><span>my coat</span><span hidden>the house</span></button>, his phone<br>started ringing.</p>
-          <button class="swap-hint requires-js" type="button"><svg class="ic"><use href="#i-arrows-left-right"/></svg> Swap two words</button>
-        </figure>
-      </div>
-      <div class="notes">
-        <span class="label">02 &nbsp;/&nbsp; Fiction</span>
-        <h2 id="story-title">Which two words would you fight for?</h2>
-        <div class="text">
-          <p id="story-insight" aria-live="polite">
-            <span>“And now, when I go back to the first sentence, I can picture the narrator already carrying both ends of the call.”</span>
-            <span hidden>“On the second reading, the house still has an ache to it. I can imagine all the rooms Dad won’t come out of to answer.”</span>
-          </p>
-          <p class="byline">Codex with Judge · <a href="https://github.com/CruecialCode/judge/blob/main/examples/story.md">Read the full reply</a></p>
-          <p class="test">Read it again knowing the ending. Which detail still changes what you understand?</p>
-          <button class="link requires-js" type="button" data-brief="writing">Use this test <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </div>
-      </div>
-    </section>
-    <section class="case" id="queue" aria-labelledby="queue-title">
-      <div class="board">
-        <div class="counter" role="status">
-          <span class="label">Total time lost in line</span>
-          <strong><span id="total">35</span><span>s</span></strong>
-          <span id="equation">7 people × 5 seconds</span>
-        </div>
-        <fieldset class="requires-js">
-          <legend>Pick the ticket that stalls.</legend>
-          <div class="lineup"></div>
-        </fieldset>
-      </div>
-      <div class="notes">
-        <span class="label">03 &nbsp;/&nbsp; Product design</span>
-        <h2 id="queue-title">Who pays for five seconds?</h2>
-        <div class="text">
-          <p>Seven people are in line. A scan takes ten seconds. The app freezes once for five. The last person gets in at 75 seconds, wherever the freeze happens.</p>
-          <p>Freeze on the first ticket and all seven lose time. Freeze on the last and only one does.</p>
-          <p class="test">Replay a busy minute. <a href="https://web.mit.edu/1.041/spring2023/lectures/L3-cumulative-diagram-2023sp-v1.1.pdf#page=6">Add up the time</a> each person loses before deciding which slowdown to fix.</p>
-          <button class="link requires-js" type="button" data-brief="queue">Use this test <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </div>
-      </div>
-    </section>
-<section id="install" aria-labelledby="get-title">
-      <div>
-        <h2 id="get-title">Get Judge.</h2>
-        <p>Tell it what you’re judging, who it’s for and what you have to decide.</p>
-      </div>
-      <div class="setup">
-        <div class="command">
-          <code>npx skills add CruecialCode/judge</code>
-          <button type="button" class="copy-command requires-js" aria-label="Copy install command" title="Copy install command"><svg class="ic"><use href="#i-copy-simple"/></svg></button>
-        </div>
-        <p class="copy-status" role="status"></p>
-        <p>Run in your project. Then use <code>$judge</code> in Codex or <code>/judge</code> in Claude Code.</p>
-        <noscript><p><a href="skills/judge/SKILL.md">Copy the instructions</a> into your chat.</p></noscript>
-        <div class="ways">
-          <button class="link requires-js" type="button" data-brief="own">Use in chat <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-          <a href="https://github.com/CruecialCode/judge/releases/latest/download/judge.zip">Download ZIP</a>
-          <a href="https://github.com/CruecialCode/judge/blob/main/skills/judge/SKILL.md">Read the skill</a>
-        </div>
-      </div>
-    </section>
-    <section class="faq" aria-labelledby="questions">
-      <h2 id="questions">Questions</h2>
-      <div>
-        <details>
-          <summary>What does Judge do?</summary>
-          <p>It asks your agent to study strong examples, find a decision that sets them apart and turn it into a test. Give it a draft, two candidates or just a decision you have to make.</p>
-          <button class="link requires-js" type="button" data-brief="recipe">Try a complete example <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </details>
-        <details>
-          <summary>What if I’m the audience?</summary>
-          <p>Give Judge something you chose, the alternative you passed over and a detail you would put back if someone cut it. Keep another choice hidden and see whether Judge can predict it. Buying a book alone tells it very little about what you loved.</p>
-          <button class="link requires-js" type="button" data-brief="taste">Try a personal brief <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </details>
-        <details>
-          <summary>Can I get a score?</summary>
-          <p>Yes. Ask what each point means. For a bakery choosing a house coffee, eight out of ten might mean eight regulars would order it again after a bite of the house bun. Until someone asks those regulars, the score stays blank.</p>
-          <button class="link requires-js" type="button" data-brief="coffee">Try the coffee test <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </details>
-        <details>
-          <summary>Can I use it on code?</summary>
-          <p>Yes. Take two fixes for the same error. Both compile. Only one still prints what the programmer asked for. <a href="https://github.com/CruecialCode/judge/blob/main/examples/compiler.md">Run the Rust example</a> to see what a good error message should help you notice.</p>
-          <button class="link requires-js" type="button" data-brief="code">Try a code review <svg class="ic"><use href="#i-arrow-up-right"/></svg></button>
-        </details>
-        <details>
-          <summary>Where do the examples come from?</summary>
-          <p>These are interactive illustrations of the method. The diver and the paper are AI generated. Our story was inspired by <a href="https://www.bathspa.ac.uk/news-and-events/news/2017/novel-in-25-words-winner-announced/">Philip Hensher’s comments on a fiction prize</a>. Both quotes beside it come from <a href="https://github.com/CruecialCode/judge/blob/main/examples/story.md">one run with Judge</a>. The queue is a worked example. The linked sources describe the underlying ideas. The interpretations here are ours.</p>
-        </details>
-        <details>
-          <summary>What does it cost?</summary>
-          <p>Judge is free under the <a href="https://github.com/CruecialCode/judge/blob/main/LICENSE">MIT license</a>. It uses the AI tools you already have. Their usual costs and limits apply.</p>
-        </details>
-        <details id="privacy">
-          <summary>Where does my work go?</summary>
-          <p>The examples run in this tab. The page has no analytics scripts and never sends your brief anywhere. GitHub Pages serves the files. If you paste your work into a chat, your provider’s privacy settings apply.</p>
-        </details>
-      </div>
-    </section>
+
+      <nav class="meter" aria-label="Jump to a scene">
+        <button data-step="0" aria-label="Surface" aria-current="step"></button>
+        <button data-step="1" aria-label="Framing"></button>
+        <button data-step="2" aria-label="Timing"></button>
+        <button data-step="3" aria-label="Scale"></button>
+        <button data-step="4" aria-label="The dragon"></button>
+        <button data-step="5" aria-label="Get Dream"></button>
+      </nav>
+      <footer>
+        <button id="sound" aria-label="Sound off" aria-pressed="false">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span>Sound off</span>
+        </button>
+        <button id="next"><span>Scroll to dive</span><svg class="ic"><use href="#arrow"/></svg></button>
+        <button id="watch" aria-label="Play film"><svg class="ic"><use href="#play"/></svg><span>Play film</span></button>
+      </footer>
+      <button id="leave" class="round" aria-label="Exit film" hidden><svg class="ic"><use href="#cross"/></svg></button>
+      <div class="seek" hidden><input aria-label="Film position" type="range" min="0" max="508" value="0"></div>
+      <p class="notice" role="status"></p>
+      <audio id="score" loop preload="none" src="assets/film/score.m4a"></audio>
+    </div>
   </main>
-  <footer>
-    <a class="logo" aria-label="Judge, back to top" href="#main"><svg><use href="#eye"/></svg>Judge</a>
-    <nav aria-label="Footer">
-      <a href="https://github.com/CruecialCode/judge">GitHub</a>
-      <a href="https://github.com/CruecialCode/judge/blob/main/LICENSE">License</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#main" aria-label="Back to top"><svg class="ic"><use href="#i-arrow-up"/></svg></a>
-    </nav>
-  </footer>
-  <dialog id="try" aria-labelledby="try-title">
+  <noscript><article><h2>Give your agent better taste</h2>
+    <p>Dream studies exceptional work, tries a rival and gives you a test you can use again.</p>
+    <p><a href="assets/film/descent.mp4">Watch the dive</a> · <a href="skills/dream/SKILL.md">Read the skill</a></p>
+    <p>Install in your project with <code>npx skills add CruecialCode/dream</code>.</p>
+  </article></noscript>
+  <dialog aria-labelledby="heading">
     <div class="panel">
-      <button type="button" aria-label="Close" class="close"><svg class="ic"><use href="#i-x"/></svg></button>
-      <h2 id="try-title" tabindex="-1" autofocus>Use Judge in chat</h2>
-      <p>Pick a starting point or write your own. Copy the skill and your brief into a chat, then attach any work you want it to judge.</p>
-      <label for="starter" class="sr-only">Starting point</label>
-      <select id="starter">
-        <option value="own">Your own brief</option>
-        <option value="recipe">Try a recipe</option>
-        <option value="photography">Photography</option>
-        <option value="writing">Fiction</option>
-        <option value="queue">Product design</option>
-        <option value="taste">Personal taste</option>
-        <option value="code">Code review</option>
-        <option value="coffee">Coffee</option>
-      </select>
-      <label for="brief" class="sr-only">Your brief</label>
-      <textarea id="brief" placeholder="I’m choosing between two drafts of a launch email. How can I tell which one will make a reader want to try the product?" rows="7" spellcheck="true"></textarea>
-      <details class="instructions">
-        <summary>Review the skill</summary>
-        <pre tabindex="0"></pre>
-      </details>
-      <button type="button" class="cta copy-brief">Copy Judge <svg class="ic"><use href="#i-copy-simple"/></svg></button>
-      <p class="feedback" role="status"></p>
-      <textarea class="manual" aria-label="Text to copy manually" hidden readonly rows="4"></textarea>
+      <div class="top">
+        <span class="eyebrow" id="heading"></span>
+        <button class="round" aria-label="Close" id="close"><svg class="ic"><use href="#cross"/></svg></button>
+      </div>
+      <div id="examples" hidden>
+        <div class="switch" role="group" aria-label="Choose an example">
+          <button data-example="film">Film</button>
+          <button data-example="writing">Fiction</button>
+          <button data-example="queue">Systems</button>
+          <button data-example="photography">Photo</button>
+        </div>
+        <section id="film">
+          <h2>Which shot would you open on?</h2>
+          <p>A fresh Codex session got Dream and these six frames. Here’s the full reply.</p>
+          <details>
+            <summary>Read the brief</summary>
+            <p>I’m cutting a short fantasy film. I want the audience to hold its breath before a dive. Should I open on A or B? In the next shot I want the jellyfish to feel impossibly big. C or D? Tell me a test I could carry to another shot. Finally try it on E and F. What did it miss?</p>
+          </details>
+          <div class="pair">
+            <figure><img loading="lazy" src="assets/film/near.webp" alt="The diver draws a breath."><figcaption>A</figcaption></figure>
+            <figure><img loading="lazy" src="assets/film/empress.webp" alt="The diver stands at the end of the high board."><figcaption>B</figcaption></figure>
+          </div>
+          <p>Open on <strong>B</strong>. Her toes are at the very tip of the platform. The ribbons stream backward, the waterfalls plunge, and she’s still upright. We can see the drop and we’re waiting for her weight to shift. Save A for the last inhale, once we know what she’s looking down at.</p>
+          <div class="pair">
+            <figure><img loading="lazy" src="assets/film/medusa.webp" alt="She dives past the bell of a jellyfish."><figcaption>C</figcaption></figure>
+            <figure><img loading="lazy" src="assets/film/vanish.webp" alt="The same jellyfish hangs in empty water."><figcaption>D</figcaption></figure>
+          </div>
+          <p><strong>C</strong>. The jellyfish fills just as much of D, where it could be close to the lens. In C you could lay her outstretched body across its bell and still have room left over.</p>
+          <p><strong>Try this.</strong> Show one viewer the shot and another the same shot with the figure masked out. Ask each how big the creature is and what gave it away.</p>
+          <div class="pair">
+            <figure><img loading="lazy" src="assets/film/abyss.webp" alt="She looks up at a dragon."><figcaption>E</figcaption></figure>
+            <figure><img loading="lazy" src="assets/film/alone.webp" alt="The dragon looks into a shaft of light."><figcaption>F</figcaption></figure>
+          </div>
+          <p><strong>E</strong> gives me a measure. The snout alone runs several diver lengths to the eye. But F’s cropped head and tiny fish already suggest enormous size. What the test missed is the look between them. Her chin tips up toward that amber eye. Suddenly I’m waiting to see which of them moves first.</p>
+          <button class="pill" data-brief="own">Try your own work <svg class="ic"><use href="#arrow"/></svg></button>
+        </section>
+        <section id="writing" hidden>
+          <p class="eyebrow">After the funeral</p>
+          <blockquote>I rang Dad’s mobile to hear his voice. Somewhere in <button id="swap">my coat</button>, his phone started ringing.</blockquote>
+          <button class="line" id="change"><svg class="ic"><use href="#exchange"/></svg>Swap two words</button>
+          <p id="meaning" aria-live="polite"></p>
+          <p>Dream kept the coat for a reread and the house for an empty room. <a href="https://github.com/CruecialCode/dream/blob/main/examples/story.md">See the blind comparison</a>.</p>
+          <button class="pill" data-brief="writing">Try this in chat <svg class="ic"><use href="#arrow"/></svg></button>
+        </section>
+        <section id="queue" hidden>
+          <h2>The last person gets in at 75 seconds. Every time.</h2>
+          <p>Seven people. Ten seconds per ticket. One scan takes five extra seconds. Choose which one.</p>
+          <div class="lineup" role="group" aria-label="Which ticket stalls?"></div>
+          <p class="result" aria-live="polite"><strong id="lost"></strong> seconds lost <br><span id="why"></span></p>
+          <p>Time everyone’s wait. The last ticket hides what happened to the rest of the line.</p>
+          <button class="pill" data-brief="queue">Try this in chat <svg class="ic"><use href="#arrow"/></svg></button>
+        </section>
+        <section id="photography" hidden>
+          <figure><img src="assets/film/empress.webp" alt="A diver stands on the edge above three distant fish."></figure>
+          <label for="crop">Wide <input type="range" min="0" max="100" value="0" id="crop"> Tight</label>
+          <h2>Make her bigger. <br>What happens to the dive?</h2>
+          <p>Jimmy Chin starts by asking whether the picture is about the person or the landscape. Which did you just choose?</p>
+          <button class="pill" data-brief="photography">Try this in chat <svg class="ic"><use href="#arrow"/></svg></button>
+        </section>
+      </div>
+      <div id="install" hidden>
+        <h2>Get Dream</h2>
+        <p>Run this in your project folder. Choose the agents you use.</p>
+        <button class="command" id="command"><span class="visually-hidden">Copy</span><code>npx skills add CruecialCode/dream</code><svg class="ic"><use href="#copy"/></svg></button>
+        <p>Type <code>$dream</code> in Codex or <code>/dream</code> in Claude Code, then say what you’re working on.</p>
+        <p class="resources"><a href="https://github.com/CruecialCode/dream/releases/latest/download/dream.zip">Download ZIP</a><a href="https://github.com/CruecialCode/dream/blob/main/skills/dream/SKILL.md">Read the skill <svg class="ic"><use href="#north"/></svg></a></p>
+        <hr>
+        <p>Prefer to paste it into a chat?</p>
+        <button class="pill" data-brief="recipe">Try an example <svg class="ic"><use href="#arrow"/></svg></button>
+        <button class="line" data-brief="own">Use your work</button>
+      </div>
+      <div id="try" hidden>
+        <h2>Try Dream in chat</h2>
+        <label for="starter">Pick a starting point</label>
+        <select id="starter">
+          <option value="own">Your own work</option>
+          <option value="recipe">Cookbook · Which recipe is easier?</option>
+          <option value="story">Fiction · Two words worth keeping</option>
+          <option value="writing">Fiction · Compare two versions</option>
+          <option value="queue">Systems · Time in line</option>
+          <option value="photography">Photography · The crop</option>
+          <option value="taste">Taste · Predict a favorite</option>
+          <option value="code">Code · A fix that compiles</option>
+          <option value="coffee">Coffee · The blind tasting</option>
+        </select>
+        <textarea id="brief" aria-label="Your brief" rows="6" placeholder="What are you making? Who’s it for?"></textarea>
+        <p id="frames" class="fine" hidden><button class="policy" id="save-frames">Save both frames</button> and attach them to your chat.</p>
+        <details>
+          <summary>See the skill included with your brief</summary>
+          <pre id="instructions"></pre>
+        </details>
+        <p class="fine">Your writing stays in this tab. <button class="policy" data-open="privacy">Privacy</button></p>
+        <button class="pill" id="copy-brief" disabled><span>Copy Dream</span><svg class="ic"><use href="#copy"/></svg></button>
+        <button class="line" data-open="install">Install instead</button>
+      </div>
+      <div id="privacy" hidden>
+        <h2>What stays here?</h2>
+        <p>This page assembles your brief in memory. There’s no sign-in, analytics script or form submission. The page doesn’t save a copy.</p>
+        <p>GitHub Pages serves the files and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs requests</a>. If you paste your work into a chat, that provider’s privacy settings apply.</p>
+        <button class="line" data-open="resume">Back to your brief</button>
+      </div>
+      <div class="feedback" role="status"></div>
+      <textarea id="manual" aria-label="Select this text to copy" rows="4" readonly hidden></textarea>
     </div>
   </dialog>
-  <template id="passenger">
-    <svg viewBox="0 0 48 78" aria-hidden="true">
-      <circle cx="24" cy="10" r="9"/>
-      <path d="M14 22H34Q44 22 44 33V49A3.5 3.5 0 0 1 37 49V33H34V73A4.3 4.3 0 0 1 25.4 73V50H22.6V73A4.3 4.3 0 0 1 14 73V33H11V49A3.5 3.5 0 0 1 4 49V33Q4 22 14 22Z"/>
-    </svg>
-  </template>
 </body>
 </html>
