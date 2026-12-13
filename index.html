@@ -36,6 +36,7 @@
   </svg>
   <main>
     <div class="stage" data-scene="0">
+      <canvas id="reflected" width="4" height="4" aria-hidden="true"></canvas>
       <div class="ocean" aria-hidden="true">
         <img id="still" src="assets/film/empress.webp" fetchpriority="high" alt="">
         <video id="descent" muted playsinline preload="none" disablepictureinpicture></video>
@@ -112,6 +113,12 @@
         <button id="next"><span>Scroll to dive</span><svg class="ic"><use href="#arrow"/></svg></button>
         <button id="watch" aria-label="Play film"><svg class="ic"><use href="#play"/></svg><span>Play film</span></button>
       </footer>
+      <button id="wide" class="round" aria-label="Show full frame" aria-pressed="false">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="6" width="20" height="12" rx="2"/>
+          <path d="M9 2h6m-6 20h6"/>
+        </svg>
+      </button>
       <button id="leave" class="round" aria-label="Exit film" hidden><svg class="ic"><use href="#cross"/></svg></button>
       <div class="seek" hidden><input aria-label="Film position" type="range" min="0" max="508" value="0"></div>
       <p class="notice" role="status"></p>

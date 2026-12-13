@@ -199,16 +199,21 @@ function paint(now) {
 
 // Follow the action on narrow screens. Pull back to keep both pairs of eyes in frame.
 const phone = [
-  [0, 68], [26, 68], [50, 60], [72, 70], [95, 76], [106, 74],
-  [130, 59], [157, 59], [182, 75], [217, 69], [244, 65], [264, 60],
-  [291, 50], [334, 37], [349, 36], [383, 81], [410, 81], [428, 84], [445, 87],
+  [0, 69], [26, 69], [50, 70], [63, 72], [77, 70], [95, 76], [106, 74],
+  [130, 59], [157, 59], [182, 70], [217, 75], [244, 73], [264, 60],
+  [291, 50], [334, 37], [349, 36], [383, 80], [401, 73], [421, 64], [438, 83], [445, 87],
   [463, 78], [485, 57], [508, 50]
 ]
 function frameCamera(frame) {
   const ratio = innerWidth / innerHeight
-  const pan = narrow.matches ? interpolate(phone, frame) : 50 + (interpolate(camera, frame) - 50) * clamp((1.8 - ratio) * 1.6)
-  const reveal = clamp(Math.min((frame - 339) / 46, (448 - frame) / 38))
-  const portrait = interpolate([[0, 89], [93, 84], [125, 73], [244, 71], [296, 78], [380, 74], [454, 79], [508, 81]], frame)
+  const screening = mode === 'cinema'
+  const pan = (narrow.matches || screening) ? interpolate(phone, frame) : 50 + (interpolate(camera, frame) - 50) * clamp((1.8 - ratio) * 1.6)
+  const t = clamp(Math.min((frame - 339) / 46, (456 - frame) / 39))
+  const reveal = t * t * (3 - 2 * t)
+  const portrait = screening
+    ? interpolate([[0, 100], [25, 100], [51, 70], [78, 71], [100, 95], [117, 68], [153, 90],
+        [208, 67], [245, 65], [296, 95], [448, 96], [508, 100]], frame)
+    : interpolate([[0, 89], [93, 84], [125, 73], [244, 71], [296, 78], [380, 74], [454, 79], [508, 81]], frame)
   const pull = reveal * Math.max(0, portrait - ratio * 94)
   stage.style.setProperty('--height', (portrait - pull) + '%')
   stage.style.setProperty('--offset', (pull * .53) + '%')
@@ -229,6 +234,7 @@ addEventListener('resize', measure)
 addEventListener('scroll', onScroll, {passive: true})
 reduced.addEventListener('change', () => { revert(); visibility(); measure() })
 film.addEventListener('seeked', () => {
+  if (film.paused) reflect()
   if (mode === 'scroll' && model.frame > 0 && !reduced.matches && !saveData) film.classList.add('live')
   schedule()
 })
@@ -298,6 +304,13 @@ function playLabel(paused) {
   watch.querySelector('span').textContent = label
   watch.querySelector('use').setAttribute('href', paused ? '#play' : '#pause')
 }
+const light = $('#reflected').getContext('2d', {alpha:false})
+// Blend the light of successive frames into the margin around the film.
+function reflect() {
+  if (!light || mode !== 'cinema' || innerHeight < innerWidth || film.readyState < 2) return
+  light.globalAlpha = film.paused ? 1 : .18
+  light.drawImage(film, 0, 0, 4, 4)
+}
 let playback
 function advance() {
   cancelAnimationFrame(playback)
@@ -307,8 +320,10 @@ function advance() {
     if (frame >= 140) return stop()
     frameCamera(frame)
   }
+  if (frame !== model.frame) reflect()
   model.frame = frame
   if (mode === 'cinema') {
+    if (innerHeight >= innerWidth) frameCamera(frame)
     track.value = frame
     track.style.setProperty('--percent', frame / last * 100 + '%')
   }
@@ -347,6 +362,7 @@ function start(kind) {
   rest()
   if (kind === 'cinema') {
     stage.classList.add('cinema')
+    frameCamera(0)
     $('.seek').hidden = $('#leave').hidden = false
   } else impact.disabled = true
   film.playbackRate = kind === 'slow' ? .35 : 1
@@ -370,6 +386,9 @@ film.addEventListener('pause', () => { if (mode === 'cinema') playLabel(true) })
 film.addEventListener('ended', () => stop(true))
 impact.addEventListener('click', () => start('slow'))
 watch.addEventListener('click', () => start('cinema'))
+$('#wide').addEventListener('click', event => {
+  event.currentTarget.setAttribute('aria-pressed', stage.classList.toggle('wide'))
+})
 $('#leave').addEventListener('click', () => stop())
 track.addEventListener('input', () => {
   film.currentTime = track.valueAsNumber / fps

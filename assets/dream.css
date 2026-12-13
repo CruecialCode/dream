@@ -177,7 +177,11 @@ footer { bottom: max(var(--pad), env(safe-area-inset-bottom)) }
 .story .encounter { width: 28vw; left: 6.5vw; top: 45% }
 .story .encounter h2 { font-size: min(4.7vw, 9svh) }
 .story .return { width: 29vw; left: 6.5vw }
-#leave { position: absolute; top: var(--pad); right: var(--edge); z-index: 3 }
+#wide, #leave { position: absolute; top: max(var(--pad), env(safe-area-inset-top)); z-index: 3 }
+#leave { right: max(var(--edge), env(safe-area-inset-right)) }
+#reflected { display: none }
+#wide { display: none; left: max(var(--edge), env(safe-area-inset-left)) }
+#wide[aria-pressed=true] .ic { transform: rotate(90deg) }
 .seek { position: absolute; bottom: var(--pad); left: 20%; width: 60%; display: flex; align-items: center; height: 44px; z-index: 3 }
 input[type=range] { appearance: none; background: linear-gradient(90deg, var(--ivory) var(--percent,0%), #ffffff70 0) center / 100% 2px no-repeat; margin: 0; height: 40px; width: 100%; cursor: pointer }
 input[type=range]::-webkit-slider-thumb { appearance: none; width: 12px; height: 12px; background: var(--ivory); border-radius: 50% }
@@ -191,9 +195,8 @@ input[type=range]::-moz-range-thumb { width: 12px; height: 12px; border: 0; back
 }
 .cinema :is(header,.meter,.story,#next) { visibility: hidden }
 .cinema .shade { opacity: 0 }
-.cinema .ocean video { object-fit: contain }
-.cinema .ocean { background-color: #03060f }
-.cinema #still { object-fit: contain }
+.cinema .ocean :is(#still,#descent) { object-fit: contain; object-position: center }
+.stage.cinema, .cinema .ocean { background: #03060f }
 body:has(dialog[open]) { overflow: hidden }
 
 dialog {
@@ -292,7 +295,7 @@ blockquote { font-size: clamp(1.85rem, 5.1svh, 2.55rem); letter-spacing: -.031em
   #substitution.portrait video { object-position: 60% center }
 }
 @media (max-aspect-ratio: 4/5), (max-width: 650px) and (orientation:portrait) {
-  .stage { --pan: 68%; background: linear-gradient(#0e1023, #05091a) }
+  .stage { --pan: 69%; background: linear-gradient(#0e1023, #05091a) }
   .stage:not(.cinema) .ocean {
     top: var(--offset, 0);
     height: var(--height, 89%);
@@ -329,6 +332,29 @@ blockquote { font-size: clamp(1.85rem, 5.1svh, 2.55rem); letter-spacing: -.031em
   #watch { margin-right: -9px }
   #sound span:last-child, #watch span { display: none }
   #watch .ic { width: 1.4em; height: 1.4em }
+}
+@media (orientation: portrait) {
+  .cinema #wide { display: inline-flex }
+  .cinema #reflected {
+    display: block;
+    position: absolute;
+    top: 37.5%;
+    left: 37.5%;
+    width: 25%;
+    height: 25%;
+    filter: blur(14px);
+    transform: scale(4.6);
+    opacity: .43;
+    pointer-events: none;
+  }
+  .cinema.wide .ocean { background: transparent }
+  .cinema:not(.wide) .ocean {
+    top: 50%;
+    transform: translateY(-50%);
+    height: var(--height);
+    mask-image: linear-gradient(transparent, black 14% 86%, transparent);
+  }
+  .cinema:not(.wide) .ocean :is(#still,#descent) { object-fit: cover; object-position: var(--pan) center }
 }
 @media (max-height: 680px) and (orientation: portrait) {
   :root { --pad: 10px }
