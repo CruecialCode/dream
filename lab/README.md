@@ -41,6 +41,12 @@ The “seeds” are bubbles in glass. The worker takes the day’s habit home. R
 
 Try the [market kit](../examples/market/) for a proof you can print. The sign and measuring cards are an edited design using the full fictional terms. They go beyond either model’s short answer. The [darkroom](../examples/darkroom/) shows a separate handoff from a development draft of Yoink.
 
+## Would they open the same records again?
+
+On each fresh brief, Astra and Gemini agreed on which four records to open, with and without Dream. We asked each to pick again with the list reversed, then again with the original order. All 16 repeat selections matched their original sets. Two briefs tell us little about searching a real archive. We didn’t ask for new answers or votes.
+
+Run `python3 lab/order.py` to check the [saved selections](order.json) offline. To repeat a trial, copy its full hash from that output, configure the adapter below, create `lab/runs/` and run `python3 lab/order.py --trial HASH --adapter lab/compatible.py --out lab/runs/order.json`. This sends the brief, titles and any skill instructions to that provider twice.
+
 ## What the models saw
 
 We used `gpt-6.3-astra` and `gemini-4-carbon` as both builders and critics, through a Chat Completions adapter. One delivery per model, brief and condition. Fresh calls, provider defaults, no shared conversation. The candidate gets the text of [SKILL.md](../skills/dream/SKILL.md). The previous release gets its own instructions and the unaided arm gets neither. No reference guides, browsing or tools are available in this exercise.
@@ -60,6 +66,7 @@ Use Python 3.10+ from this repository’s root. The [recorded answers and votes]
 python3 -m unittest discover -s lab
 python3 lab/report.py
 python3 lab/report.py --models
+python3 lab/order.py
 python3 lab/report.py --case repair
 ```
 
