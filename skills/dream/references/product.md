@@ -12,6 +12,8 @@ Check the production version at the smallest useful size, in motion, with a long
 
 Aim at the painted mark. Click the first, middle and last star in a rating, then compare each fill with its focus ring and announced value. A correct hit area can hide a misplaced glyph. Scroll over a live control, a completed row and the space beside it. Does the same page move each time?
 
+Open the toolbar over the first sentence after a two-line title. Capture the title, selection and following line together before, during and after the edit. Move the selection to the last visible line and repeat at enlarged size. Did fixing the collision below hide the title above? Click the relocated tool, undo, and compare the caret, scroll position and both neighboring lines.
+
 ## Make the disagreement productive
 
 An engineer wants instant feedback. An editor wants the truth. A designer wants one beautiful gesture. Separate acknowledgment from acceptance. Let the object follow the hand immediately. Save the receipt for when the other person can actually use it. Try a rejection and a retry. A sound can contradict an otherwise perfect screen.
