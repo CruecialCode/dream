@@ -2,7 +2,7 @@
 
 [Try the edit](https://cruecialcode.github.io/dream/#writing) or [take this brief to your own chat](https://cruecialcode.github.io/dream/#story).
 
-Two fresh Codex sessions got the same 150-word assignment. One also got [Dream](../skills/dream/SKILL.md). Both worked from the story alone. We shuffled their replies and gave the brief and both answers to a third session without saying where either came from.
+Two fresh Codex sessions got the same 150-word assignment. One also got [the version of Dream used for the original study](https://github.com/CruecialCode/dream/blob/v2.0.0/skills/dream/SKILL.md). Both worked from the story alone. We shuffled their replies and gave the brief and both answers to a third session without saying where either came from.
 
 Which answer would you keep?
 

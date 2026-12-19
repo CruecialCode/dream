@@ -8,6 +8,7 @@ const copyBrief = $('#copy-brief')
 const skillPath = 'skills/dream/SKILL.md'
 const examples = {
   own: '',
+  market: 'I’m starting a potting mix business for people with apartments. We get one table at a neighborhood market, one person and $90. Make it unusually good. Give me something I can use on Saturday.',
   recipe: 'I’m editing a cookbook for first-time bakers. The ingredients list says “60 g chopped walnuts.” Which line should we print? Give me a test I could use on the next recipe too. Keep the answer under 150 words.\n\nA. Fold in the walnuts, reserving half for the topping.\n\nB. Set aside half the walnuts for the topping. Fold the rest into the batter.',
   story: "I need to decide which version of this short story to print.\n\nAfter the funeral\n\nI rang Dad’s mobile to hear his voice. Somewhere in my coat, his phone started ringing.\n\nThe other draft has “the house” where this one has “my coat”.\n\nWhat should I print if I want the last line to make someone reread the first? And if the assignment is to make a room feel empty? Decide each on its own. Show me the thing I might miss and give me a test I can actually use on my next story. Keep the reply under 150 words.",
   photography: 'I’m choosing a cover. Compare the two framings in the picture I attach. If the story is about the height of the platform, which one earns the cover? Now make it about the diver’s composure. Would you change your pick? Give me a test I can use on another picture.',
@@ -120,6 +121,7 @@ function refresh() {
 function choose(key) {
   starter.value = key
   $('#frames').hidden = key !== 'photography'
+  $('#market-kit').hidden = key !== 'market'
   brief.value = drafts.get(key) ?? examples[key]
   refresh()
 }
@@ -130,8 +132,9 @@ async function loadSkill() {
     const response = await fetch(skillPath)
     const text = (await response.text()).replace(/^---[\s\S]*?\n---\s*/, '').trim()
     if (!response.ok || !text.startsWith('# Dream\n')) throw Error()
-    skill = text
-    $('#instructions').textContent = text
+    // The pasted prompt lives outside the checkout.
+    skill = text.replaceAll('](references/', '](https://github.com/CruecialCode/dream/blob/main/skills/dream/references/')
+    $('#instructions').textContent = skill
     copyBrief.disabled = false
   } catch {
     $('#instructions').textContent = 'Couldn’t load Dream.'

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080d1e">
   <title>Dream — An AI skill for better taste</title>
-  <meta name="description" content="Dream studies exceptional work in any field and turns the choices that set it apart into tests for your own work. Free and open source.">
+  <meta name="description" content="Dream helps your agent discover what would make an idea exceptional, try competing versions and build the best one. Free and open source.">
   <link rel="canonical" href="https://cruecialcode.github.io/dream/">
   <link rel="icon" href="assets/eye.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/film/empress.webp" fetchpriority="high">
@@ -20,7 +20,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="module" src="src/dive.js?v=f34bf30937"></script>
+  <script type="module" src="src/dive.js?v=aaecd415b5"></script>
   <noscript><style>button,.meter,.stage section:not(.opening){display:none!important} main{height:auto!important} .stage{position:relative!important} .links{justify-content:end}</style></noscript>
 </head>
 <body>
@@ -91,7 +91,7 @@
         </section>
         <section class="return" inert>
           <h2>What would <br>you keep?</h2>
-          <p>Dream studies the best work in a field and turns what sets it apart into a test for yours.</p>
+          <p>Dream studies the best work in a field. Then it tries competing ideas and makes one of your own.</p>
           <button class="pill" data-open="install">Get Dream <svg class="ic"><use href="#arrow"/></svg></button>
           <button class="line" data-brief="own">Try in chat</button>
         </section>
@@ -126,7 +126,7 @@
     </div>
   </main>
   <noscript><article><h2>Give your agent better taste</h2>
-    <p>Dream studies exceptional work, tries a rival and gives you a test you can use again.</p>
+    <p>Dream studies exceptional work, tries competing ideas and builds the strongest one.</p>
     <p><a href="assets/film/descent.mp4">Watch the dive</a> · <a href="skills/dream/SKILL.md">Read the skill</a></p>
     <p>Install in your project with <code>npx skills add CruecialCode/dream</code>.</p>
   </article></noscript>
@@ -145,7 +145,7 @@
         </div>
         <section id="film">
           <h2>Which shot would you open on?</h2>
-          <p>A fresh Codex session got Dream and these six frames. Here’s the full reply.</p>
+          <p>A fresh Codex session got Dream 2 and these six frames. Here’s the full reply.</p>
           <details>
             <summary>Read the brief</summary>
             <p>I’m cutting a short fantasy film. I want the audience to hold its breath before a dive. Should I open on A or B? In the next shot I want the jellyfish to feel impossibly big. C or D? Tell me a test I could carry to another shot. Finally try it on E and F. What did it miss?</p>
@@ -173,7 +173,7 @@
           <blockquote>I rang Dad’s mobile to hear his voice. Somewhere in <button id="swap">my coat</button>, his phone started ringing.</blockquote>
           <button class="line" id="change"><svg class="ic"><use href="#exchange"/></svg>Swap two words</button>
           <p id="meaning" aria-live="polite"></p>
-          <p>Dream kept the coat for a reread and the house for an empty room. <a href="https://github.com/CruecialCode/dream/blob/main/examples/story.md">See the blind comparison</a>.</p>
+          <p>Dream 2 kept the coat for a reread and the house for an empty room. <a href="https://github.com/CruecialCode/dream/blob/main/examples/story.md">See the blind comparison</a>.</p>
           <button class="pill" data-brief="writing">Try this in chat <svg class="ic"><use href="#arrow"/></svg></button>
         </section>
         <section id="queue" hidden>
@@ -208,6 +208,7 @@
         <label for="starter">Pick a starting point</label>
         <select id="starter">
           <option value="own">Your own work</option>
+          <option value="market">Business · A little dirt</option>
           <option value="recipe">Baking · Which step first?</option>
           <option value="story">Fiction · After the funeral</option>
           <option value="writing">Fiction · Compare endings</option>
@@ -218,6 +219,7 @@
           <option value="coffee">Coffee · The blind tasting</option>
         </select>
         <textarea id="brief" aria-label="Your brief" rows="6" placeholder="What are you making? Who’s it for?"></textarea>
+        <p id="market-kit" class="fine" hidden><a href="examples/market/market.pdf" target="_blank" rel="noopener">Print the sign and four take-home cards (PDF)</a></p>
         <p id="frames" class="fine" hidden><button class="policy" id="save-frames">Save both frames</button> and attach them to your chat.</p>
         <details>
           <summary>Read the included skill</summary>

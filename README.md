@@ -1,55 +1,53 @@
-[![Dream. A diver in scarlet stands above a sea of stars.](assets/dream.jpg)](https://cruecialcode.github.io/dream/)
+[![Dream. A diver stands above a sea of stars.](assets/readme.jpg)](https://cruecialcode.github.io/dream/)
 
-# Dream
+# What would make this great?
 
-Dream is an open-source skill for teaching an AI agent what exceptional work looks like in a field. It studies the choices great practitioners make and gives you a way to test those choices on your own work.
+Dream is an agent skill that tries competing ideas and makes the strongest one. Bring a rough idea, a piece of work you’re stuck on or two very good options you can’t choose between.
 
-[Take the dive](https://cruecialcode.github.io/dream/) · [Try it in chat](https://cruecialcode.github.io/dream/#recipe) · [Read the skill](skills/dream/SKILL.md)
+[Take the dive](https://cruecialcode.github.io/dream/) · [Try it in chat](https://cruecialcode.github.io/dream/#market) · [Read the skill](skills/dream/SKILL.md) · [Download the ZIP](https://github.com/CruecialCode/dream/releases/latest/download/dream.zip)
 
 ```sh
 npx skills add CruecialCode/dream
 ```
 
-Run that in your project folder. Choose your agents, then type `$dream` in Codex or `/dream` in Claude Code. You can also [download the skill](https://github.com/CruecialCode/dream/releases/latest/download/dream.zip) and put the `dream` folder in `.agents/skills/` or `.claude/skills/`.
+Use `$dream` in Codex or `/dream` in Claude Code. Or put the ZIP’s whole `dream` folder in `.agents/skills/` or `.claude/skills/`. [Upgrading from Dream 2?](https://github.com/CruecialCode/dream/releases/tag/v3.0.0)
 
-## What would you fight to keep?
+## Say you sell dirt.
 
-[Jimmy Chin describes placing a person in a landscape to give it scale.](https://www.commarts.com/features/jimmy-chin) We tried that underwater.
+> **$dream** I’m starting a potting mix business for people with apartments. We get one table at a neighborhood market, one person and $90. Make it unusually good. Give me something I can use on Saturday.
+
+You could make a beautiful bag. Follow the customer onto the bus and up three flights of stairs. Suppose half the bag lives under the sink until they move.
+
+What if the best thing about your shop was how little dirt you let people buy?
+
+What does the sign say? What if they don’t know how big the pot is? Can one person handle a line? How often can you talk someone out of a sale and still pay yourself?
+
+[Run the Saturday pilot](examples/market/) · [Print the sign and four take-home cards](examples/market/market.pdf)
+
+## Or take the diver out.
 
 [<img src="assets/film/medusa.webp" alt="A diver beside a giant jellyfish" width="49%">](https://cruecialcode.github.io/dream/#film)
 [<img src="assets/film/vanish.webp" alt="The same jellyfish without the diver" width="49%">](https://cruecialcode.github.io/dream/#film)
 
-Take the diver away. The jellyfish fills just as much of the frame. Could it fit in your hand?
+[Jimmy Chin talks about putting a person in a landscape to give it scale.](https://www.commarts.com/features/jimmy-chin) Take her out of this one. Could the jellyfish fit in your hand?
 
-Now try it again.
-
-[<img src="assets/film/abyss.webp" alt="The diver and a sea dragon meet each other’s gaze" width="49%">](https://cruecialcode.github.io/dream/#film)
-[<img src="assets/film/alone.webp" alt="Tiny fish swim around the dragon. The diver is gone." width="49%">](https://cruecialcode.github.io/dream/#film)
+[<img src="assets/film/abyss.webp" alt="A diver and a sea dragon meeting each other’s gaze" width="49%">](https://cruecialcode.github.io/dream/#film)
+[<img src="assets/film/alone.webp" alt="Fish beside the dragon, with the diver removed" width="49%">](https://cruecialcode.github.io/dream/#film)
 
 The fish still tell you the dragon is enormous. So why keep her?
 
-> What the test missed is the look between them. Her chin tips up toward that amber eye. Suddenly I’m waiting to see which of them moves first.
+Her chin tips up toward that eye. Now I’m waiting to see which of them moves first.
 
-That came from a [fresh Codex session with Dream and six frames](https://cruecialcode.github.io/dream/#film). A useful test should tell you where it stops working.
+[Watch the scene](https://cruecialcode.github.io/dream/#film) · [Try a two-word edit](examples/story.md) · [Move a five-second wait](https://cruecialcode.github.io/dream/#queue) · [Try two Rust fixes that both compile](examples/compiler.md)
 
-## Give it a close call
+## When there’s something you already love
 
-Attach your work. If you have an earlier version, a rejected alternative or a reason someone fought for a detail, include it.
+[Yoink](https://github.com/CruecialCode/yoink-skills) studies the original and builds a faithful starting point. Dream takes it somewhere new. Each works on its own.
 
-> $dream What would make the best people in this field wish they’d made it? Show me where my draft falls short. Give the strongest alternative a real try. What would you change, what would you defend, and how could I tell if you’re right?
+> **$yoink** Show me how Sana Learn handles a course update after I finish.
+>
+> **$dream** Keep my completion. Make sure I don’t miss the one thing that changed.
 
-| Your decision | Try it |
-| --- | --- |
-| Which ending earns a reread? | [Move a phone from a coat to a house.](https://cruecialcode.github.io/dream/#writing) Then change the assignment to making a room feel empty. |
-| Which slowdown costs more? | [Move a five-second stall through a queue.](https://cruecialcode.github.io/dream/#queue) The last person always gets in at 75 seconds. |
-| Which fix actually works? | [Run two repairs to a Rust program.](examples/compiler.md) Both compile. Only one prints what was asked for. |
-| Will a beginner get this recipe right? | [Try the walnut test.](https://cruecialcode.github.io/dream/#recipe) Stop reading at the first moment you can act. |
-| Which one would **I** pick? | [Show it decisions you’ve made.](https://cruecialcode.github.io/dream/#taste) Hold back one choice and see if it can predict it. |
+[You passed. The ferry moved.](https://cruecialcode.github.io/dream/examples/after-class/) Try the same update four ways.
 
-## Does Dream help?
-
-We gave two fresh sessions the same story and two editorial assignments. Only one had Dream. Both picked the same endings. The difference was how they proposed testing them. [Read both replies before revealing which was which.](examples/story.md)
-
-That’s one comparison with one model reviewer. We’d love a case where you got a beautifully reasoned answer and still made a different choice. [Share the alternatives and the detail Dream missed.](https://github.com/CruecialCode/dream/issues/new) Only post work you can make public.
-
-[MIT](LICENSE) · [Film, sources and site credits](assets/credits.md)
+[Judge a pair yourself](https://cruecialcode.github.io/dream/lab/) · [How we test and prune Dream](lab/) · [Film, sources and credits](assets/credits.md) · [MIT](LICENSE)

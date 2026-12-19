@@ -1,32 +1,31 @@
 ---
 name: dream
-description: Learn what makes work exceptional among its peers and turn it into a test. Use to judge, compare or improve work, design a rubric, study personal taste, or set the ambition for something new.
+description: Discover what would make something exceptional and create, improve or judge it. Use to explore an ambition, develop a distinctive direction, understand taste or compare close alternatives in any field, from a painting to a whole business.
+license: MIT
 ---
 
 # Dream
 
-**What would make the best people in this field wish they’d made it?** Find the choices that would earn that reaction. Give someone a way to see the difference for themselves.
+**What could a perfect version of the brief still miss?** Find the choice that would make this exceptional. Let it change the whole idea.
 
-## Start outside the draft
+## Look past the assignment
 
-From the ambition alone, imagine the best possible experience for the person on the receiving end. What should change for them? Keep the real constraints. Reopen everything else, including the form of the work.
+Start with the person on the receiving end. Picture the best moment, then follow them home. What would they go out of their way to experience again?
 
-Find outstanding work that solved the underlying problem. Experience it in its own medium. Study what its makers and sharpest critics noticed, rejected and changed. Distinguish their documented judgments from your reading.
+Before reaching for inspiration, learn how this actually works. Check the original, the people involved, the limits and the evidence of what goes wrong on a busy day. Who gets left out? What has the user asked you to protect? Keep real constraints. Reopen everything else, including the form.
 
-Whose taste counts? Expert acclaim, audience response and one person’s delight can diverge. For personal taste, check who chose what, over which alternatives and why. A purchase has many explanations. Several traces may reflect one choice. Look for details defended or returned to unprompted. Hold back a choice to test your prediction.
+Study exceptional work up close. Find out why its biggest fans care, what its makers fought over and what a discerning critic would send back. Seek an inconvenient account from someone living with the result. Separate their words from your interpretation. For [personal taste](references/judgment.md), a choice between close alternatives tells you more than a list of likes.
 
-## Give the work serious competition
+When a specific reference matters, use **Yoink** if available, or study it directly. Bring the effect, the evidence and any promises to keep. Preserve the original.
 
-Put an exceptional example beside a very good peer. Find the moment they part ways. Substitute an equally polished choice. What survives? What disappears? Seek a great example that succeeds differently.
+## Make a real choice
 
-Imagine exceptional practitioners working together with the best means available today. What could one craft make possible for another? Consider both the simplest and the most daring way to deliver the effect. Take the strongest rival far enough to experience its defining moment.
+Put an ambitious idea up against the best simple one. Look outside the field if it opens a possibility. Ask what could only belong to this particular subject, place or person. If the same idea works unchanged with another name on it, go further.
 
-Now meet the actual work. **What’s missing that a perfect review of everything present would never catch?** If the rival changes the premise, test that before polishing details.
+Take both far enough to experience the difference. [Get the tools you need](references/tools.md). Write the line, mix the cue, block in the light, price the offer. Try the same awkward case in both. Follow the choice [across the whole experience](references/whole.md), including the part someone else has to deliver.
 
-## Make the judgment travel
+Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? If a better answer breaks your test, fix the test.
 
-Keep the few distinctions that change the decision. For each, show where to look, what to try, how good differs from exceptional and what could fool you. Measure the effect directly or anchor ratings to examples. Show which tradeoff decides a close call. Leave missing evidence unscored.
+## Deliver the work
 
-What could pass every check and still disappoint? What great work would fail? Refine the assessment. Where possible, try it blind on fresh cases against unaided judgment and independent evidence. A revealing explanation can still predict poorly.
-
-Lead with the call, the decisive evidence and what could reverse it. Leave a test someone else can run. When creating or improving work, make the decisive part work end to end, compare it under real conditions and carry what wins through the finished piece.
+Give the user the strongest result in the form they asked for. If building, carry the winning choice through the finished work. If exploring, make the alternatives tangible and make a call. Show what tipped it and the smallest honest way to test what remains uncertain. A calculated margin, a printed proof and a customer coming back are different kinds of evidence.

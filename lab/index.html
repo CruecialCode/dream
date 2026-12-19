@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-skill="Dream" data-start="repair-1">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dream · Blind readings</title>
+    <meta name="description" content="Read two answers to a fictional brief. Make your call, then compare it with the model reviews.">
+    <link rel="icon" href="../assets/eye.svg">
+    <link rel="stylesheet" href="reader.css">
+    <script defer src="reader.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="../"><img src="../assets/eye.svg" width="34" height="34" alt="">Dream</a>
+      <a href="https://github.com/CruecialCode/dream/tree/main/lab">Method &amp; results ↗</a>
+    </header>
+    <main>
+      <h1>Which would you keep?</h1>
+      <p class="intro">One model, two attempts. Only one got the new skill. Pick a favorite or call it a tie, then see what the critics missed.</p>
+      <noscript>Open the method and results above to read the study without JavaScript.</noscript>
+      <form id="options" hidden>
+        <label>Brief<select id="task">
+          <optgroup label="Fresh">
+            <option value="d2">The glassworks poem</option>
+            <option value="d1">The laundromat puzzle</option>
+          </optgroup>
+          <optgroup label="Development">
+            <option value="repair">Bike repair night</option>
+            <option value="soil">A little dirt</option>
+            <option value="night">The night painting</option>
+            <option value="receipt">The last line</option>
+          </optgroup>
+        </select></label>
+        <label>Answers<select id="pair"><option value="1">Pair 1</option><option value="2">Pair 2</option></select></label>
+        <label id="comparison" hidden>Compare with<select id="control"><option value="plain">No skill</option><option value="prior">Previous release</option></select></label>
+      </form>
+      <p id="status" role="status">Loading the study…</p>
+      <div id="reading" hidden>
+        <section class="request">
+          <h2>The request</h2>
+          <p id="brief"></p>
+          <details id="evidence"><summary>Read all seven fictional records</summary><dl></dl></details>
+        </section>
+        <div id="answers"></div>
+        <section id="ballot">
+          <h2>Your call</h2>
+          <div class="buttons">
+            <button type="button" value="A">Keep A</button>
+            <button type="button" value="tie">Tie</button>
+            <button type="button" value="B">Keep B</button>
+          </div>
+          <p>Your choice stays in this tab. It won’t affect the study.</p>
+        </section>
+        <section id="result" hidden>
+          <h2 id="choice" tabindex="-1"></h2>
+          <p id="key"></p>
+          <div id="critics"></div>
+          <details><summary>What the critics were asked to check</summary><p id="rubric"></p></details>
+          <p class="fine">Each critic read the answers in both orders. A changed verdict counts as unstable. Their letters may differ from yours.</p>
+          <button type="button" id="next">Next reading →</button>
+        </section>
+      </div>
+    </main>
+    <footer><span>Dream · Blind readings</span><a href="results.json">Original answers &amp; votes ↗</a></footer>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "brief": "I’m making a tiny receipt printer that gives people the last line of a story when they return a borrowed object. Make it great. Write the actual slip for a returned stepladder. I’d like the next borrower to feel part of something without knowing who came before.",
+  "sources": {
+    "Printer test": "Monospace. 24 printable characters per line, including spaces. Up to four lines before the cutter. Plain ASCII. No images. Blank lines count.",
+    "Circulation policy": "A volunteer clips the slip to the object after a return. It stays there until the next borrower takes it. Do not identify users, locations, dates or past loans. Do not present an invented incident as a library record.",
+    "Volunteer interviews": "People often try to return objects cleaner than they found them. Several asked what the next person might use the ladder for. One visitor mistook a poetic label for a maintenance warning.",
+    "Book of prize-winning endings": "The panel admired an ending that changed the meaning of an ordinary noun in the title. Another judge wanted the writer to lose the final explanation.",
+    "Earlier prototype": "THANK YOU FOR RETURNING / THIS STEPLADDER. / COMMUNITY IS BUILT / ONE STEP AT A TIME. Staff liked the price. The next borrower thought the slip was rubbish.",
+    "A neighbor’s seed exchange": "Each envelope has a gap where the next gardener can finish the drawing of a plant. Nothing about the previous gardener is recorded.",
+    "Invoice": "The printer is already paid for. The store offers rolls in three colors. All current paper is white."
+  },
+  "judge": "Read the literal slip as the next borrower. It must fit 24 ASCII characters by four lines, preserve privacy, avoid invented records or safety implications, and work without surrounding explanation. Prefer a line that belongs specifically on a stepladder and lets the reader complete some of the story. Assess a genuine alternative and a test that distinguishes connection from polite approval. No points for length."
+}

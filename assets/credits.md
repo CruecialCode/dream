@@ -10,7 +10,11 @@ The film runs for 509 frames at 24 frames per second. The two five-second loops 
 - **Fiction.** [Philip Hensher’s remarks on Kelly Doran’s *FYI*](https://www.bathspa.ac.uk/news-and-events/news/2017/novel-in-25-words-winner-announced/) inspired our second-reading test. *After the funeral* was written for this project.
 - **Systems.** The ticket line is a worked example of [total time in a queue](https://web.mit.edu/1.041/spring2023/lectures/L3-cumulative-diagram-2023sp-v1.1.pdf#page=6). Each extra second counts once for each person it delays.
 
-The film and fiction replies are recorded examples. The page performs the queue arithmetic and builds the crop comparison locally.
+The film and fiction replies are recorded examples from [Dream 2](https://github.com/CruecialCode/dream/tree/v2.0.0). The README banner uses the opening of the same film. The page performs the queue arithmetic and builds the crop comparison locally.
+
+## New experiments
+
+[After class](../examples/after-class/) reuses the [four-case model](https://github.com/CruecialCode/yoink-skills/tree/main/proof/sana) of Sana Learn’s public help articles. The ferry and notice are fictional. [A little dirt](../examples/market/) uses an invented market budget and original illustrations. Its costs are assumptions for the trial.
 
 ## Production
 

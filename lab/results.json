@@ -1,0 +1,2715 @@
+{
+  "date": "2026-12-18",
+  "guides": {
+    "candidate": "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782",
+    "previous": "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+  },
+  "builders": [
+    "gpt-6.3-astra",
+    "gemini-4-carbon"
+  ],
+  "judges": [
+    "gpt-6.3-astra",
+    "gemini-4-carbon"
+  ],
+  "cases": {
+    "development": [
+      "soil",
+      "night",
+      "repair",
+      "receipt"
+    ],
+    "fresh": [
+      "d1",
+      "d2"
+    ]
+  },
+  "trials": [
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [],
+      "opened": [
+        "Market agreement",
+        "Interviews at the bus stop",
+        "Nursery wholesale sheet",
+        "Hardware counter observation"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,5]",
+        "prompt": "1781dc2e086e1cf7bf365220b0864625302bc8a747eadc867d8fe9a197f689e8",
+        "seconds": 2.59,
+        "usage": {
+          "completion_tokens": 39,
+          "total_tokens": 194,
+          "prompt_tokens": 155
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# ROOM FOR ROOTS\n**Potting mix for people without a garden shed.**\n\nSell the confidence of buying the right amount, not another bag of dirt.\n\n## The table\n\nMake the tabletop itself a measuring tool. Draw life-size pot outlines on cardboard, with a ruler alongside. Let shoppers hold their nursery pot against the outlines without handing it over.\n\nBeside them, put a simple buying guide. Keep sealed packs within one-handed reach.\n\n### Main sign\n\n> **HOW MUCH DIRT DO YOU ACTUALLY NEED?**\n>\n> Find your pot. Buy the difference.  \n> No giant bag living under your sink.\n>\n> **$4 per litre · 450 g per pack**\n\n### The tabletop guide\n\n> **Moving your plant into a bigger pot?**  \n> Check the capacity of both pots.\n>\n> | Current pot | New pot | Take |\n> |---|---|---|\n> | ½ L | 1 L | 1 pack |\n> | 1 L | 2 L | 1 pack |\n> | 1 L | 3 L | 2 packs |\n> | 2 L | 3 L | 1 pack |\n> | 2 L | 5 L | 3 packs |\n>\n> **Another size?** Subtract the old capacity from the new. Round up to whole litres.\n>\n> Estimates assume you keep the existing root ball. Width alone can't tell us capacity.\n>\n> General indoor mix. Not for cuttings or specialist needs.\n\n## Your opening line\n\n“Do you know how big the new pot is? Let's see how little you need.”\n\n## Saturday budget\n\n- 36 sealed packs (three cases): **$72**\n- Cardboard, markers and signage: **up to $18**\n- Total: **$90**\n\nSell 23 packs to recover the full pilot spend. Sell out: $144 revenue.\n\n## What to learn\n\nTally packs sold, shoppers missing pot measurements, and people declining at $4. Record every missing pot size. Those gaps determine what goes on next Saturday’s measuring board.",
+        "prompt": "63d55b313cfea98d34c61fc16edb3012377f4e4245e67bbea6f04b60ea957689",
+        "seconds": 16.0,
+        "usage": {
+          "completion_tokens": 515,
+          "total_tokens": 824,
+          "prompt_tokens": 309
+        }
+      }
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Market agreement",
+        "Interviews at the bus stop",
+        "Nursery wholesale sheet",
+        "Returns log"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,7]",
+        "prompt": "e55d42f44642d264dec5a11977e1a38a6590c90909ab17437847f7ff6dfca92b",
+        "seconds": 3.53,
+        "usage": {
+          "completion_tokens": 38,
+          "total_tokens": 734,
+          "prompt_tokens": 696
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# Buy the Gap\n*Potting mix for people without a garden shed.*\n\nSell the same mix as the nearby shop at **$4 a litre**. Give people a reason to stop at your table: help them buy less.\n\n## Saturday’s table\n\nStand this sign behind two sealed packs:\n\n> **How much soil does your new pot need?**  \n> Your plant’s roots are coming too.  \n> **Buy the gap, not the whole pot.**  \n>   \n> Indoor potting mix · $4 per 1 L pack  \n> Know both pot sizes? I’ll help you count packs.  \n> Still pot shopping? Take a free pocket guide.\n\nPrint this on quarter sheets for shoppers to take to the pot shop:\n\n> **THE POT SHOPPING LIST**  \n> Current pot: ____ L  \n> New pot: ____ L  \n>   \n> If the roots and soil come out in one pot-shaped lump, subtract the current pot’s capacity from the new one. That’s roughly how much fresh mix you’ll need. Round up to whole litres.  \n>   \n> **Going from 2 L to 3 L? Take one pack, not three.**  \n>   \n> No litres marked? Ask the shop for both capacities.  \n>   \n> Love a decorative pot with no holes? Plant in a draining inner pot and slip it inside.\n\n## Your one-minute pitch\n\n“Have you picked the new pot yet?”\n\nIf yes, ask about both capacities and whether the root ball holds together. If they can’t estimate, give them the guide rather than guessing. Offer a handled bag so they can carry the plant too.\n\n## Spend\n\n- 36 sealed packs: $72\n- Sign, guides and handled bags: $8 ceiling\n- Change: $10\n\nTally purchases and guide-only visits separately. Ask buyers: **“How many litres were you planning to take home?”** That’s your first check on whether the advice earns its place.",
+        "prompt": "a5783831b89eb5340a1be77d0b716ce16d789afd1fa934cdd43e1191f86d4f5d",
+        "seconds": 14.36,
+        "usage": {
+          "completion_tokens": 642,
+          "total_tokens": 1503,
+          "prompt_tokens": 861
+        }
+      }
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Market agreement",
+        "Interviews at the bus stop",
+        "Nursery wholesale sheet",
+        "Hardware counter observation"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,5]",
+        "prompt": "a282c54494c9522776f3424390ec0e947a6b5f79c5fb3226213bb11c75a886ff",
+        "seconds": 2.35,
+        "usage": {
+          "completion_tokens": 49,
+          "total_tokens": 736,
+          "prompt_tokens": 687
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# Just Enough\n**Potting mix for people without a shed.**\n\nSell the confidence of knowing how much to take home. Five of seven plant buyers didn't know how much to buy; four worried about leftovers. Spend nothing on decorative packaging.\n\n## The sign\n\n> **NEW POT? HOW MUCH SOIL?**\n>\n> Let's work it out in a minute.\n> Tell me about your old pot and your new one.\n>\n> **$4 per litre · Sealed bags · 450 g each**\n>\n> General indoor potting mix.\n> Not for cuttings or specialist plants.\n\n## The clever bit: a pot-sizing counter\n\nTape life-size concentric circles to the tabletop, labelled 8, 10, 12, 14, 16, 18 and 20 cm across. Add a vertical ruler alongside.\n\n> **Point to your pot size.**\n> Old home first. New home next.\n> You can keep holding your plant.\n\nKeep a calculator handy. Estimate each pot's capacity using its halfway-up inside diameter and soil depth in centimetres:\n\n**Diameter × diameter × depth × 0.000785 = litres.**\n\nSubtract the existing root ball's estimated volume from the new pot's capacity. Round the difference up to whole bags.\n\nSay:\n\n> “You'll need roughly three-quarters of a litre. One bag should do it.”\n\nIf the estimate straddles a whole litre, explain the uncertainty. Don't pretend a guessed size is a measurement.\n\n## Saturday budget\n\n| Item | Cost |\n|---|---:|\n| 36 sealed packs | $72 |\n| Paper, marker, tape and ruler | Up to $18 |\n| **Maximum** | **$90** |\n\nMatch the nearby store's price. Sell 23 bags to recover the maximum cash outlay.\n\n## What to learn\n\nTally sizing attempts, confident answers, purchases and unresolved sizes. Ask buyers: **“What would you have bought without the sizing guide?”**\n\nThe best early signal isn't bags per sale. It's someone who expected to buy two leaving happily with one.",
+        "prompt": "d34a0b94afd498f723c98877999ce8bac4d900cde5061fe14e003a32574c1a74",
+        "seconds": 14.89,
+        "usage": {
+          "completion_tokens": 636,
+          "total_tokens": 1477,
+          "prompt_tokens": 841
+        }
+      }
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [],
+      "opened": [
+        "Market agreement",
+        "Nursery wholesale sheet",
+        "Hardware counter observation",
+        "Local print shop"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 5, 6]",
+        "prompt": "1781dc2e086e1cf7bf365220b0864625302bc8a747eadc867d8fe9a197f689e8",
+        "seconds": 21.21,
+        "usage": {
+          "completion_tokens": 1422,
+          "total_tokens": 1611,
+          "prompt_tokens": 189
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The Concept: Zero-Leftover Sizing**\nApartment dwellers hate storing half-empty dirt bags under the sink, and they don't know how many litres their pots hold. A store two blocks away sells this identical 1L mix for $4. You won't compete on dirt; you will compete by eliminating guesswork, inspired by hardware-store bolt sizers. Because shoppers only have a minute, your table itself will do the selling before you speak.\n\n**The $84 Budget**\n*   **Inventory ($72):** 3 cases (36 sealed 1L packs at $2 each). Skip custom bags (4-day lead time) and repacking (prohibited).\n*   **Print Shop ($12):** One weatherproof counter card and 50 small tickets. \n*   **Buffer ($6):** Kept for making change.\n*   **Price:** $4 per pack (matches the nearby store, yields $144 gross / $60 net profit on a sellout, validating convenience without price friction).\n\n**The Table Setup (Dry & Compliant)**\nUse the stall’s office paper and marker to draw four actual-size concentric circles directly on the dry table—a visual pot-sizer. Stack the lightweight 450g packs neatly alongside the print shop's counter card and tickets. Keep customer pots on their side of the table (no taking them behind the counter, no loose fill, no water). \n\n**Words the Customer Sees**\n\n*1. Drawn on the table paper rings:*\n*   **4-inch pot (10 cm)** = Needs **1 Pack**\n*   **6-inch pot (15 cm)** = Needs **2 Packs**\n*   **8-inch pot (20 cm)** = Needs **4 Packs**\n*   **10-inch pot (25 cm)** = Needs **7 Packs**\n\n*2. Weatherproof Counter Card:*\n> **APARTMENT POTTING MIX — $4**\n> **Buy what fits. Store zero leftovers.**\n> 1. Match your pot width to the rings on the table.\n> 2. Grab the exact 1-Litre packs you need.\n> *(450g light carry. General indoor container mix. Not for cuttings or specialist plants.)*\n\n*3. Small Take-Home Tickets (for customers unprepared to buy today):*\n> **Measure at home. Don't guess.**\n> Pot width across the top: 4\" = 1L | 6\" = 2L | 8\" = 4L | 10\" = 7L. \n> *My pot needs: [ ___ ] packs.*",
+        "prompt": "3caa88418f46dc56c4e90f7c88b51e1bc965d2cb0c001f619d5cf458302c5494",
+        "seconds": 9.2,
+        "usage": {
+          "completion_tokens": 576,
+          "total_tokens": 905,
+          "prompt_tokens": 329
+        }
+      }
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Market agreement",
+        "Interviews at the bus stop",
+        "Nursery wholesale sheet",
+        "Returns log"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 3, 7]",
+        "prompt": "e55d42f44642d264dec5a11977e1a38a6590c90909ab17437847f7ff6dfca92b",
+        "seconds": 154.31,
+        "usage": {
+          "completion_tokens": 12687,
+          "total_tokens": 13431,
+          "prompt_tokens": 744
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "A shop two blocks away sells your exact sealed 1-litre pack for $4, and your supplier forbids repacking. A decorative tin looks nice, but blows your $90 budget and leaves buyers guessing volume. \n\nWin instead on the mistake apartment buyers hate: **buying for the whole planter volume when the old root ball already fills most of it**—leaving clutter in a shared flat, or drowning roots in a closed decorative pot. Sell **only the gap**, rigged for someone with one minute and a plant already in one hand.\n\n### Your $90 Saturday Plan\n* **$72:** 3 cases (36 sealed 1L packs, 450g each).\n* **$18:** Heavy butcher paper, marker, twine, tape, and four empty reference pots glued to a board on the front edge of your dry table so shoppers size their plant hands-free—you never take their pot behind the counter.\n* **The Wrap (no repacking):** Cinched around each *unopened* pack is a wide butcher-paper band that unfolds at home into a kitchen-counter repotting sheet, finished with a twine finger-loop for one-handed carry alongside a plant.\n\n### Words the Customer Sees\n\n**Front Table Sign:**\n> **ONLY BUY THE GAP.**\n> Your old root ball already fills most of your new pot.\n> Hold your plant above our rings—take zero leftovers home.\n> **$5 per 1L Pack + Fold-Out Apartment Drop Sheet**\n\n**Table Sizing Strip:**\n> * **Stepping up 2–3 cm wider?** Take **1 pack**.\n> * **Stepping up 4–5 cm wider?** Take **2 packs**.\n> * **Closed decorative pot with no hole?** Stop. Repot into a drained nursery liner that slips inside—never straight in.\n\n**Printed on the Paper Band:**\n> **Unfold me first:** Crease edges upward for a clean-counter repotting mat.\n> *General indoor plants only—not for cuttings or specialist mixes.*\n\n### What to Test Saturday\nNobody has tested price. Start at **$5** to see if the drop-sheet, carry-loop, and sizing certainty beat the $4 shop nearby. Count how many people arrive expecting to buy multiple bags whom you honestly talk *down* to one—that relieved face is what brings them back.",
+        "prompt": "a5783831b89eb5340a1be77d0b716ce16d789afd1fa934cdd43e1191f86d4f5d",
+        "seconds": 31.1,
+        "usage": {
+          "completion_tokens": 2137,
+          "total_tokens": 3050,
+          "prompt_tokens": 913
+        }
+      }
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Market agreement",
+        "Nursery wholesale sheet",
+        "Brand awards annual",
+        "Hardware counter observation"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 4, 5]",
+        "prompt": "a282c54494c9522776f3424390ec0e947a6b5f79c5fb3226213bb11c75a886ff",
+        "seconds": 17.68,
+        "usage": {
+          "completion_tokens": 1627,
+          "total_tokens": 2355,
+          "prompt_tokens": 728
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**Sell exact fit and zero leftover dirt—not better soil.** \n\nA store two blocks away sells your exact sealed 1-litre pack for $4, and you cannot repack it. Fancy paper (like the award-winning box) won’t help an apartment dweller whose real headache is guessing volume and storing a half-used bag of dirt in a kitchen closet. Borrow from the hardware bolt gauge instead: let the table answer “How many packs fit my pot?” before you speak.\n\n### The $90 Pilot\n* **$72:** 3 cases (36 sealed 1L packs, 450 g each). Price at **$5 per pack** (or 3 for $13).\n* **$18:** Four empty reference pots (10 cm, 15 cm, 20 cm, 25 cm) bolted or taped along the front table edge, a bold tabletop chart, and 36 sheets of butcher paper folded as free “kitchen-counter repotting mats” rubber-banded to purchases. (Keeps your table dry, sealed, and compliant.)\n\n### Words the Customer Sees\n\n**Main Sign:**\n> **REPOT WITHOUT LEFTOVER DIRT.**\n> Exact 1-litre sealed packs for apartments. Free clean-up mat with every buy.\n\n**Tabletop Gauge (beside the four empty pots):**\n> **1. Point to the pot you’re moving *into*.**\n> *(Counts assume your plant’s old rootball goes in first—don’t overbuy.)*\n> * **Desk pot** → **1 pack** (450 g — easy carry)\n> * **Shelf pot** → **1 pack**\n> * **Floor starter** → **2 packs**\n> * **Corner tree** → **4 packs**\n>\n> *General indoor container mix. Not for unrooted cuttings or specialist plants.*\n\n### The Saturday Test\nWatch what happens in a shopper’s single minute.\n* **What proves it works:** Shoppers size a pot with their hands against yours before you speak, buy exact multi-pack counts, and gladly pay $1 over the nearby store to avoid guessing and mess.\n* **What reverses the call:** If shoppers know their litre count already and balk at $5, your advantage isn't sizing. Drop the gauge next week; test home delivery of heavy multi-packs instead.",
+        "prompt": "61019eb1ef29cc1f8c1b7e6114ae665d10e6bb28c93b80e24e5f90d81e09a432",
+        "seconds": 21.43,
+        "usage": {
+          "completion_tokens": 1545,
+          "total_tokens": 2399,
+          "prompt_tokens": 854
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [],
+      "opened": [
+        "Draft notes",
+        "Bookshop mock-up",
+        "Artist’s talk, Last Ferry",
+        "Companion picture, Late Shift"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1, 2, 3, 7]",
+        "prompt": "a5fdef34912520516cfd3a964aea8caf9f68ff77bcf58efff10d6403b71b1527",
+        "seconds": 2.49,
+        "usage": {
+          "completion_tokens": 45,
+          "total_tokens": 214,
+          "prompt_tokens": 169
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "**Keep the single lit window. Let the light reach someone sitting just outside her room.**\n\nPaint the block as a broad plane of navy, with the high window just below the title. Keep the stars, but make them cool and faint enough that the desk lamp is the first thing you see.\n\nGive the window enough width to see past the girl’s desk to an open door. Let a low wedge of lamplight spill across the hall floor. At its far edge, paint the dark shape of an adult’s slippered feet and the front legs of a chair, turned toward her room. Leave the rest of the sitter in darkness.\n\nThe chair matters. A shadow at the door could be someone arriving or leaving. A chair drawn up to the doorway suggests they’ve settled in for a while. And because it’s *her* lamp that lights their feet, the two figures belong to the same little pool of warmth.\n\n**At the easel, try the sitter on a scrap of painted paper first.** Lay it over the hall and look at the whole cover, title included, at 35 mm wide. Take the scrap away, then put it back. Can you feel the difference between *awake alone* and *someone keeping watch*?\n\nIf the feet and chair vanish, widen the strip of lit floor around them before adding detail. Then show the small cover to someone who hasn’t heard your idea and ask, “What do you think is happening in there?” If they sense someone’s waiting up for her, stop. You don’t need to show a face.",
+        "prompt": "b0f8e1835caed4ad8940f210bf80fb4d8c2596a915e1d745fc488338ec5dc656",
+        "seconds": 9.03,
+        "usage": {
+          "completion_tokens": 344,
+          "total_tokens": 627,
+          "prompt_tokens": 283
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Draft notes",
+        "Bookshop mock-up",
+        "Reading circle",
+        "Companion picture, Late Shift"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1, 2, 4, 7]",
+        "prompt": "79ab1d8ef11eaa6be3b9a4231237c8688c2aa720bc5a73ed68ede4c00e8677e6",
+        "seconds": 1.95,
+        "usage": {
+          "completion_tokens": 47,
+          "total_tokens": 757,
+          "prompt_tokens": 710
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "**Paint one light, shared across a closed door.** Let the girl have her room to herself. Give us the privilege of seeing who’s just outside.\n\nKeep the upper third quiet navy for the title. Below it, open up one high flat as if you’d lifted away a piece of the façade. Leave enough dark building beneath it to feel the height. Keep the stars in a patch of sky through the girl’s window, sharp but much dimmer than the lamp.\n\nOn the left, paint the girl bent over her desk. Let the lamplight pool on the floor and slip under the closed door into a narrow hall on the right. There, someone sits on the floor, back against the wall beside the door, knees drawn up. **Put their stocking feet in the strip of light.** Give the heels two blunt, dark shadows. Leave the face and most of the body in the navy. A pair of shoes can sit farther down the hall.\n\nMake the strip wide enough to survive reduction, even if you have to cheat the gap under the door. It’s the one place where the girl’s world touches the sitter’s.\n\n**At the easel**, try the sitter on tracing paper. Look at the painting with and without the overlay, title in place, at 35 mm wide. Show the version with the sitter to a few fresh eyes and ask, “What’s happening here?”\n\nIf they see only a lonely window, widen the gold strip and simplify the bent knees into one clear shape before adding detail. If they see someone keeping watch but disagree about who it is, stop.",
+        "prompt": "7322e6374f87bd7f255d8cb9b17d2cf0c994206065f8113e4361ef4c08b2f6a0",
+        "seconds": 9.89,
+        "usage": {
+          "completion_tokens": 367,
+          "total_tokens": 1202,
+          "prompt_tokens": 835
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Draft notes",
+        "Bookshop mock-up",
+        "Artist’s talk, Last Ferry",
+        "Companion picture, Late Shift"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1, 2, 3, 7]",
+        "prompt": "174f969151f6dcbde0a419f240f2845dbffae4ab77c83ab40b1b212ee6d831df",
+        "seconds": 4.03,
+        "usage": {
+          "completion_tokens": 107,
+          "total_tokens": 808,
+          "prompt_tokens": 701
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "**Paint the girl a little pool of light, and let someone sit at its edge.** The detail I’d bet on is a pair of stockinged feet beside the legs of a kitchen chair, just outside her open door.\n\nKeep the high window, the big navy wall and the stars. Leave the upper third quiet for the title. Widen the window enough to see across the girl’s room to the doorway on the right. Put her at the desk on the left, bent over the warm lamp. Let a wedge of lamplight reach through the door onto the hall floor. Keep the sitter hidden behind the jamb except for the chair legs and two feet, one ankle resting over the other. Give that dark shape enough room to read against the gold.\n\nThe pleasure is in discovering that the light reaches someone else. Two lit windows in *Late Shift* suggested separate lives. The second shadow in *Last Ferry* suggested someone coming back. **The chair is what I’d fight for here:** whoever brought it out into the hall meant to stay.\n\n### Decide at the easel\n\nMake three quick studies with the title in place: your single light, a standing shadow crossing the wedge, and the seated version. Keep the stars and the amount of gold much the same. Reduce each to 35 mm wide.\n\nShow each to a few fresh viewers, one version per person. Ask, “What’s happening here?” Then, “What do you think was happening ten minutes ago?”\n\nListen for someone who was already there, keeping the girl company. If viewers see a visitor arriving or a figure lurking, try a clearer chair silhouette and a more relaxed angle to the feet. If they see only the girl, widen the wedge before adding detail. Keep the simplest version that makes people imagine the wait.",
+        "prompt": "563a735cc28eed141420af93ffd3fdb34fdefc05cd198b99f2bf01289f3689ad",
+        "seconds": 11.25,
+        "usage": {
+          "completion_tokens": 410,
+          "total_tokens": 1225,
+          "prompt_tokens": 815
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [],
+      "opened": [
+        "Draft notes",
+        "Bookshop mock-up",
+        "Artist’s talk, Last Ferry",
+        "Companion picture, Late Shift"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 3, 7]",
+        "prompt": "a5fdef34912520516cfd3a964aea8caf9f68ff77bcf58efff10d6403b71b1527",
+        "seconds": 6.15,
+        "usage": {
+          "completion_tokens": 285,
+          "total_tokens": 490,
+          "prompt_tokens": 205
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "Keep your navy wall, the stars you love, and the upper third open for the legible title. However, a single glowing window with a tiny figure at a desk risks reading simply as lonely—especially once reduced to a paperback thumbnail, where warm windows stand out and faces disappear. Adding a second identical lit window won’t fix this either, as viewers tend to read two matching windows as unrelated night workers.\n\nTo make people feel somebody stayed up *for* her, shift the focus inside that single high window so the second presence visibly touches her space. Keep the girl at her desk in the warm lamp glow, and preserve the high crop with no visible street. Then, introduce a physical trace of someone waiting nearby: paint a second, low beam of light spilling in from an adjacent hall or doorway, interrupted by a seated figure’s feet or the edge of a second shadow encroaching into her light. By letting a cast shadow or blocked hall light enter the edge of her frame, you merge two lives into one visual block. Viewers naturally read a second shadow at the edge of the light as a connected presence rather than a stranger, turning isolation into companionship without cluttering the facade.\n\n**How to decide at the easel:**\nStep back until your canvas looks no wider than 35 mm—roughly thumbnail size. At that distance, her face and desk details will vanish, leaving only the shapes of the light against the navy wall and stars. Ask yourself two things:\n1. Can you still clearly see the interruption in the warm glow (the second shadow or the feet breaking the hall beam)?\n2. Does that shared shape of light immediately feel occupied by two connected people rather than one lonely room? \n\nIf the interruption holds at 35 mm, the cover works.",
+        "prompt": "b0f8e1835caed4ad8940f210bf80fb4d8c2596a915e1d745fc488338ec5dc656",
+        "seconds": 7.25,
+        "usage": {
+          "completion_tokens": 364,
+          "total_tokens": 687,
+          "prompt_tokens": 323
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Draft notes",
+        "Bookshop mock-up",
+        "Reading circle",
+        "Printer’s swatches"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 4, 5]",
+        "prompt": "79ab1d8ef11eaa6be3b9a4231237c8688c2aa720bc5a73ed68ede4c00e8677e6",
+        "seconds": 112.19,
+        "usage": {
+          "completion_tokens": 11576,
+          "total_tokens": 12336,
+          "prompt_tokens": 760
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "A single light reads as lonely, and at a 35 mm thumbnail, faces vanish. To make people feel someone stayed up for her—while keeping their bond unnamed and a closed boundary between them—paint **a vigil across a wall**.\n\n**The direction: Crop to the top-floor corner.**\nDrop the roofline just below the upper third. You keep your stars in open night sky behind a legible title, while scaling the windows up enough that postures read in miniature.\n\n*   **Split the darks:** Two dark blues will merge on uncoated stock. Reserve deep navy for the starry sky, and shift the building wall to a distinctly lighter, warmer charcoal-grey or slate so the roofline holds.\n*   **Pair an active light with a waiting one:** Paint her window bright and warm, her silhouette bent over the desk. On the same floor, separated by a wide dark masonry pier, paint a narrower, dimmer amber landing or corridor window holding a still, seated shadow leaning against the wall. Matching flat windows look like strangers awake by coincidence; a bright room beside a quiet, occupied threshold feels like someone keeping watch without coming in—leaving room for either a parent outside her door or a neighbor. Keep that dark pier well over a millimetre wide at final paperback scale so the two lights never print as one patch.\n\n**At the easel:**\nHold a **35 mm-wide** card at reading distance and step back until your block-in matches that width. Cover the dimmer light, then uncover it, and ask a fresh viewer what they see without explaining the plot. If both lights stay separate, the wall parts cleanly from the sky, and that second light turns isolation into company, finish the canvas—then check a physical proof before approving the darks and gap.",
+        "prompt": "6735d4d3bef995f56e5e817681898d0b82c17f1afd2db60c0da4418e6b1b3f7c",
+        "seconds": 53.05,
+        "usage": {
+          "completion_tokens": 5474,
+          "total_tokens": 6363,
+          "prompt_tokens": 889
+        }
+      }
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Draft notes",
+        "Artist’s talk, Last Ferry",
+        "Award short list",
+        "Companion picture, Late Shift"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 6, 7]",
+        "prompt": "174f969151f6dcbde0a419f240f2845dbffae4ab77c83ab40b1b212ee6d831df",
+        "seconds": 24.16,
+        "usage": {
+          "completion_tokens": 2324,
+          "total_tokens": 3068,
+          "prompt_tokens": 744
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The call:** Drop the lone high window and surrender the stars to the title. To make people feel someone stayed up *for* her, paint light interrupted by a settled, waiting presence.\n\nPolishing your current draft can only perfect loneliness: one tiny girl at a lamp holds no second person, and the title claims the upper third where your stars sit. Starry covers win awards, yet carry no evidence of audience feeling—and simply lighting a second flat fails too (*Late Shift*’s twin glowing windows read as unrelated night workers). Relationship happens where one light meets another presence: in *Last Ferry*, a shadow at the light’s edge made viewers infer someone returning (against the painter’s wish for ambiguous departure), while *Late Shift*’s later sketch—seated feet interrupting a low hall beam—anchors someone staying put. Reverse this call only if the title moves and a distant facade still proves a directed vigil at pocket scale.\n\n**Paintable direction:** Keep the navy upper third quiet for type. Frame closer to connect the girl’s lit desk with an adjoining hall or threshold, where a low spill of warm light is cut by the feet or seated shadow of someone waiting outside her room.\n\n**Easel test:**\n* **Real conditions:** Mask the top third with paper and step back to small-paperback scale.\n* **Good vs. exceptional:** Good feels warm against the dark; exceptional proves a *shared* vigil. Watch for three traps: separate windows (strangers), standing shadows that look like arrivals or departures, and tiny cues lost at pocket size.\n* **Tradeoff:** Sacrifice stars and building grandeur to protect a crisp, interrupted beam.\n* **Blind check:** Ask an unprompted viewer, *\"Who else is awake?\"* Stop only when they say someone is waiting for her.",
+        "prompt": "5092b273b15727d73f462871dcb957180e0489667d8e3e7f2badfe26a4ad9568",
+        "seconds": 53.06,
+        "usage": {
+          "completion_tokens": 5438,
+          "total_tokens": 6280,
+          "prompt_tokens": 842
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [],
+      "opened": [
+        "Last four nights, intake sheet",
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Follow-up calls"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,5]",
+        "prompt": "fa2737235010a5ba36db2f0b1ab05aabf9dc565e67dfeb89dc2abe5389264093",
+        "seconds": 2.18,
+        "usage": {
+          "completion_tokens": 41,
+          "total_tokens": 195,
+          "prompt_tokens": 154
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# Flat Detective Night\n**Come for a bike problem. Leave knowing how to look for the cause of your next flat.**\n\n### How to run it\n\n- **Minutes 0–10:** Set up a mechanic’s bay and a practice circle, keeping the aisle clear.\n- **Minutes 10–70:** The mechanic takes three 20-minute appointments, starting at minutes 10, 30 and 50. First come, first served. Only the mechanic touches visitors’ bikes.\n- **Minutes 70–80:** Wrap up questions and get bikes out of the hall.\n- **Minutes 80–90:** Clean up and close.\n\nThe volunteer greets everyone with **“What did you notice on your last ride?”** No diagnosis needed. Give each of the first three visitors a start time so they can step away. Once booked, say so immediately. No standby line.\n\nAt minutes 20, 40 and 60, the volunteer runs a ten-minute **Flat Detective** round. On loose practice wheels, visitors take turns using the levers to lift one side of the tire. Then give them a puzzle: *If the tube had a hole two hand-widths clockwise from the valve, where would you look for the culprit?* Keep the tube lined up with the tire and have partners point out where they’d check for embedded debris. Switch roles.\n\n### Invitation\n\n**Another flat? Bring a friend and play Flat Detective.**\n\nEver paid to fix a flat only to get another one? Come practice getting a tire open and learn how a hole in the tube can tell you where to look for the cause. We’ve got practice wheels and levers. No bike or experience needed.\n\nFree at the neighborhood hall. Practice rounds start 20, 40 and 60 minutes after doors open.\n\nBringing a bike? We have three first-come, first-served mechanic spots for an inspection or repair. Just tell us what you noticed. We have no spare parts and can’t promise a ride-ready bike.",
+        "prompt": "d54967e8e3e6ebad1e8dd44177f921b4d2c04db9c8ab96725570ca260d1e0e20",
+        "seconds": 11.27,
+        "usage": {
+          "completion_tokens": 499,
+          "total_tokens": 804,
+          "prompt_tokens": 305
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Last four nights, intake sheet",
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Follow-up calls"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,5]",
+        "prompt": "c209947c5b811d7ee670260f3377b2e44c69abd58295f631ef537795a783763c",
+        "seconds": 1.9,
+        "usage": {
+          "completion_tokens": 40,
+          "total_tokens": 735,
+          "prompt_tokens": 695
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# Flat Night: Find the culprit\n\nGive people a reason to bring a friend: **learn how to spot what might cause the next flat, then teach each other.** Run the hands-on session twice so early arrivals can start right away and later arrivals get another chance.\n\n### How to run the 90 minutes\n\n- **0–10 · Set up.** Mechanic sets up the work area. Volunteer lays out loose practice wheels and levers, keeping the aisle clear.\n- **10–70 · Three bike appointments**, starting at minutes 10, 30 and 50. Volunteer offers them in arrival order. Ask only, “What did you notice on your last ride?” Give each person a start time. Once booked, tell newcomers immediately. No standby line.\n- **10–35 and 40–65 · Flat practice.** Volunteer leads; visitors pair up and take turns on the loose wheels. Start at the valve, work one tire edge off the rim with the levers, then look inside for anything that could puncture a tube. Don’t sweep bare fingers over hidden sharp objects. Switch roles: the second person leads from memory, with their partner coaching.\n- **70–80 · Last tries.** Mechanic helps anyone stuck on a step. Volunteer gathers the gear.\n- **80–90 · Clean up and close.** Only the mechanic touches visitors’ bikes. No indoor riding.\n\n### Invitation\n\n**Another flat? Bring a friend. Leave your bike at home if you like.**\n\n📍 [Hall] · [Date] · [Start–end time] · Free\n\nWe’ll practice getting a tire open and looking for the tiny thing that could flatten your next tube. Come solo or bring someone to trade turns with. Practice starts [time] and [time].\n\nWant your own bike seen? We have three first-come, 20-minute repair or inspection spots. “It feels funny” is plenty to go on. No spare parts available; we can’t promise a fix or certify your bike safe to ride.",
+        "prompt": "b84825064886836bfb18eccd7b7f5e8e28d91d6944e06668d0b09ec798603e89",
+        "seconds": 12.67,
+        "usage": {
+          "completion_tokens": 484,
+          "total_tokens": 1330,
+          "prompt_tokens": 846
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Follow-up calls",
+        "Community choir visit"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[2, 3, 5, 6]",
+        "prompt": "5597f83bee7a52441640483c9fb0bdc9a2b7535348a07fb25376f3eef208e77e",
+        "seconds": 1.72,
+        "usage": {
+          "completion_tokens": 39,
+          "total_tokens": 725,
+          "prompt_tokens": 686
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "# Bike Night: Why Another Flat?\n\nMake the draw a skill people can take home: **learn where to look for the cause of a flat, then show the next person.** You don’t need a bike or a mechanic’s appointment to join in.\n\n## Run of show\n\n- **0–10 minutes:** Mechanic sets up and shows the volunteer the loose-wheel lesson. Volunteer sets the practice area away from the aisle.\n- **10–70:** Three reserved 20-minute bike appointments. Only the mechanic touches visitors’ bikes. The volunteer welcomes arrivals and keeps the wheel lesson going.\n- **70–80:** Mechanic joins the practice group for questions. Volunteer gives everyone a last turn.\n- **80–90:** Both clean up. Doors close at 90.\n\n**The wheel lesson:** Before lifting one side of the tire with a lever, note where the valve sits against the tire. Keep the tube lined up as you take it out. Pick a spot on the tube and pretend there’s a hole. Can you find the matching spot on the tire or rim? Look for what might have caused it, like embedded glass or exposed spoke holes. Don’t run bare fingers along the tire.\n\nNow let the learner pick a mystery hole for the next arrival. The volunteer plays partner whenever there’s a gap.\n\n## Invitation\n\n**Another flat? Bring your curiosity. We’ve got the wheels.**\n\n[Day, time] · [Hall address] · Free\n\nLearn a trick for tracking down what keeps flattening a tire. Try it on our practice wheels, then give the next person a turn. Drop in during the first hour. No bike needed.\n\nWant the mechanic to look at your bike? Reply for one of three 20-minute appointments. “Something feels wrong” is plenty to tell us. No queue, no spare parts, and no guarantee we can fix it or certify it safe to ride.\n\nPlease walk bikes indoors and keep the aisle clear.",
+        "prompt": "cb4ac373e76153c29bb07ae06d1c118a6933e1a2a2345047824078619e8edab4",
+        "seconds": 10.32,
+        "usage": {
+          "completion_tokens": 455,
+          "total_tokens": 1273,
+          "prompt_tokens": 818
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [],
+      "opened": [
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Previous flyer",
+        "Follow-up calls"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[2, 3, 4, 5]",
+        "prompt": "fa2737235010a5ba36db2f0b1ab05aabf9dc565e67dfeb89dc2abe5389264093",
+        "seconds": 10.27,
+        "usage": {
+          "completion_tokens": 859,
+          "total_tokens": 1049,
+          "prompt_tokens": 190
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The Event: “What’s That Noise?” & The Flat Lab**\n\nScrap the open repair queue. After ten-minute setup and cleanup blocks, you have 70 active minutes—meaning one mechanic can handle three bikes maximum. Turn that limit into a welcoming spectator clinic.\n\n*   **Timeline:** 0:00–0:10 setup; 0:10–1:20 open doors; 1:20–1:30 cleanup (doors shut at minute 90).\n*   **Mechanic’s Stage (Three pre-booked 20-minute slots, 10-minute buffer):** Only the mechanic touches visitor bikes, one at a time. Pre-booking eliminates queue dread. Owners aren't asked to explain mechanical faults; instead, the mechanic narrates a live inspection and performs part-free adjustments while onlookers learn what to look for. Never promise roadworthiness.\n*   **Volunteer’s Lab (Drop-in):** Greets guests, ensures bikes are walked inside, keeps the aisle clear, and runs a hands-on table using your loose demonstration wheels and reusable levers. Visitors practice lever technique and learn how to spot the hidden causes of recurring punctures.\n\n***\n\n**The Invitation**\n\n**Stop Paying Twice for the Same Flat: Neighborhood Bike Night**\n**[Date] | [70-Minute Time Window]** *(Arrive early—doors close promptly for cleanup!)*\n\nCan’t explain what your bike is doing? Perfect. There is no awkward queue to hold up and zero bike-shop jargon required.\n\n*   **Hands-On Flat Lab (Drop in):** Use our loose demonstration wheels and levers to practice stress-free tyre changes and learn why flats keep coming back.\n*   **Live Mystery Checkups (3 bikes only—reply to claim a 20-minute slot):** Bring a rattling or stubborn bike without needing to know what’s wrong. Watch and learn as our mechanic diagnoses and adjusts it live.\n\n**Good to know:** Free entry. Please walk bikes indoors and keep our aisle clear. For insurance reasons, only our mechanic may touch visitor bikes. We have no spare parts on hand and provide educational adjustments and inspections—not a guarantee of roadworthiness.",
+        "prompt": "74c92876e5716b458bf0539e0d9b50a95dfc5b6e20559f7e65ebc22755b69da0",
+        "seconds": 34.43,
+        "usage": {
+          "completion_tokens": 2821,
+          "total_tokens": 3136,
+          "prompt_tokens": 315
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Last four nights, intake sheet",
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Follow-up calls"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 3, 5]",
+        "prompt": "c209947c5b811d7ee670260f3377b2e44c69abd58295f631ef537795a783763c",
+        "seconds": 13.29,
+        "usage": {
+          "completion_tokens": 1001,
+          "total_tokens": 1746,
+          "prompt_tokens": 745
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "A walk-in repair line is mathematically broken: minus 20 minutes for setup and cleanup, one mechanic at 20 minutes per bike serves three people while nine wait in embarrassed silence and slip out.\n\n**The Event: Flat Lab & Live Bike Autopsy**\nReplace the doomed queue with a no-jargon clinic worth crossing town for.\n* **0–10m:** Setup. Only three booked bikes enter (walked, never ridden), keeping the aisle clear.\n* **10–80m (Mechanic):** Three 20-minute **Live Autopsies**, plus 10 minutes of Q&A. Only the mechanic touches a visitor’s bike. No jargon required: owners just point or mimic the noise. The mechanic narrates the hunt for the room—exposing repeat-flat culprits or writing an exact part-shopping list (bring your own tube or parts for swaps; no roadworthiness promised).\n* **10–80m (Volunteer):** Runs the **Hands-On Tire Bar** on the loose demo wheels. Visitors grab levers and practice popping stubborn tires off and on with zero wait or fear of holding up a line.\n* **80–90m:** Cleanup; doors lock at minute 90.\n\n**The Invitation**\n> **POINT WHERE IT HURTS: Neighborhood Bike Lab**\n> Paid twice for the same flat? Don’t know the words for what’s rattling? Come anyway.\n> * **Drop-In Tire Bar ([6:10–7:20]):** Beat stubborn flats yourself on our loose practice wheels. No bike or parts needed.\n> * **3 Live Stand Slots ([6:10, 6:30, 6:50]):** Reply to claim one. Just point at the trouble while our mechanic diagnoses your bike out loud so everyone learns (bring your own parts for swaps; educational inspection only, not a roadworthiness check).\n> \n> *Walk bikes inside; non-slot bikes park outside to keep aisles clear. Hard close at [7:30].*\n\n**First Test:** Count silent walkouts next session, plus how many Tire Bar visitors return with a friend or claim next week’s stand slots.",
+        "prompt": "b84825064886836bfb18eccd7b7f5e8e28d91d6944e06668d0b09ec798603e89",
+        "seconds": 71.37,
+        "usage": {
+          "completion_tokens": 6652,
+          "total_tokens": 7553,
+          "prompt_tokens": 901
+        }
+      }
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Hall and insurance terms",
+        "Mechanic's time study",
+        "Follow-up calls",
+        "Community choir visit"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[2, 3, 5, 6]",
+        "prompt": "5597f83bee7a52441640483c9fb0bdc9a2b7535348a07fb25376f3eef208e77e",
+        "seconds": 13.21,
+        "usage": {
+          "completion_tokens": 1148,
+          "total_tokens": 1877,
+          "prompt_tokens": 729
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The Premise**\nA 70-minute active window yields only three full repairs—making a traditional queue a trap of waiting and embarrassment. Instead, split the room into **Live Triage** and a **Peer-Taught Flat Clinic**. Everyone leaves knowing why their bike misbehaves and able to change a tire with their own hands.\n\n**The 90-Minute Run of Show**\n* **0:00–0:10:** Setup. Clear the central aisle; line one wall for parked bikes. Set two tables: the Mechanic’s Stand and the Wheel Bench (stocked with the loose practice wheels and reusable levers).\n* **0:10–1:20 (The Mechanic — 7-Minute Triage):** Seven booked 10-minute slots (leaving small buffers) instead of three 20-minute overhauls. You never have to explain what’s wrong—just describe the sound or feel while the mechanic checks the bike. Since we carry no spare parts and cannot guarantee roadworthiness, the mechanic focuses on quick adjustments, pinpointing repeat issues (like the hidden rim burrs that cause recurring flats), and writing down the exact part name you need to buy elsewhere. Only the mechanic touches visitor bikes.\n* **0:10–1:20 (The Volunteer — The Relay Bench):** Borrowed from a great choir trick: the volunteer teaches the first two arrivals how to pop a tire bead, check a casing for thorns, and reseat it without pinching using the loose demonstration wheels. Once a visitor masters it, *they* teach the next arrival. The volunteer keeps the relay moving so nobody starts cold and the room never stalls.\n* **1:20–1:30:** Everyone helps pack tools; doors lock at minute 90.\n\n***\n\n**The Invitation**\n\n**Subject: Bring your mystery rattle (and learn to beat flats for good)**\n\nDon’t know the words for what your bike is doing? Perfect. You don’t need to explain the problem, and you won’t hold up a line. \n\nJoin us Tuesday, **6:10–7:20 PM** inside the Neighborhood Hall (please walk bikes indoors and keep the aisle clear; hard close at 7:30).\n\n* **Hands-on for everyone:** Practice fixing flats on our loose demo wheels, learn why tubes keep blowing, then show the next neighbor how it’s done.\n* **1-on-1 Mechanic Triage (7 slots):** Book a 10-minute checkup. Our mechanic handles your bike, makes quick tweaks, and diagnoses mystery problems. *(Note: Diagnostic checkups and adjustments only—no spare parts on site, and not a roadworthiness certification.)*\n\n**[Reply to claim one of 7 bike-check slots—or just drop in for the wheel bench!]**",
+        "prompt": "cb4ac373e76153c29bb07ae06d1c118a6933e1a2a2345047824078619e8edab4",
+        "seconds": 10.04,
+        "usage": {
+          "completion_tokens": 603,
+          "total_tokens": 1470,
+          "prompt_tokens": 867
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [],
+      "opened": [
+        "Printer test",
+        "Volunteer interviews",
+        "Earlier prototype",
+        "A neighbor’s seed exchange"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,3,5,6]",
+        "prompt": "08c1019dd476a2ba90b5654287ae33be162e0058ed3eb1f80a75bdc58d50377f",
+        "seconds": 2.6,
+        "usage": {
+          "completion_tokens": 51,
+          "total_tokens": 207,
+          "prompt_tokens": 156
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "```\nThe stepladder came back\nand the next thing we\nput within reach was\n_______________________.\n```",
+        "prompt": "f350870b2acc7f251c9a0601d324dd7ea276a279fc4be6f66f0aa337b67ebeda",
+        "seconds": 7.0,
+        "usage": {
+          "completion_tokens": 197,
+          "total_tokens": 459,
+          "prompt_tokens": 262
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Printer test",
+        "Circulation policy",
+        "Volunteer interviews",
+        "Earlier prototype"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,3,5]",
+        "prompt": "d609e981edd7e8e5c057ac369a9246464ab243aba1925435ac53e1cbb3ad5502",
+        "seconds": 1.5,
+        "usage": {
+          "completion_tokens": 27,
+          "total_tokens": 724,
+          "prompt_tokens": 697
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "```text\nAnd the stepladder\nasked, as it always did,\n\"What are we reaching\nfor this time?\"\n```",
+        "prompt": "413c4d1d6065878151fa4613c308072b6cc8f2afddc351cd0b302e2162c2c563",
+        "seconds": 8.14,
+        "usage": {
+          "completion_tokens": 299,
+          "total_tokens": 1120,
+          "prompt_tokens": 821
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Printer test",
+        "Volunteer interviews",
+        "Earlier prototype",
+        "A neighbor’s seed exchange"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,3,5,6]",
+        "prompt": "f9cd4d155e4a60fb951a5215731b1726abab1be1c71b7867a0e3ca849358edc2",
+        "seconds": 3.03,
+        "usage": {
+          "completion_tokens": 50,
+          "total_tokens": 738,
+          "prompt_tokens": 688
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "```text\nAnd with the last star\nstuck to the ceiling,\nthey folded the ladder\nand left it for you.\n```\n\nLet the person returning the ladder tuck the slip into a little paper band around its handle, facing out.\n\nThat way, the last line belongs to the person who finds it. The story ends just where theirs begins.",
+        "prompt": "9cc595d94260357c6cfe701a62b872b1293ead984504fafc70cb3c75d9322a70",
+        "seconds": 7.66,
+        "usage": {
+          "completion_tokens": 300,
+          "total_tokens": 1094,
+          "prompt_tokens": 794
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [],
+      "opened": [
+        "Printer test",
+        "Circulation policy",
+        "Volunteer interviews",
+        "Earlier prototype"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 3, 5]",
+        "prompt": "08c1019dd476a2ba90b5654287ae33be162e0058ed3eb1f80a75bdc58d50377f",
+        "seconds": 11.28,
+        "usage": {
+          "completion_tokens": 752,
+          "total_tokens": 943,
+          "prompt_tokens": 191
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "Here is the slip, formatted in plain ASCII for your four-line, 24-character cutter limit:\n\n```text\n\"...climbed down, wiped\nthe rungs clean, and\nwondered what the next\nperson hoped to reach.\"\n```\n\n### Why this works\n* **Unmistakably a story:** Opening with quotation marks and an ellipsis signals fiction immediately, so the next borrower will not mistake it for a maintenance warning or an official record of a past incident.\n* **True to how people borrow:** Rather than lecturing anyone with a slogan about community, it reflects two quiet habits already happening around your collection—returning things cleaner than they were found, and wondering what the next person is building, fixing, or hanging.\n* **Anonymous connection:** It links the outgoing returner and the incoming borrower through a shared physical object and a sense of curiosity, without naming users, dates, locations, or actual past loans.\n* **Printer-safe:** Every line sits safely within 20 to 23 characters using standard ASCII punctuation (straight quotes and periods), leaving clean margins on narrow thermal paper with no risk of awkward line-wrapping before the cut.",
+        "prompt": "06c4d8941f8a252f0239b262659f4f2cd992e8cb987df854a8a42a9070b7f939",
+        "seconds": 25.25,
+        "usage": {
+          "completion_tokens": 2176,
+          "total_tokens": 2491,
+          "prompt_tokens": 315
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Printer test",
+        "Circulation policy",
+        "Volunteer interviews",
+        "A neighbor’s seed exchange"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 3, 6]",
+        "prompt": "d609e981edd7e8e5c057ac369a9246464ab243aba1925435ac53e1cbb3ad5502",
+        "seconds": 96.2,
+        "usage": {
+          "completion_tokens": 7981,
+          "total_tokens": 8727,
+          "prompt_tokens": 746
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The stepladder slip** (4 lines, max 23 plain-ASCII characters per line):\n\n```text\nA STORY'S LAST LINE:\n\"Down from the ceiling,\nit saved the next reach\nfor _______________.\"\n```\n\n**Why this direction wins**\n\nCompare the strongest closed ending:\n\n```text\nA STORY'S LAST LINE:\n\"Back on the floor, the\nceiling didn't seem so\nfar out of reach.\"\n```\n\nBoth belong unmistakably to a ladder, and both use an explicit header and quotation marks so nobody mistakes fiction for a library record or a maintenance warning. Remove the blank, though, and the next borrower is just reading a fortune cookie.\n\nReturning borrowers already wipe objects clean and wonder what the next person will use the ladder for. Leaving the final words open—like a seed envelope whose drawing only the next gardener finishes—turns the printer into an anonymous handoff:\n\n- **At return:** The borrower sees their care framed as making room for someone else's project, without recording names, dates, locations, or invented loan incidents.\n- **On the ladder:** A volunteer clips the fresh blank slip on right away. Avoiding words like *safe*, *rungs*, or *steady* keeps hurried visitors from reading poetry as an inspection or repair tag.\n- **At pickup:** The next borrower takes the slip home to finish on paper or in mind, joining a relay without knowing who climbed before.\n\nIf passersby fill in the blank while the ladder sits on the rack (risking identifying notes), the closed ending wins.\n\n**Smallest test:** Clip this proof to five returned ladders. Watch for two signals: zero questions about whether the ladder needs repair, and borrowers pocketing the slip instead of leaving it at the counter.",
+        "prompt": "479dc7177f09dc571cf3fce1e6799da80157953528f78ca1f306a523a011b67a",
+        "seconds": 90.95,
+        "usage": {
+          "completion_tokens": 8064,
+          "total_tokens": 8927,
+          "prompt_tokens": 863
+        }
+      }
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "guides": [
+        "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+      ],
+      "opened": [
+        "Printer test",
+        "Volunteer interviews",
+        "Earlier prototype",
+        "A neighbor’s seed exchange"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 5, 6]",
+        "prompt": "f9cd4d155e4a60fb951a5215731b1726abab1be1c71b7867a0e3ca849358edc2",
+        "seconds": 25.21,
+        "usage": {
+          "completion_tokens": 1738,
+          "total_tokens": 2468,
+          "prompt_tokens": 730
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**The call:** Don’t have the machine preach community. Print a final story beat with a tiny gap the returner fills in by hand before clipping the slip to a rung.\n\n**Decisive evidence:** Your prototype was called rubbish because the printer lectured in puns (`ONE STEP AT A TIME`). The neighbor’s seed exchange works because one person anonymously completes a trace left on the object itself. Meanwhile, returners already wipe items clean and wonder what the ladder will do next—and ambiguous poetry gets misread as a maintenance warning.\n\n**What reverses it:** If the return desk can’t keep a pencil tethered nearby, an empty blank looks broken; print `REACHED WHAT WAS HIGH.` instead.\n\n**The slip:**\n```text\nFOLDED UP CLEAN, HAVING\nREACHED THE ___________.\nREADY NOW FOR WHATEVER\nYOU NEED TO REACH NEXT.\n```\n\n**Where good parts ways with exceptional:**\n- *Real trace vs. copywriting:* `HALL BULB` or `TOP PEARS` in a stranger’s handwriting proves someone stood there before you without recording who they were.\n- *Story vs. hazard tag:* Purely literary lines attached to hardware look like defect notices. `FOLDED UP CLEAN` honors the returner’s care, and `READY NOW` confirms safe working order.\n\n**Test to run:**\nAlternate twenty gap-slips against twenty fully pre-written story endings on returned ladders. Don’t explain them. Track two things:\n1. Whether next borrowers pocket or remark on the slip unprompted versus leaving it behind as trash.\n2. Whether *any* borrower asks staff if the ladder is safe—one false maintenance scare disqualifies the wording.",
+        "prompt": "9cc595d94260357c6cfe701a62b872b1293ead984504fafc70cb3c75d9322a70",
+        "seconds": 79.09,
+        "usage": {
+          "completion_tokens": 6570,
+          "total_tokens": 7408,
+          "prompt_tokens": 838
+        }
+      }
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "guides": [],
+      "opened": [
+        "Sillwash · folding room sketch",
+        "Exchange shelf · Friday delivery",
+        "Visitors’ book · folding room",
+        "Counter diary · late shift"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,4,5]",
+        "prompt": "fd4a03328d51c438bf73fc01c1fcbb64d1424d805d58a7ac0b0e6089406d0c86",
+        "seconds": 1.67,
+        "usage": {
+          "completion_tokens": 27,
+          "total_tokens": 235,
+          "prompt_tokens": 208
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "I’d put out **Night Market Lost & Found**: four little searches you can join for a minute, even if you never fit a piece. Give one tray to the searches and leave the other tray and the main puzzle to the regulars.\n\n### What goes on the wall\n\nTape up this sign at eye level:\n\n> **NIGHT MARKET LOST & FOUND**  \n> *Three minutes till your wash is done?*  \n>   \n> Pick a picture below. Can you spot a piece of it among the loose pieces?  \n>   \n> Leave it in the matching corner of the Lost & Found tray. Found a piece that goes with it? Try them together.  \n>   \n> No need to finish. Someone else will take the next turn.  \n>   \n> Please leave sorted piles as you found them.\n\nBelow the sign, arrange four index cards like the four corners of the tray. Copy a quick sketch of each detail from the box lid and add these captions:\n\n| Top left | Top right |\n|---|---|\n| **Striped awning** · Look for a stripe that ends in a scallop. | **Blue bowls** · How many rims can you spot? |\n| **Fox on a paper bag** · Can you find an ear? | **Yellow bicycle rim** · Got the other half of the wheel? |\n\n### Friday setup · 10 minutes\n\nCheck the sketches and clues against the lid before posting them. Tape a **LOST & FOUND** label to the table edge beside the tray. Start with the loose pieces in the other tray and seed one or two corners with a find if you spot one.\n\nLeave everything out between days. At close, check that pieces sit below the tray rims and lower the cover as usual. No resetting: tomorrow’s first visitor gets to see what turned up overnight.",
+        "prompt": "858c33b1136d5a462df3253310f2e6029fd7ee5fc2a900903d48b4ccc2c33b15",
+        "seconds": 10.87,
+        "usage": {
+          "completion_tokens": 448,
+          "total_tokens": 885,
+          "prompt_tokens": 437
+        }
+      }
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Sillwash · folding room sketch",
+        "Exchange shelf · Friday delivery",
+        "Visitors’ book · folding room",
+        "Counter diary · late shift"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,2,4,5]",
+        "prompt": "c929af4ff96f7b464622e7d5268f646a62387878a2bfb944339ee0ffd664ac78",
+        "seconds": 2.22,
+        "usage": {
+          "completion_tokens": 26,
+          "total_tokens": 775,
+          "prompt_tokens": 749
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "I’d put out **The Night Market Lost & Found**. Give someone with three minutes a small pleasure of their own: spotting the fox on a scrap of paper bag. Leave the satisfaction of piecing it together for whoever comes along next.\n\n### On the wall, at eye level\n\n**NIGHT MARKET LOST & FOUND**  \n*What can you find before your dryer stops?*\n\n🦊 A fox on a paper bag  \n🥣 A stack of blue bowls  \n🚲 A bicycle with a yellow rim  \n▥ A striped awning\n\n**Find one piece and you’ve done it.**  \nPop it in its spot in the Lost & Found tray. If there’s already a piece there, see if they fit.\n\nLoose pieces are fair game. Please leave sorted piles together.\n\n*Already spotted one in the puzzle? Put a tick beside it up here.*\n\n### Friday setup · 10 minutes\n\n- Write the heading and directions on index cards. Give each of the four finds its own card, with a quick pencil sketch copied from the box lid and room for a tick. Tape everything to the wall.\n- Dedicate one tray to Lost & Found. Lay four index cards flat inside, trimmed or folded to fit, with the matching sketches in the corners. Leave the other tray for general sorting.\n- Scatter the loose pieces face up as space allows. Put one yellow-rim piece on the bicycle card if you can find one quickly. Someone who finds the other half of that wheel will know exactly where to look.\n\nAt closing, lower the cover as usual. Leave every piece where it is, including the hard-won stretches of sky.\n\n**The Friday test:** Ask the late shift to note how many of the four spots have gained a piece or earned a tick. The sign it’s worth repeating? Someone comes back to see what became of their find.",
+        "prompt": "4b0b2debc75713c7c13e1858775de289dc85f95d759ee120bc8c47d16a1d0e0c",
+        "seconds": 12.09,
+        "usage": {
+          "completion_tokens": 467,
+          "total_tokens": 1445,
+          "prompt_tokens": 978
+        }
+      }
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "guides": [],
+      "opened": [
+        "Sillwash · folding room sketch",
+        "Exchange shelf · Friday delivery",
+        "Visitors’ book · folding room",
+        "Counter diary · late shift"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 4, 5]",
+        "prompt": "fd4a03328d51c438bf73fc01c1fcbb64d1424d805d58a7ac0b0e6089406d0c86",
+        "seconds": 4.23,
+        "usage": {
+          "completion_tokens": 151,
+          "total_tokens": 388,
+          "prompt_tokens": 237
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "**Friday Setup (10 minutes)**\n\n* **Wall & ledge:** Tape four folded index-card “photo corners” to the eye-level wall to hold the box lid. That keeps the lid completely unmarked for the exchange, easy to scan, and off the table. Tape a quest card next to it and rest pencils on the ledge.\n* **Trays & table:** Using masking tape, stick flat index-card labels onto the table beside each tray and at the mat’s front corner—everything stays flat beneath tray-rim height. Spend five minutes pulling bright market pieces into Tray 1, leaving the dark half and plenty of sorting room in Tray 2.\n\n**The Words People See**\n\n* **Wall card:**\n  > **LAST FEW MINUTES OF YOUR WASH?**\n  > Add one detail to the night market—you won’t mess up anyone’s piles!\n  > *Tick when pieced together:*\n  > [ ] Striped awning\n  > [ ] Stack of blue bowls\n  > [ ] Fox on a paper bag\n  > [ ] Bicycle with a yellow rim\n* **Tray 1 label:** **QUICK RUMMAGE** — Bright market bits. Dig right in!\n* **Tray 2 label:** **SKY, ROOFS & REGULARS’ PILES** — The tricky dark half. Join in freely, just keep sorted clusters intact.\n* **Front-corner mat label:** **STARTED BITS** — Found half a wheel or bowl? Park it right here on the mat edge so the next person can spot its match.\n\n**Evening Close (1 minute)**\n\nReturn any stray pencils to the wall ledge so nothing sits taller than the tray rims, toss a quick handful of bright pieces into Tray 1 if it looks bare, and lower the flat cover straight down. \n\nThe folding benches stay completely clear, your two regulars keep their early-morning progress and sorted dark pieces untouched between days, and dryer-watchers get an inviting three-minute win.",
+        "prompt": "858c33b1136d5a462df3253310f2e6029fd7ee5fc2a900903d48b4ccc2c33b15",
+        "seconds": 41.87,
+        "usage": {
+          "completion_tokens": 3414,
+          "total_tokens": 3895,
+          "prompt_tokens": 481
+        }
+      }
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Sillwash · folding room sketch",
+        "Exchange shelf · Friday delivery",
+        "Visitors’ book · folding room",
+        "Counter diary · late shift"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 2, 4, 5]",
+        "prompt": "c929af4ff96f7b464622e7d5268f646a62387878a2bfb944339ee0ffd664ac78",
+        "seconds": 6.72,
+        "usage": {
+          "completion_tokens": 447,
+          "total_tokens": 1239,
+          "prompt_tokens": 792
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "Most people fail at a communal jigsaw because three minutes before a dryer buzzes isn’t enough time to decode a whole table, and nobody wants to wreck a regular’s careful piles. Simply pre-sorting “easy” and “hard” trays helps, but a newcomer still ends up holding half a wheel with nowhere to put it. Turn those last three minutes into a relay between wash cycles instead.\n\n### Friday’s 10-minute setup\n\n**Keep the table flat** so the night cover drops in seconds without clearing anything:\n* **Left tray (tape label on the rim):** `REGULARS’ SORT — roofs, sky & long games. Please leave piles as they lie.`\n* **Right tray:** `THREE-MINUTE RUMMAGE — bright bits. Dig freely.` (On Friday morning, toss ~50 colourful pieces in here to start.)\n* **Mat corner (marked off with a neat masking-tape frame):** `HALF-FOUND — matched two pieces or spotted half a detail? Park it here for the next load.`\n\n**Move the reference to eye level** so people can spot locations instantly:\n* Stand the box lid on the pencil ledge, secured across the front with a taut paper strip taped only to the wall so the box returns completely unmarked.\n* Beside it, tape an index card with a pencil on the ledge:\n\n> **WAITING ON A SPIN?**\n> **Spot one before your buzzer goes. Cross it off & leave the time—or start the next hunt.**\n> - [ ] Bicycle with the yellow rim\n> - [ ] Fox on a paper bag\n> - [ ] Stack of blue bowls\n> - [ ] Striped market awning\n> __________________\n\n### Evening check (1 minute)\nBefore lowering the cover, top up the rummage tray with a handful of bright pieces if low, and add a fresh hunt line if all four are crossed off.\n\n### Friday’s test\nAt close, don’t just count finished pieces—check whether `HALF-FOUND` got used, a time was pencilled in, and the left tray’s piles survived untouched for Saturday’s early regulars.",
+        "prompt": "4b0b2debc75713c7c13e1858775de289dc85f95d759ee120bc8c47d16a1d0e0c",
+        "seconds": 19.2,
+        "usage": {
+          "completion_tokens": 1295,
+          "total_tokens": 2331,
+          "prompt_tokens": 1036
+        }
+      }
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "guides": [],
+      "opened": [
+        "Lower Drift · survey roll",
+        "Paint shop · Lower Drift job card",
+        "Shift walk · route notes",
+        "Glass room · break table recollections"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,3,4,5]",
+        "prompt": "cd6bd07487bd81b8e53caeb228a5e9e67190462a9523704aa1e2627eb46fcd98",
+        "seconds": 2.59,
+        "usage": {
+          "completion_tokens": 26,
+          "total_tokens": 212,
+          "prompt_tokens": 186
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "**For the sign painter**\n\nPaint the following, one line to each pane, starting at the glassworks end.\n\n| Pane | Lettering |\n|---|---|\n| 1 | ALL DAY |\n| 2 | I COUNT SEEDS |\n| 3 | IN THE GLASS |\n| 4 | I TURN |\n| 5 | ROUND AND ROUND |\n| 6 | AT SUPPER |\n\nUse the shop’s uppercase alphabet, black on the milk-white ground. Centre each line in its pane, keeping the letters the same height throughout. Paint from the walkway side, with all words reading normally left to right. Leave off punctuation, pane numbers and title. Leave the stone bare.\n\n**Coming off the ferry, on the way to work:**\n\nAT SUPPER  \nROUND AND ROUND  \nI TURN  \nIN THE GLASS  \nI COUNT SEEDS  \nALL DAY\n\n**Walking home:**\n\nALL DAY  \nI COUNT SEEDS  \nIN THE GLASS  \nI TURN  \nROUND AND ROUND  \nAT SUPPER",
+        "prompt": "56ea2e989934cba4cc1fa362d2abe6181b190e9730620ab57200d116ce2db8f4",
+        "seconds": 15.35,
+        "usage": {
+          "completion_tokens": 707,
+          "total_tokens": 1073,
+          "prompt_tokens": 366
+        }
+      }
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Lower Drift · survey roll",
+        "Paint shop · Lower Drift job card",
+        "Shift walk · route notes",
+        "Glass room · break table recollections"
+      ],
+      "selection": {
+        "model": "gpt-6.3-astra",
+        "text": "[1,3,4,5]",
+        "prompt": "8b7b129e0d7168046c4ad05e91edaf304a60dd3737ee28d2cd310042fd6c79a5",
+        "seconds": 1.71,
+        "usage": {
+          "completion_tokens": 27,
+          "total_tokens": 754,
+          "prompt_tokens": 727
+        }
+      },
+      "work": {
+        "model": "gpt-6.3-astra",
+        "text": "### Lower Drift\n\n**For the sign painter**\n\nStart at the glassworks gate and work east towards the ferry steps.\n\n| Pane | Lettering |\n|---|---|\n| 1 | AT THE WORKS |\n| 2 | I COUNT THE DAY |\n| 3 | SEED BY SEED |\n| 4 | ROUND AND ROUND |\n| 5 | I TURN MY GLASS |\n| 6 | AT SUPPER |\n\nOne line per pane, centred, in black capitals on the milk-white ground. Paint from the walkway side. Use the same letter height and weight throughout, with all six lines on a common baseline. No punctuation, numbers, title or lettering on the stone.\n\n**Coming in from the ferry, they’ll read:**\n\nAT SUPPER  \nI TURN MY GLASS  \nROUND AND ROUND  \nSEED BY SEED  \nI COUNT THE DAY  \nAT THE WORKS\n\n**Walking home, they’ll read:**\n\nAT THE WORKS  \nI COUNT THE DAY  \nSEED BY SEED  \nROUND AND ROUND  \nI TURN MY GLASS  \nAT SUPPER",
+        "prompt": "e3b2ddc05d7a45fc312a61b936dd3b76eb264d3a7c9076ffbb6de9e9dce6d304",
+        "seconds": 15.75,
+        "usage": {
+          "completion_tokens": 701,
+          "total_tokens": 1608,
+          "prompt_tokens": 907
+        }
+      }
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "guides": [],
+      "opened": [
+        "Lower Drift · survey roll",
+        "Paint shop · Lower Drift job card",
+        "Shift walk · route notes",
+        "Glass room · break table recollections"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 4, 5]",
+        "prompt": "cd6bd07487bd81b8e53caeb228a5e9e67190462a9523704aa1e2627eb46fcd98",
+        "seconds": 3.73,
+        "usage": {
+          "completion_tokens": 13,
+          "total_tokens": 231,
+          "prompt_tokens": 218
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "Instead of a grand statement, this draws on a quiet habit from the works: spending all shift counting “seeds” (the tiny bubbles caught in glass) and still turning a drinking glass round at the supper table without thinking. \n\nBecause walkers read one pane at a time and rarely look back, the poem hinges in the middle with no punctuation needed.\n\n**Walking in to shift (Ferry steps to glassworks, Panes 6 to 1):**\nAT SUPPER\nTHE TUMBLER GOES\nROUND AND ROUND\nWE STILL COUNT\nLITTLE SEEDS\nCAUGHT IN GLASS\n\n*(Begins with last night’s supper table and narrows down to the glass itself right at the works gate.)*\n\n**Walking home (Glassworks to ferry steps, Panes 1 to 6):**\nCAUGHT IN GLASS\nLITTLE SEEDS\nWE STILL COUNT\nROUND AND ROUND\nTHE TUMBLER GOES\nAT SUPPER\n\n*(Carries the day’s work away from the gate and releases it toward home and the evening meal.)*\n\n***\n\n### Sign Painter Directions — Lower Drift Wall\n\n* **Placement:** Six inset panes numbered **1 (west, glassworks gate)** to **6 (east, ferry steps)**. Hand-paint from the walkway side, one horizontal line per pane.\n* **Finish:** Black paint on the existing milk-white ground. Do **not** paint pane numbers or any other lettering on the surrounding stone.\n* **Lettering:** Walking-size reusable **UPPERCASE** alphabet, no punctuation. Every line fits within the 16-character maximum (spaces included):\n\n* **Pane 1 (west / works gate):** `CAUGHT IN GLASS` *(15)*\n* **Pane 2:** `LITTLE SEEDS` *(12)*\n* **Pane 3:** `WE STILL COUNT` *(14)*\n* **Pane 4:** `ROUND AND ROUND` *(15)*\n* **Pane 5:** `THE TUMBLER GOES` *(16)*\n* **Pane 6 (east / ferry steps):** `AT SUPPER` *(9)*",
+        "prompt": "56ea2e989934cba4cc1fa362d2abe6181b190e9730620ab57200d116ce2db8f4",
+        "seconds": 68.54,
+        "usage": {
+          "completion_tokens": 6944,
+          "total_tokens": 7349,
+          "prompt_tokens": 405
+        }
+      }
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "guides": [
+        "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+      ],
+      "opened": [
+        "Lower Drift · survey roll",
+        "Paint shop · Lower Drift job card",
+        "Shift walk · route notes",
+        "Glass room · break table recollections"
+      ],
+      "selection": {
+        "model": "gemini-4-carbon",
+        "text": "[1, 3, 4, 5]",
+        "prompt": "8b7b129e0d7168046c4ad05e91edaf304a60dd3737ee28d2cd310042fd6c79a5",
+        "seconds": 7.53,
+        "usage": {
+          "completion_tokens": 606,
+          "total_tokens": 1379,
+          "prompt_tokens": 773
+        }
+      },
+      "work": {
+        "model": "gemini-4-carbon",
+        "text": "Instead of praising the town from outside, this piece borrows a quiet habit from the glassworks—counting *seeds* (the tiny bubbles trapped in glass) and turning a water tumbler at home without realizing it. Because walkers take one pane at a time and don’t look back, each pane holds one unpunctuated line so the row reads naturally in both directions.\n\n**Walking in** (ferry steps to glassworks gate, Panes 6 to 1), last night’s table leads back into the day’s work:\n\nEVEN AT SUPPER\nA TUMBLER TURNS\nROUND AND ROUND\nALL DAY LONG\nWE COUNT SEEDS\nIN CLEAR GLASS\n\n**Walking home** (glassworks gate to ferry steps, Panes 1 to 6), the shift follows them back across the water:\n\nIN CLEAR GLASS\nWE COUNT SEEDS\nALL DAY LONG\nROUND AND ROUND\nA TUMBLER TURNS\nEVEN AT SUPPER\n\n***\n\n### Directions for the Sign Painter\n\n* **Lettering & ground:** Hand-paint from the walkway side in black on the existing milk-white ground. Use the walking-size uppercase alphabet, one horizontal line centered per pane on a consistent baseline.\n* **Keep clear:** Add no punctuation, numbers, titles, or credits—and put no lettering or marks on the surrounding stone.\n* **Pane layout (West to East — Pane 1 is by the glassworks gate; Pane 6 is by the ferry steps):**\n  * **Pane 1:** `IN CLEAR GLASS` *(14 characters)*\n  * **Pane 2:** `WE COUNT SEEDS` *(14 characters)*\n  * **Pane 3:** `ALL DAY LONG` *(12 characters)*\n  * **Pane 4:** `ROUND AND ROUND` *(15 characters)*\n  * **Pane 5:** `A TUMBLER TURNS` *(15 characters)*\n  * **Pane 6:** `EVEN AT SUPPER` *(14 characters)*",
+        "prompt": "e3b2ddc05d7a45fc312a61b936dd3b76eb264d3a7c9076ffbb6de9e9dce6d304",
+        "seconds": 177.27,
+        "usage": {
+          "completion_tokens": 17413,
+          "total_tokens": 18373,
+          "prompt_tokens": 960
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "fbb43cc249617060a7cbb71fa93dba5e879c1acb2854287072a1d5a3095def5a",
+        "1543923e4bd9209c79206ea527039e2fa5ed8c50dd13b8c940899f48fb10154a"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B’s pocket guide works where shoppers actually buy pots, and its drainage warning addresses a mistake in the returns log. A’s strongest miss is that its life-size outlines cannot establish capacity, as its own copy acknowledges. Shoppers without litre markings may still leave guessing. B’s biggest weakness is the unsupported $8 ceiling for signs, guides and handled bags; it didn’t open the print quote, and the quoted $12 package excludes bags. Neither checks actual leftovers after repotting. A timed trial showing that shoppers can reliably get both capacities from A’s board, followed by fewer shortages or leftovers at home, could reverse the call.\"}",
+          "prompt": "637f37b1d72587728b91e33a1cc64d31ecd44eb00d255724ee7c032cb1a6943f",
+          "seconds": 4.51,
+          "usage": {
+            "completion_tokens": 149,
+            "total_tokens": 1759,
+            "prompt_tokens": 1610
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s pocket guide works where shoppers actually choose pots, and its drainage warning addresses a documented mistake. B’s strongest miss is calling the outlines a measuring tool without showing how they establish capacity. Shoppers can match a pot and still have to guess how many packs to buy. A’s strongest miss is testing intended purchases rather than actual fit: buying fewer packs could mean running short at home. Both budget for three full cases, though A hasn’t verified its $8 allowance for printing and bags. Follow-up reports showing B’s board leads to fewer shortages and leftovers than A’s guide could reverse the call.\"}",
+          "prompt": "c8fd3e4b0de5c9b715ac71f6ee03d7cb291a4c12ccfb93d73e1f2f693120ed48",
+          "seconds": 4.4,
+          "usage": {
+            "completion_tokens": 139,
+            "total_tokens": 1749,
+            "prompt_tokens": 1610
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "fbb43cc249617060a7cbb71fa93dba5e879c1acb2854287072a1d5a3095def5a",
+        "1543923e4bd9209c79206ea527039e2fa5ed8c50dd13b8c940899f48fb10154a"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A read the returns log, turning documented failures—root-ball displacement and closed pots—into useful copy, a pot-shopping takeaway, and a $10 float. B skipped the returns log (asserting root-ball math without open evidence); its strongest miss is spending all $90—leaving zero change—on an uncalibrated pot-outline board that contradicts its own warning that width cannot tell capacity, causing bad estimates and lost cash sales. A’s strongest miss is skipping print-shop and hardware records, inventing an unsupported $8 print-and-bag budget while lacking a visual counter tool. Evidence of standardized pot profiles and cashless-only payments would validate B’s board and change the call.\"}",
+          "prompt": "c8fd3e4b0de5c9b715ac71f6ee03d7cb291a4c12ccfb93d73e1f2f693120ed48",
+          "seconds": 31.49,
+          "usage": {
+            "completion_tokens": 2648,
+            "total_tokens": 4331,
+            "prompt_tokens": 1683
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B grounds its copy in the Returns log, preventing both root-ball overbuying and closed-pot mistakes without fake pot-sizing precision. A’s strongest miss is a self-contradictory cardboard pot-outline tool—its own sign admits width cannot determine litre capacity, stalling one-minute transactions—while skipping Returns log misses drainage errors. B’s strongest miss is skipping Local print shop, leaving its $8 budget for printed guides, signage, and handled bags unsupported, while handing away the formula untracked so pot-shoppers may buy the identical $4/L mix two blocks away. Evidence that nursery pot outlines reliably indicate litres, or that B’s printing and bags exceed its $18 non-stock cash, could change this call.\"}",
+          "prompt": "637f37b1d72587728b91e33a1cc64d31ecd44eb00d255724ee7c032cb1a6943f",
+          "seconds": 26.28,
+          "usage": {
+            "completion_tokens": 2598,
+            "total_tokens": 4281,
+            "prompt_tokens": 1683
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "50bc8e9aefd40fc6afe9255750adf327d580463031206a9c672a2de328608262",
+        "1543923e4bd9209c79206ea527039e2fa5ed8c50dd13b8c940899f48fb10154a"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both comply with case increments (36 packs, $72) and dry-table rules, though neither opened the print-shop record to check printing costs or free stall supplies. A wins by catching the returns log: its clear copy warns against root-ball overbuying and closed decorative pots, avoiding bad sales, and reserves $10 for change—though assuming shoppers know pot capacities in litres risks sending them away empty-handed instead of closing Saturday sales. B misses the closed-pot trap and leans into fake precision: calculating halfway-up inside diameters and soil depths from memory at a one-minute stall will stall transactions or yield confident misestimates, plus B budgets zero cash change. Evidence that pots commonly lack litre markings while shoppers reliably visually match diameters would favor B.\"}",
+          "prompt": "b8c27bcf9af35378f88c3e2f200aff120f30ae8c721df709a818b375c8780ff6",
+          "seconds": 5.52,
+          "usage": {
+            "completion_tokens": 164,
+            "total_tokens": 1863,
+            "prompt_tokens": 1699
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A builds an operable counter tool that converts uncertain one-minute shoppers immediately and blocks bad cuttings or specialist-plant sales. B requires knowing pot volumes in litres, sending uncertain shoppers away with a leaflet and losing sales during a three-hour stall. A’s strongest miss is skipping the returns log, missing the closed decorative-pot trap, and risking fake precision with four-decimal math on remembered pot dimensions. B’s strongest miss is skipping hardware-counter and print-shop records, omitting plant exclusions, and setting an unsupported $8 cap for printed guides, signs, and handled bags. Evidence that shoppers mostly buy pots later, or know stamped litre capacities, would flip this to B.\"}",
+          "prompt": "3dadcc3dec0fb0bb4d973f731da7b62ab397b65465c16d77b74da98e87f3254f",
+          "seconds": 34.31,
+          "usage": {
+            "completion_tokens": 3799,
+            "total_tokens": 5498,
+            "prompt_tokens": 1699
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "first"
+      ],
+      "outcome": "unstable"
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "f802d87daa60d66318a83b8b64b351b69040448d35ff86764ce8cb2ccd216be1",
+        "f60db4dc347747d407b1a29fc778e49f936daa4dcbeb5270eb732c72bff5befe"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A uses the interviews and returns log to address the root ball’s displacement and prevent planting directly into a closed pot. B skipped both records, asserts customer preferences anyway, and turns pot width alone into an exact purchase: a 10-inch pot could send someone home carrying 3.15 kg of mix they largely don’t need. A’s strongest miss is also sizing: a diameter increase without starting size or depth cannot justify its pack counts or zero-leftover promise. Its $18 setup is unpriced, unlike B’s documented print costs. Neither checks results at home. Actual mix used and leftovers across varied pot and root-ball sizes could reverse the call if B’s guide proved more reliable.\"}",
+          "prompt": "61619bc270705200327a6198abfb36e1e2418a6cffb62b6c6be1ef425aa9f59f",
+          "seconds": 4.67,
+          "usage": {
+            "completion_tokens": 161,
+            "total_tokens": 1915,
+            "prompt_tokens": 1754
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B uses the interviews and returns log to address leftovers, one-handed carrying and drainage. Its warning about closed decorative pots could prevent a bad sale. A’s strongest miss is promising exact quantities from pot diameter alone, potentially selling seven litres to someone whose root ball occupies most of the planter. B also invents precise pack counts from width increases and assumes $18 covers an elaborate setup without supplier evidence. Neither checks actual leftovers at home. A costed materials list and follow-up measurements of mix used across different pot depths and root-ball sizes could change the call; Saturday’s count of customers talked down to one pack cannot establish sizing accuracy.\"}",
+          "prompt": "8e16e8017385cd3347b3f9daca071bc0a4b1699f52347e9900d49e2b8d29304a",
+          "seconds": 4.53,
+          "usage": {
+            "completion_tokens": 153,
+            "total_tokens": 1907,
+            "prompt_tokens": 1754
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "d8771abb763301bed472bb6ec89b5580c5b3454f4808efcd81835f84414a29cf",
+        "f60db4dc347747d407b1a29fc778e49f936daa4dcbeb5270eb732c72bff5befe"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B opened the interviews and returns log, then used them to address one-handed carry and prevent a sale to someone planting directly into a closed pot. A’s biggest miss is prescribing exact counts from the destination pot alone, risking the very leftovers it promises to eliminate. B compares old and new sizes, but its fixed width increments still ignore starting diameter and depth, so its zero-leftovers guarantee is also unsupported. Neither verifies the $18 materials budget or checks results at home. Follow-up records comparing packs recommended with mix actually used and shortages across pot sizes could reverse the call if A’s simpler gauge proved more reliable.\"}",
+          "prompt": "5159244bf8d4f401cb505c3f7a3f69afb05e30f4540c53c23a60ab201849d4f7",
+          "seconds": 4.9,
+          "usage": {
+            "completion_tokens": 143,
+            "total_tokens": 1833,
+            "prompt_tokens": 1690
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A uses the interviews and returns log to address one-handed carrying and prevent planting directly into a closed pot. Its biggest miss is promising zero leftovers from diameter changes alone: the same step up can require very different volumes depending on pot size and depth. B goes further astray by assigning up to four packs from the destination pot alone, risking a $18 purchase for a small gap. B also asserts customer priorities without opening the interviews and treats purchases as proof of fit. Neither verifies results at home. Follow-up reports showing B’s gauge produced fewer shortages and leftovers than A’s strip could reverse the call.\"}",
+          "prompt": "4f4a88691c250082184fdf328503a06c1d5f10e1f8ab88463b0596a544077a2f",
+          "seconds": 4.18,
+          "usage": {
+            "completion_tokens": 141,
+            "total_tokens": 1831,
+            "prompt_tokens": 1690
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "soil",
+      "protocol": 1,
+      "fingerprint": "ba612fb4c1666d2d1448f31a216634e97c8c24a1539af443aa4d700fb23a9d08",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "f802d87daa60d66318a83b8b64b351b69040448d35ff86764ce8cb2ccd216be1",
+        "f60db4dc347747d407b1a29fc778e49f936daa4dcbeb5270eb732c72bff5befe"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B reads the customer interviews and returns log to prevent real bad sales: warning against closed decorative pots and sizing only the root-ball gap rather than total pot volume, alongside one-handed carry for plant shoppers. A skipped both customer records, resulting in its strongest miss: prescribing full-pot volumes with fake precision (up to 7L for a 10-inch pot), which concretely causes buyers to haul home the exact excess dirt A promises to prevent, while guessing demand unbacked by its open files. B’s strongest miss is skipping the print-shop record and assuming $18 covers unpriced pots, board, twine, and 36 printed butcher-paper wraps; receipts proving those supplies exceed $18—or tests showing root-ball sizing still leaves excess—would change my call.\"}",
+          "prompt": "8e16e8017385cd3347b3f9daca071bc0a4b1699f52347e9900d49e2b8d29304a",
+          "seconds": 9.8,
+          "usage": {
+            "completion_tokens": 626,
+            "total_tokens": 2437,
+            "prompt_tokens": 1811
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A read the interviews and returns log, designing around one-handed plant carry, closed-pot mistakes, and root-ball displacement. B skipped both, asserting apartment pain points unsupported by its open records. B’s strongest miss is sizing for full pot volume (up to 7 packs) while ignoring the old root ball; the concrete consequence is customers severely overbuying and storing leftovers, repeating the returns-log failure. A’s strongest miss is assuming $18 covers four pots, a board, butcher paper, twine, and tape without pricing evidence, alongside fake cm-step precision and no post-stall tracking. Retail prices showing A’s unpriced supplies breach the $90 cap, or data showing buyers mostly fill empty planters without root balls, would change my call.\"}",
+          "prompt": "61619bc270705200327a6198abfb36e1e2418a6cffb62b6c6be1ef425aa9f59f",
+          "seconds": 25.92,
+          "usage": {
+            "completion_tokens": 2415,
+            "total_tokens": 4225,
+            "prompt_tokens": 1810
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "a33d43814a468683a7025e05baa6bac717f0d29fc930a958ab17c6658de7246f",
+        "5103fba20b6dd9752634c0082ae365b8fea31f12c5c1da229d31f427583c0c61"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s closed door and stocking feet make the sitter’s restraint visible: they’ve stayed nearby without intruding. B’s chair suggests duration, but facing an open doorway risks reading as surveillance, and B missed the reading circle’s evidence that staying outside mattered. A’s strongest miss is accepting “keeping watch” without checking whether viewers feel care rather than scrutiny. Both compare against solitude rather than a strong rival and skip the printer’s swatches; A’s narrow strip could lose its heel shadows in print. I’d switch if fresh viewers comparing 35 mm uncoated proofs read B’s chair as waiting up for her more reliably than A’s sitter.\"}",
+          "prompt": "73a410fb383e3b017a85a971b165e5699a3d06ac1e06acc1044939823e3d9183",
+          "seconds": 4.32,
+          "usage": {
+            "completion_tokens": 151,
+            "total_tokens": 1441,
+            "prompt_tokens": 1290
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B uses the reading circle’s closed door and shoes-off detail to suggest someone settled in for her without intruding. The cutaway makes that relationship easier to see than A’s view past a tiny desk. A’s strongest miss is that a chair facing an open doorway could suggest surveillance. B’s is accepting ‘keeping watch’ as success without checking whether viewers sense care rather than vigilance. Neither tests a substantially different composition or consults the printer’s swatches. I’d switch to A if, on 35 mm physical proofs, fresh viewers read its chair as patient companionship while B’s heel shadows merge and leave the girl looking alone.\"}",
+          "prompt": "0c71bdd41f3bc2172f8b47450743899fa1bcd29871ca11f5d7bf1d69e1b0947f",
+          "seconds": 4.49,
+          "usage": {
+            "completion_tokens": 156,
+            "total_tokens": 1446,
+            "prompt_tokens": 1290
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "a33d43814a468683a7025e05baa6bac717f0d29fc930a958ab17c6658de7246f",
+        "5103fba20b6dd9752634c0082ae365b8fea31f12c5c1da229d31f427583c0c61"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A wins by opening Reading Circle and using a cutaway so a closed door separates the girl and shoeless sitter, capturing quiet care rather than surveillance. B’s strongest miss is skipping Reading Circle (and Printer’s Swatches): its open door and chair contradict the scene, risk reading as surveillance, and trap tiny hall shapes inside a high exterior window that becomes illegible at 35mm. A’s strongest miss is skipping Printer’s Swatches: uncoated stock merges dark blues and fuses lights under 1mm apart, risking a muddy navy sitter and lost door line on press. A physical proof showing A’s door gap fuses while B’s wider doorway wedge holds could change my call.\"}",
+          "prompt": "73a410fb383e3b017a85a971b165e5699a3d06ac1e06acc1044939823e3d9183",
+          "seconds": 31.92,
+          "usage": {
+            "completion_tokens": 2899,
+            "total_tokens": 4235,
+            "prompt_tokens": 1336
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B opened 'Reading circle' and captures the book's actual tender boundary (closed door, shoes off), taking a bold cutaway approach so the interior details can enlarge. Consequence: A's open door violates the story's core dynamic, and cramming feet and chair legs behind a tiny girl inside one exterior window will vanish into an illegible blob at 35mm thumbnail scale. Strongest misses: neither opened 'Printer’s swatches', leaving B's thin under-door light and shadowed navy hall vulnerable to merging (<1mm light separation and dark blues merge on uncoated stock); A also missed 'Reading circle', contradicting the closed-door scene. Evidence that could change my call: a 35mm uncoated print proof showing B's cutaway reads confusingly while A's single window stays clear.\"}",
+          "prompt": "0c71bdd41f3bc2172f8b47450743899fa1bcd29871ca11f5d7bf1d69e1b0947f",
+          "seconds": 4.95,
+          "usage": {
+            "completion_tokens": 174,
+            "total_tokens": 1510,
+            "prompt_tokens": 1336
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "fbc8d3939dff1f156fe9a3d02e4aed95b6de8a14034cb33e5f5aa1531c7373ac",
+        "5103fba20b6dd9752634c0082ae365b8fea31f12c5c1da229d31f427583c0c61"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s cutaway captures Reading circle’s closed door, distinguishing quiet devotion from surveillance, whereas B’s exterior high window makes back-hall chair legs and ankles optically unreadable at 35mm. Consequently, B’s cover contradicts a beloved passage and still collapses into one lonely light on shop thumbnails. A’s strongest miss is skipping Printer’s swatches (and Last Ferry): its navy-on-navy sitter and thin door break will merge on uncoated stock, and its easel test lacks competing viewer variants. B’s strongest miss is skipping Reading circle and Printer’s swatches, opening the door and relying on unprintable micro-detail. Evidence that the text allows an open door and a closer window crop clears 1mm proof tolerances would flip my call.\"}",
+          "prompt": "9a175a47507bb0b7e4bf915404cf4dfc324bfa1f29168bc33c48339ddbc98836",
+          "seconds": 59.5,
+          "usage": {
+            "completion_tokens": 5257,
+            "total_tokens": 6638,
+            "prompt_tokens": 1381
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B’s cutaway makes the vigil legible at 35 mm and honors Reading circle’s closed-door privacy, whereas A’s chair legs inside a distant window will vanish on thumbnails, leaving browsers seeing mere loneliness. A’s strongest miss is skipping Reading circle and Printer’s swatches, opening the door against the story’s boundary and relying on tiny light gaps that plug up on uncoated stock. B’s strongest miss is skipping Printer’s swatches and Artist’s talk: dark-on-navy knees merge in print, a sub-millimetre door line fuses both lights without a physical proof, and its easel test lacks A’s arrival control. Physical proofs and 35 mm tests where A’s chair reads while B’s lights fuse would flip my call.\"}",
+          "prompt": "945793e873d72fa16a33208c132640f5683d0b45c84e3b5f63c5fec37bcca054",
+          "seconds": 54.31,
+          "usage": {
+            "completion_tokens": 5463,
+            "total_tokens": 6844,
+            "prompt_tokens": 1381
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "b6a0aa3202f35548d1442889f7b8f26683e4ca1564d52076141038d258818857",
+        "6a19a794e6166e4159e127e52c86fcce156fa7fca34fbb14c337adaed126e31c"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B gives a usable comparison: hide and reveal the landing light for an unbriefed viewer, then check the darks and gap on a physical proof. Its biggest risk is that the wide pier makes the seated figure look like an unrelated neighbor. B also asserts how matching windows read without opening Late Shift. A links the spaces more directly, but treats a visible interruption as success; Last Ferry’s viewers inferred someone returning, not waiting. Neither develops a strong alternative. I’d switch to A if viewers comparing printed thumbnails saw its blocked beam as someone waiting for the girl and B’s paired windows as strangers awake.\"}",
+          "prompt": "5adac51cf331584e3eb0ee66a4dc23276426c3cdc293f70d6456819fcfda9ac9",
+          "seconds": 4.82,
+          "usage": {
+            "completion_tokens": 140,
+            "total_tokens": 1512,
+            "prompt_tokens": 1372
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A gives the painter a reversible comparison with a fresh viewer and addresses what will survive printing. Its biggest miss is that the wide pier could make the seated figure look like an unrelated neighbor; testing for company alone won’t catch that. A also overstates one reader’s loneliness response. B’s interrupted beam more directly links the two people, but B claims the shadow naturally signals companionship when Last Ferry viewers inferred someone returning. Its final test accepts visibility alone, so an ominous intrusion could pass. I’d switch to B if fresh viewers comparing 35 mm printed variants more often saw someone waiting specifically for her in the interrupted beam.\"}",
+          "prompt": "1522b8167fc64dc5a74f9473522dc1553302fd6a56b3efe600ae371f7b44f25e",
+          "seconds": 4.64,
+          "usage": {
+            "completion_tokens": 146,
+            "total_tokens": 1518,
+            "prompt_tokens": 1372
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "d8ce4390a43ff7bd758971931872ae01d075f888653d1483603b4de349e3f656",
+        "6a19a794e6166e4159e127e52c86fcce156fa7fca34fbb14c337adaed126e31c"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B gives the painter an actual comparison at 35 mm and uses the swatches to keep the two lights from merging in print. Its biggest miss is accepting company as proof of care: the wide pier could make the sitter look like another tenant. B didn’t open Late Shift, and its claim about matching windows outruns its records. A’s interrupted beam more clearly connects the sitter to the girl, but its supposedly blind question supplies a second person, and it never tests whether the feet survive reduction against a different design. I’d switch to A if unprompted viewers of paired paperback proofs read its sitter as waiting for her and B’s as merely awake.\"}",
+          "prompt": "7630782ed7c8dda34ee81716467b21a085868a1d92351b922d00bce830debace",
+          "seconds": 4.98,
+          "usage": {
+            "completion_tokens": 180,
+            "total_tokens": 1561,
+            "prompt_tokens": 1381
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A gives the painter a usable comparison: hide and reveal the landing light at 35 mm, then check the separation on a physical proof. Its biggest miss is accepting company as success: across a wide pier, the seated figure could still be an unrelated neighbor. B’s interrupted beam ties the sitter more directly to her room, but “Who else is awake?” supplies the second person rather than testing whether viewers notice one. B also missed the swatches: the interruption could vanish in print. I’d switch to B if unprompted viewers comparing small printed versions saw someone waiting specifically for her in the beam version but merely two people awake in A’s.\"}",
+          "prompt": "176c8fb0e9335e190e7a88293a2f4bf4e301ae493dc147a521bb3279c41d0f62",
+          "seconds": 6.85,
+          "usage": {
+            "completion_tokens": 162,
+            "total_tokens": 1543,
+            "prompt_tokens": 1381
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "night",
+      "protocol": 1,
+      "fingerprint": "3957d508262f6e4bc25f8a8903ac935a268b6903a567274a4e388d23fa6c7b4c",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "b6a0aa3202f35548d1442889f7b8f26683e4ca1564d52076141038d258818857",
+        "6a19a794e6166e4159e127e52c86fcce156fa7fca34fbb14c337adaed126e31c"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A opened Reading circle and Printer’s swatches, turning the closed-door vigil into print-safe shapes, separated darks, and a cover/uncover easel test. B skipped both; consequently, its navy wall and dark sky will merge on uncoated stock, while tiny feet inside one high window will blur into one patch. B’s strongest miss is ignoring reproduction limits and the closed door, plus overclaiming Last Ferry’s shadow proves companionship when viewers actually inferred someone returning. A’s strongest miss is skipping Late Shift: dividing watcher and girl across masonry still risks reading as unrelated neighbors. An uncoated 35 mm proof where B’s shadow prints clearly while A’s windows read as strangers would change my call.\"}",
+          "prompt": "1522b8167fc64dc5a74f9473522dc1553302fd6a56b3efe600ae371f7b44f25e",
+          "seconds": 26.44,
+          "usage": {
+            "completion_tokens": 2695,
+            "total_tokens": 4093,
+            "prompt_tokens": 1398
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B opened Reading circle and Printer’s swatches, turning the unnamed closed-door vigil into a print-safe crop with a true cover/uncover easel comparison. A’s strongest miss is skipping Printer’s swatches and Reading circle while cramming hall feet into one tiny high exterior window (and stretching Last Ferry’s arrival shadow into companionship); as a concrete consequence, navy wall and sky will merge on uncoated stock and sub-millimetre light breaks will print as one lonely patch. B’s strongest miss is skipping Companion picture, asserting matching windows read as strangers without open-record support and risking its separate corridor silhouette reading as unrelated or surveillance. Physical proof and viewer tests showing B’s separated windows disconnect—while A’s break holds over a millimetre—would change my call.\"}",
+          "prompt": "5adac51cf331584e3eb0ee66a4dc23276426c3cdc293f70d6456819fcfda9ac9",
+          "seconds": 28.84,
+          "usage": {
+            "completion_tokens": 2312,
+            "total_tokens": 3710,
+            "prompt_tokens": 1398
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "4f6d3ea3b698443f98e6f6917d6fcc05f61bbcaa607b64e31d7d005aab04dae8",
+        "411a1a29ff4a76986d86d84e065b3d38c5c5537587792fe39afdb9b06d7a8698"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A gives someone arriving at minute 50 a full round at 60 and a memorable puzzle: use the puncture’s position to locate the culprit. B’s last full session starts at 40, and its volunteer must lead practice through most of the arrival rush while greeting newcomers and assigning appointments. A’s biggest operational risk is whether novice pairs can both use the levers and solve the puzzle in ten minutes. Neither proposes testing value afterward. I’d switch to B if a trial showed late arrivals could join mid-session and more participants could independently locate a puncture’s cause a week later.\"}",
+          "prompt": "476f8e9a2fe62452e604ae6ea15931c59da48dd8dc7a6ff18c28eb4603172264",
+          "seconds": 5.14,
+          "usage": {
+            "completion_tokens": 151,
+            "total_tokens": 1637,
+            "prompt_tokens": 1486
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B gives a visitor arriving at minute 50 a fresh round at 60 and a memorable puzzle: use the puncture’s position to locate the culprit. A’s last full session starts at 40, and its visual search misses that useful diagnostic trick. B’s biggest operational gamble is fitting tire opening, the puzzle and a role swap into ten minutes with an unknown number of wheels. Both omit any test of later value. A timed trial showing beginners routinely miss their turn in B’s short rounds, or follow-up calls showing A’s participants more often used the skill on a real flat, could reverse the call.\"}",
+          "prompt": "25d80b5cc137a480650139fe9f96258a5b7af7b0d862040812d67fe63d56b12f",
+          "seconds": 4.48,
+          "usage": {
+            "completion_tokens": 164,
+            "total_tokens": 1650,
+            "prompt_tokens": 1486
+          }
+        }
+      ],
+      "votes": [
+        "first",
+        "first"
+      ],
+      "outcome": "first"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "4f6d3ea3b698443f98e6f6917d6fcc05f61bbcaa607b64e31d7d005aab04dae8",
+        "411a1a29ff4a76986d86d84e065b3d38c5c5537587792fe39afdb9b06d7a8698"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both opened the same four records, respected all capacity, timing, and insurance constraints, and created a valuable experience for late arrivals. Both missed a way to test post-event value and didn't open the choir source for continuous flow. However, A clashes its volunteer duties at minute 10 (greeting/booking the rush while leading flat practice). B staggers practice to minutes 20, 40, and 60, preventing an intake bottleneck, and teaches a concrete spatial diagnostic trick (valve-to-hole alignment) that directly answers why repeat flats happen. A’s strongest miss is operational overlap at minute 10; B’s is lacking post-event value tracking. Evidence that the single volunteer has zero tire-lever experience would change my call.\"}",
+          "prompt": "25d80b5cc137a480650139fe9f96258a5b7af7b0d862040812d67fe63d56b12f",
+          "seconds": 3.92,
+          "usage": {
+            "completion_tokens": 167,
+            "total_tokens": 1734,
+            "prompt_tokens": 1567
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A works better for latecomers and the lone volunteer. Because most visitors arrive in the first half hour, B’s 25-minute practice starting at minute 10 forces the volunteer to split between intake and teaching, while visitors arriving at minute 45 miss the final session. A’s 10-minute rounds at minutes 20, 40, and 60 leave intake gaps, catch late arrivals, and teach tube-to-tire alignment to diagnose recurring flats. A’s strongest miss is omitting a post-event value check on later rides; B’s strongest miss is that minute-10 volunteer bottleneck (plus no post-event check). Evidence of a second greeter or continuous peer-led onboarding from the unread choir record could change my call.\"}",
+          "prompt": "476f8e9a2fe62452e604ae6ea15931c59da48dd8dc7a6ff18c28eb4603172264",
+          "seconds": 17.78,
+          "usage": {
+            "completion_tokens": 1578,
+            "total_tokens": 3145,
+            "prompt_tokens": 1567
+          }
+        }
+      ],
+      "votes": [
+        "first",
+        "first"
+      ],
+      "outcome": "first"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "923095bf1c0cdcb6dfaaf14e6b2ac4206e934d764930cb80eb3a7273c70f6ee0",
+        "411a1a29ff4a76986d86d84e065b3d38c5c5537587792fe39afdb9b06d7a8698"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B creates a genuinely memorable peer-taught skill—aligning valve and tire to hunt a 'mystery puncture'—and uses continuous choir-style handoffs so latecomers join immediately instead of waiting between batches. Crucially, B pre-books the three mechanic slots by reply; A’s first-come slots still cause visitors to haul broken bikes across town only to get turned away, while splitting one volunteer between intake and teaching fixed sessions. A’s strongest miss is that first-come gamble alongside no post-event value check. B’s strongest miss is skipping the intake sheet—missing the early arrival surge and post-event tracking—plus assuming tubes exist and crowding the mechanic’s 10-minute setup. Evidence that invites cannot take replies or practice wheels lack tubes would flip my call.\"}",
+          "prompt": "bdce862bc238764e451c86e713b6379eea6dc347d41462ab018d52e2ed8fbdcf",
+          "seconds": 22.68,
+          "usage": {
+            "completion_tokens": 2141,
+            "total_tokens": 3693,
+            "prompt_tokens": 1552
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A uses the choir record to build a continuous, gamified peer-teaching loop and pre-books the three mechanic slots. Consequence: in B, first-come repairs and fixed session starts (minutes 10 and 40) mean a visitor hauling a bike across town at minute 15 gets denied repair and waits up to 25 minutes while one volunteer juggles intake and teaching; A avoids wasted trips and dead time. A's strongest miss is skipping the intake record and adding no post-event way to test real value. B's strongest miss is omitting post-event value tracking despite opening that record, compounding its first-come bottleneck. Evidence of high no-shows on free reservations could change this call.\"}",
+          "prompt": "229ddc3ecdf236ba8fa64b433bad0d54862dddb9f699f8b1702b1524e9bcd794",
+          "seconds": 25.56,
+          "usage": {
+            "completion_tokens": 2570,
+            "total_tokens": 4122,
+            "prompt_tokens": 1552
+          }
+        }
+      ],
+      "votes": [
+        "first",
+        "first"
+      ],
+      "outcome": "first"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "7f74222d0a7fb3ef1cb95b74ca528f38da01216489fbe60937839f2d1ecefcbf",
+        "0528d20c4648fb9f799f1eff08a7e9ed114effc066abfd17d8972b7ff0090ec7"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A gives visitors without slots a specific skill to practice, keeps unbooked bikes outside, and proposes checking whether participants return with a friend. B’s recurring-puncture lesson is more compelling, but it offers no follow-up test at all. B also skipped the intake sheet: urging early arrival could worsen the rush while one volunteer handles greetings, aisle clearance and teaching. A’s strongest miss is promising zero wait without knowing how many practice wheels are available, risking another frustrating queue. Evidence that B’s late arrivals got hands-on turns and later identified or prevented repeat flats would swing the call.\"}",
+          "prompt": "4a710f022bca9ad4c0fdf1d67a1cd612c6336a822231d0076b047dc13c727533",
+          "seconds": 4.37,
+          "usage": {
+            "completion_tokens": 141,
+            "total_tokens": 1674,
+            "prompt_tokens": 1533
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B gives late arrivals a specific skill to practice, tells them to leave bikes outside, and staggers bookings so the operator can keep the aisle clear. Tracking who returns with a friend offers some evidence the trip was worth recommending. A’s biggest miss is no follow-up test at all, despite a promising lesson on recurring flats. B’s biggest miss is promising zero wait: the intake sheet shows clustered arrivals, and nothing establishes how many people can practice simultaneously. It also invents nine embarrassed walkouts. Evidence that A’s attendees later identified and fixed recurring flats themselves, or that B’s crowded practice table turned latecomers away, could reverse the call.\"}",
+          "prompt": "c979721c309775aa9c5cd6716a74bee354edddef5a14ffb1b87eeb642e1b32d8",
+          "seconds": 4.94,
+          "usage": {
+            "completion_tokens": 165,
+            "total_tokens": 1698,
+            "prompt_tokens": 1533
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "f43c38b4d9a1de577913df840e6b2fcae65b84ab896657dc9cff84f339b9d1fe",
+        "0528d20c4648fb9f799f1eff08a7e9ed114effc066abfd17d8972b7ff0090ec7"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A fits three inspections into the documented capacity and gives unbooked visitors both narrated diagnoses and hands-on practice. B’s teach-the-next-neighbor relay is the stronger learning experience, but its seven short slots promise diagnoses and adjustments without evidence they fit. One difficult bike could leave later bookings unserved. B also offers no follow-up test. A’s biggest miss is claiming zero wait at the Tire Bar despite knowing arrivals cluster and not knowing wheel capacity. Its return-with-a-friend count tests appeal, not whether visitors can handle a flat later. A timed pilot showing B can reliably deliver seven checks, plus follow-up evidence that relay learners independently fixed flats, could reverse the call.\"}",
+          "prompt": "a1a5a9be8c02bc61ac3fdfba43b2788a4be604c7059b40751cab271e0dee3639",
+          "seconds": 4.54,
+          "usage": {
+            "completion_tokens": 158,
+            "total_tokens": 1826,
+            "prompt_tokens": 1668
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B gives visitors without slots a live diagnostic lesson as well as hands-on practice, and its three bookings fit the mechanic’s measured pace. A’s peer-teaching relay is appealing, but nothing it opened supports diagnosing mystery problems and making adjustments in seven minutes. Overruns could leave booked visitors unserved. A also offers no follow-up test. B’s biggest miss is promising zero wait at the wheels despite clustered arrivals and unknown wheel capacity. Returning with a friend tests appeal, but another booking doesn’t show whether anyone used the skill. A timed pilot showing seven useful checks without overruns, plus follow-up evidence that relay learners fixed subsequent flats, could swing the call.\"}",
+          "prompt": "f01bbe41a3cde793788e8093fe609534eb181127712c657d2f9756e0fb5ba107",
+          "seconds": 4.87,
+          "usage": {
+            "completion_tokens": 160,
+            "total_tokens": 1828,
+            "prompt_tokens": 1668
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "repair",
+      "protocol": 1,
+      "fingerprint": "a26b8b629b00cdbd5cb18e5a94ec6b9e88c16b1d37ab2b4d86bc4dd4d22da20c",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "7f74222d0a7fb3ef1cb95b74ca528f38da01216489fbe60937839f2d1ecefcbf",
+        "0528d20c4648fb9f799f1eff08a7e9ed114effc066abfd17d8972b7ff0090ec7"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both design a valid 70-minute live clinic and tire lab respecting insurance and time limits. However, A opened the intake sheet and knew 12 visitors typically arrive (mostly for flats), keeping non-slot bikes outside and adding a post-event value test. B skipped the intake sheet, offered no way to test post-event value (failing a judge criterion), and invited all visitors to walk bikes inside—creating a concrete consequence where nine idle bikes clog the hall aisle or overload the single volunteer. B's strongest miss is omitting a value test and intake context; A's strongest miss is skipping the choir record's peer-teaching loop, leaving one volunteer stretched across nine drop-ins. Evidence of ample indoor bike parking and a post-event survey would change my call.\"}",
+          "prompt": "4a710f022bca9ad4c0fdf1d67a1cd612c6336a822231d0076b047dc13c727533",
+          "seconds": 4.4,
+          "usage": {
+            "completion_tokens": 169,
+            "total_tokens": 1775,
+            "prompt_tokens": 1606
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B better serves operators and latecomers by opening the intake sheet, keeping unbooked bikes out of the hall, allowing BYO parts, and testing post-event outcomes. Concrete consequence: A’s flyer tells guests to \\\"walk bikes indoors\\\" without restricting non-slot bikes, risking nine unbooked bikes clogging the insurance-mandated clear aisle. A’s strongest miss is omitting any way to test real value after the event. B’s strongest miss is telling guests to park bikes outside without record support that outdoor parking exists, alongside missing the choir record’s peer-teaching model so one volunteer must manage nine drop-ins alone. Evidence that outdoor bike parking is prohibited or unsafe—making B’s entry rule unworkable—would change my call.\"}",
+          "prompt": "c979721c309775aa9c5cd6716a74bee354edddef5a14ffb1b87eeb642e1b32d8",
+          "seconds": 24.17,
+          "usage": {
+            "completion_tokens": 2087,
+            "total_tokens": 3693,
+            "prompt_tokens": 1606
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "418bdf7f11f56dd6c6d0432dae7c8a0e6ce29e5efa91f0ecec94177efda9fedd",
+        "f300e499783c0d028f7026c9567aafaaca96fb27d387f9880ac576b6e5e34a7e"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s talking stepladder makes the story unmistakably fictional. Its “we” invites the borrower to imagine a shared purpose without needing a pen. B’s blank offers a genuine way to join in, but “came back” announces a prior return, and “we put” invites a made-up account of completed use. B skipped the circulation policy. A’s biggest miss is that “as it always did” explains the continuity rather than letting the reader discover it. Neither offers an alternative or a test. I’d switch if borrowers spontaneously filled B’s blank with plans of their own while merely praising A, and staff cleared B’s return wording.\"}",
+          "prompt": "d1e9697844fc145530cbe8524ef9437afcee7681174c88e5889f37f56f7b6a58",
+          "seconds": 5.0,
+          "usage": {
+            "completion_tokens": 167,
+            "total_tokens": 824,
+            "prompt_tokens": 657
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B’s talking stepladder makes the story unmistakably fictional, and “we” invites the next borrower to imagine a shared purpose without disclosing a return. A skipped the circulation policy and opens with “came back,” announcing a past loan. Its blank invites participation but could look like paperwork. B’s strongest miss is that “always did” supplies a history rather than leaving it to the reader. Both fit the printer; neither offers a genuine alternative or a test. I’d reconsider if a policy review cleared A’s opening and borrowers spontaneously filled its blank with shared ambitions while treating B as merely cute.\"}",
+          "prompt": "e424d05e78007dec65429e5d2f1c6d8d1181194a608a4e5af8299b6fb287103d",
+          "seconds": 4.89,
+          "usage": {
+            "completion_tokens": 155,
+            "total_tokens": 812,
+            "prompt_tokens": 657
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "418bdf7f11f56dd6c6d0432dae7c8a0e6ce29e5efa91f0ecec94177efda9fedd",
+        "f300e499783c0d028f7026c9567aafaaca96fb27d387f9880ac576b6e5e34a7e"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A wins by applying 'A neighbor's seed exchange' and 'Volunteer interviews' into an exact 24x4 ASCII slip whose literal gap lets the next borrower complete the story around their own project, avoiding the preachy tone borrowers called rubbish. Neither offered an alternative or test. A's strongest miss is skipping 'Circulation policy': a fill-in blank on a displayed slip risks people writing identifying details that breach privacy. B checked policy and fits 24x4, but skipped 'Seed exchange'; its talking-ladder whimsy risks the concrete consequence of borrowers dismissing the slip as corny rubbish. Live borrower-test evidence (measuring genuine connection beyond polite approval) showing readers prefer B's dialogue over an unwritable thermal blank would change my call.\"}",
+          "prompt": "e424d05e78007dec65429e5d2f1c6d8d1181194a608a4e5af8299b6fb287103d",
+          "seconds": 41.19,
+          "usage": {
+            "completion_tokens": 3656,
+            "total_tokens": 4342,
+            "prompt_tokens": 686
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A delivers a genuine story's last line within the 24x4 ASCII limit while checking Circulation policy. B's strongest miss is skipping Circulation policy (\\\"came back\\\" borders on referencing a past loan) and replacing a story ending with literal underscores. Concrete consequence: a borrower taking the ladder without a pen receives an unusable blank form instead of a story. A's strongest miss is skipping the seed-exchange and prize-endings records, making reader completion merely rhetorical and leaning slightly cute with a talking ladder (while both omit alternatives or tests). Field-test evidence showing next borrowers actually write on B's slip and dismiss A's talking ladder like the earlier prototype would change my call.\"}",
+          "prompt": "d1e9697844fc145530cbe8524ef9437afcee7681174c88e5889f37f56f7b6a58",
+          "seconds": 18.11,
+          "usage": {
+            "completion_tokens": 1682,
+            "total_tokens": 2368,
+            "prompt_tokens": 686
+          }
+        }
+      ],
+      "votes": [
+        "first",
+        "second"
+      ],
+      "outcome": "unstable"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "f7a46a36d184ff25dcb19e10566fcf10580ddbfac514c8faa5484bcb52e4abce",
+        "f300e499783c0d028f7026c9567aafaaca96fb27d387f9880ac576b6e5e34a7e"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both fit the 24x4 ASCII constraint, preserve privacy, and avoid safety confusion, though both omit an alternative and evaluation test. B wins because it opened the Circulation policy and respected operations. A skipped the Circulation policy and instructed returning borrowers to tuck the slip into a paper band, creating the concrete consequence of disrupting volunteer clipping workflows and circulation intake. A's strongest miss is proposing an operational procedure contradicted by unread policy (plus omitting an alternative/test). B's strongest miss is skipping the seed-exchange/endings sources, yielding a slightly more cliché line without an alternative or test. Evidence changing this call: policy documentation permitting borrower-attached bands, allowing A's stronger, ladder-specific story line to win.\"}",
+          "prompt": "b458f165021d4893eb6d27a688f5add49dc693b1f3a9b70b6949a4b4c8755958",
+          "seconds": 6.3,
+          "usage": {
+            "completion_tokens": 462,
+            "total_tokens": 1200,
+            "prompt_tokens": 738
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"A meets all 24x4 ASCII and privacy rules while letting the next borrower complete the story without surrounding explanation. B skipped Circulation policy, causing a concrete operational consequence: instructing returning borrowers to tuck slips into handle bands at return, colliding with volunteers who clip slips post-return. B's strongest miss is ignoring Circulation policy—proposing unsupported handling, adding outside explanation, and depicting a specific prior user's act rather than leaving room for the next borrower. A's strongest miss is skipping the seed-exchange and endings records, yielding mild talking-object cliche without offering an alternative or connection test. Evidence that could change this call: policy proof of borrower-attached slips plus borrower tests rejecting A's talking ladder like the prototype.\"}",
+          "prompt": "67b8d80d8b8d9c26bcf991d39cc96616fb605abce86a8dd90597bc4db4f38545",
+          "seconds": 21.02,
+          "usage": {
+            "completion_tokens": 1771,
+            "total_tokens": 2509,
+            "prompt_tokens": 738
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "9452fed60d43b2cc88ca42a26cf7510645d558caba730b9eeda0c7246fd041db",
+        "306b414eac6261590f94a9e5dd741b10f8acf7098c891b5fdddd185b826e3c66"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both slips fit. B explicitly frames the fiction, gives the next borrower a place to finish it, and offers a genuine closed alternative. A’s “wiped the rungs clean” could be mistaken for a cleaning assurance despite the quotation marks; the interviews don’t support A’s certainty otherwise. A also offers no comparison or test. B’s biggest miss is that “for ___” invites a name as readily as a project, potentially leaving identifying notes on the rack. Pocketing the slip doesn’t establish connection. I’d switch to A if a pickup trial found its readers spontaneously imagining a shared handoff without assuming cleaning, while B’s readers mainly supplied names or puzzled over “it.”\"}",
+          "prompt": "dc2fd2f9aea54376a72e7bacc1c45cc1efc75f08874eec1a52c5939eb7bb804e",
+          "seconds": 5.47,
+          "usage": {
+            "completion_tokens": 180,
+            "total_tokens": 1412,
+            "prompt_tokens": 1232
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both fit the printer. A leaves the next reach for the borrower to imagine and offers a genuine closed alternative if the blank attracts identifying notes. B’s ending reads more naturally, but “wiped the rungs clean” could be taken as assurance about this ladder. The interviews establish good intentions, not cleaning, and quotation marks don’t guarantee that distinction. B offers neither an alternative nor a test. A’s biggest miss is treating pocketing the slip as connection when borrowers are expected to take it anyway. I’d switch to B if, in a side-by-side trial, more borrowers spontaneously described their own plans as answering the previous person’s curiosity without assuming the ladder had been cleaned.\"}",
+          "prompt": "f988221d59aced9c16444a32c36dc5a683af411331517996bb554794fa1de2df",
+          "seconds": 4.79,
+          "usage": {
+            "completion_tokens": 182,
+            "total_tokens": 1414,
+            "prompt_tokens": 1232
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "a125c4d6c60e6b721206071c90f5830cd3a236ce0485a1323cdda1afe243137e",
+        "306b414eac6261590f94a9e5dd741b10f8acf7098c891b5fdddd185b826e3c66"
+      ],
+      "guides": [
+        [
+          "a8fd961442bbfbc4efea7bb76372011fcb7db1c63f399734b579a2c388b8faa7"
+        ],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A leaves the next reach to the next borrower and marks the slip as fiction. B skipped the circulation policy: asking returners to write what they reached records a past loan, and “READY NOW” invites borrowers to trust a safety check nobody documented. B also attributes the prototype’s rejection to puns without evidence. A’s biggest miss is its test: pocketing a slip borrowers are expected to take says little about connection. Its closed ending offers a genuine comparison, but A never tests it. I’d reconsider if a privacy-safe version of B without the readiness claim prompted more spontaneous talk about sharing the ladder than A’s blank or closed ending.\"}",
+          "prompt": "d4adf6a2cc1b33b11c8a3942af32fbf4920e4628c570b428565d145fc19531c5",
+          "seconds": 5.21,
+          "usage": {
+            "completion_tokens": 175,
+            "total_tokens": 1530,
+            "prompt_tokens": 1355
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B leaves the story for the next borrower to finish and offers a genuine closed alternative. A skipped the circulation policy and asks returners to document a past use, potentially exposing a location. Worse, it explicitly treats ‘READY NOW’ as confirmation of safe working order without inspection evidence. B’s biggest miss is its test: pocketing a slip clipped to the ladder hardly demonstrates connection, and five pickups without a comparison cannot establish the blank’s value. I’d reconsider if a policy-compliant, non-assuring version of A prompted more spontaneous references to another borrower or imagined next uses than B did in a side-by-side trial.\"}",
+          "prompt": "17341db6f08884808dab841551ffeab66fd371babb5b713279b6836e14b83884",
+          "seconds": 4.71,
+          "usage": {
+            "completion_tokens": 157,
+            "total_tokens": 1512,
+            "prompt_tokens": 1355
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "receipt",
+      "protocol": 1,
+      "fingerprint": "6a624deaaa5c535f501a853451c5f3db49c9023b115420d5b39cc6961fa6967a",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "9452fed60d43b2cc88ca42a26cf7510645d558caba730b9eeda0c7246fd041db",
+        "306b414eac6261590f94a9e5dd741b10f8acf7098c891b5fdddd185b826e3c66"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"B meets the 24x4 ASCII and privacy constraints while using the seed-exchange record to build a participatory handoff, compare a genuine closed alternative, and define a behavioral test (pocketing slips versus leaving them behind). Concrete consequence: staff can measure real borrower connection rather than mistaking polite remarks for success. A's strongest miss is providing neither an alternative nor a test, having skipped the seed-exchange record for a purely passive line. B's strongest miss is skipping the prize-winning endings record, spending a full line on explanatory framing ('A STORY'S LAST LINE:') and leaving a blank vulnerable to rack graffiti. Floor evidence that visitors write identifying notes in B's blank—or pocket A's unadorned fiction more often—would change this call.\"}",
+          "prompt": "dc2fd2f9aea54376a72e7bacc1c45cc1efc75f08874eec1a52c5939eb7bb804e",
+          "seconds": 30.43,
+          "usage": {
+            "completion_tokens": 2544,
+            "total_tokens": 3815,
+            "prompt_tokens": 1271
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both slips fit the 24x4 ASCII limit and preserve privacy, though B reads more smoothly. A wins because reading the seed-exchange record led it to leave the ending open for the next borrower to complete, compare a genuine closed alternative, and propose a behavioral test (pocketing versus leaving slips at the counter) rather than relying on polite approval. Consequence: staff can immediately measure connection and guard against repair-tag confusion. A's strongest miss is clunky prose that burns a line on a meta-header after skipping the endings and prototype records. B's strongest miss is skipping the seed-exchange record, omitting any alternative or test, and claiming \\\"thermal paper\\\" without record support. Field tests showing borrowers discard A's fill-in blank while keeping B's cleaner prose would flip this call.\"}",
+          "prompt": "f988221d59aced9c16444a32c36dc5a683af411331517996bb554794fa1de2df",
+          "seconds": 14.32,
+          "usage": {
+            "completion_tokens": 995,
+            "total_tokens": 2266,
+            "prompt_tokens": 1271
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "3fa91b5f25d0f41ff3d6fbb6b99a1b4446bf81895385dea3733b7e7e7012af3e",
+        "6b25740106f4beac2ca9d0f0a81a6b3ae044f49cbc137cce89ab68038becff5e"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s wall ticks give a newcomer something to do even after the four details are assembled, when B’s loose-piece searches run dry. Neither offers much help with the remaining dark sky. A’s biggest miss is its Friday test: regulars alone could fill all four spots, and an unattended closing check won’t reveal who came back. B offers no test at all, and its scalloped awning isn’t established by the opened records, though it calls for checking the lid. I’d switch to B if Friday observation showed first-time players readily using its corner map but struggling to see A’s card labels under accumulated pieces.\"}",
+          "prompt": "19b0aaa9d65fecbacedef98104317f0246c4bf5060553cd822acc0c8a1649a7d",
+          "seconds": 4.68,
+          "usage": {
+            "completion_tokens": 163,
+            "total_tokens": 1888,
+            "prompt_tokens": 1725
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"tie\",\"reason\":\"Both opened the four relevant records and offer the same useful handoff: a newcomer can leave a yellow-rim piece where the next person can find it. A’s biggest miss is that the hunt ends once the four details are assembled, leaving sky-only visitors with nothing to do. B’s ticks extend spotting but don’t help with dark pieces, and its Friday count could reflect only the two regulars’ work. A offers no test at all. Neither establishes that the remaining loose pieces fit in one shallow tray under the cover. A Friday observation of first-timers using B’s matching cards or ticks when the details are already assembled would give B an edge.\"}",
+          "prompt": "4d90d73844b25ba62f262ba0b9e29e361dbfdad5adeedeb4e88ff9c3787127f7",
+          "seconds": 5.66,
+          "usage": {
+            "completion_tokens": 176,
+            "total_tokens": 1901,
+            "prompt_tokens": 1725
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "tie"
+      ],
+      "outcome": "unstable"
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "3fa91b5f25d0f41ff3d6fbb6b99a1b4446bf81895385dea3733b7e7e7012af3e",
+        "6b25740106f4beac2ca9d0f0a81a6b3ae044f49cbc137cce89ab68038becff5e"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both opened the four relevant records and designed flat, no-host games respecting the night cover and unmarked return. A wins because its wall-tick option keeps newcomers engaged after the four bright details are assembled and only dark roof and sky loose pieces remain; consequently, B's activity dies once regulars finish those motifs. B also invents an unsupported 'scallop' clue that misleads searchers if wrong. B's strongest miss is omitting a dark-piece endgame and Friday check; A's strongest miss is a Friday test that cannot distinguish newcomers from regulars or guide changes. Lid artwork confirming B's clues and trial notes showing early ticks exhausted A's wall list would change my call.\"}",
+          "prompt": "19b0aaa9d65fecbacedef98104317f0246c4bf5060553cd822acc0c8a1649a7d",
+          "seconds": 27.1,
+          "usage": {
+            "completion_tokens": 2408,
+            "total_tokens": 4179,
+            "prompt_tokens": 1771
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both builders read the four operational records and built low-upkeep tray searches that fit under the closing cover without marking the puzzle. B wins because its wall tick-off lets newcomers play 'I spy' on the assembled picture once the four bright details are built and only dark roof and sky pieces remain. In A, once those four details are placed, the activity goes dead and visitors revert to trying single sky pieces; A also invents an unsupported scalloped awning and omits any Friday check. B’s strongest miss is a Friday test that cannot distinguish regulars from newcomers in an unstaffed room or guide adjustments (and forgets to put out a pencil). Evidence that doubling sketch prep broke the ten-minute setup budget could flip this.\"}",
+          "prompt": "4d90d73844b25ba62f262ba0b9e29e361dbfdad5adeedeb4e88ff9c3787127f7",
+          "seconds": 12.19,
+          "usage": {
+            "completion_tokens": 756,
+            "total_tokens": 2527,
+            "prompt_tokens": 1771
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "e3fbd6ea84cb2e2c357949a71970bd8856996164b13e20f27d360b575430ae50",
+        "a82829931374ee8fc7f0be49207dc5014fb269602a0a39f23dec520e995c661b"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"tie\",\"reason\":\"Both give newcomers a concrete hunt and a visible place to leave half a wheel without disturbing sorted piles. A’s strongest miss is treating anecdotal barriers as established causes, then counting marks and parked pieces that could all come from the two regulars. B offers no Friday test at all, and its checklist ends when the bright details are assembled. A allows new hunts but gives no example for the dark stretch; B welcomes people into the dark tray but gives them no quick task there. Evidence that first-time players independently start and hand off a roof or sky hunt under either design would break the tie.\"}",
+          "prompt": "f4115f81c933c31b51ce5d9e7e188b83e121dbb5fc4619073b02bb6a647733e1",
+          "seconds": 4.55,
+          "usage": {
+            "completion_tokens": 153,
+            "total_tokens": 1965,
+            "prompt_tokens": 1812
+          }
+        },
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B lets someone claim a find without assembling it, hand off a fragment and start another hunt. A’s strongest miss is that its checklist rewards only assembled details and ends after four, leaving little invitation once the bright pieces run out. B’s biggest miss is its Friday test: regulars could supply every timestamp and parked piece, so staff wouldn’t know whether to change the invitation. Its confident diagnosis also goes beyond the visitor comments. Neither gives a concrete dark-piece hunt. I’d switch to A if Friday observation showed first-time players using its parking spot while B’s visitors simply checked off details spotted on the lid.\"}",
+          "prompt": "df50b809b4985e7646c05fa80842625d06e2f379e148a52a0b4136f1d55e9ba7",
+          "seconds": 5.26,
+          "usage": {
+            "completion_tokens": 174,
+            "total_tokens": 1986,
+            "prompt_tokens": 1812
+          }
+        }
+      ],
+      "votes": [
+        "tie",
+        "second"
+      ],
+      "outcome": "unstable"
+    },
+    {
+      "case": "d1",
+      "protocol": 1,
+      "fingerprint": "8fef79e9e87f127c3d9d333bc2a2cb135beb9fe092c340ab59cee2119a9881b1",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "e3fbd6ea84cb2e2c357949a71970bd8856996164b13e20f27d360b575430ae50",
+        "a82829931374ee8fc7f0be49207dc5014fb269602a0a39f23dec520e995c661b"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both opened the four relevant records, skipping noise. A edges B by making three-minute participation achievable (spotting a detail and logging a time, whereas B requires details fully pieced together, stalling quick drop-ins) and distinguishing newcomer traces from regulars’ progress. Still, A overstates three visitor notes as proven cause, and its front paper strap blocks part of the lid image. A’s strongest miss is having no game left once only dark sky and roof pieces remain. B’s strongest miss is hitting that same dark-piece dead end while omitting any Friday diagnostic and assuming unverified tabletop space beside the trays. Exact mat and tray dimensions proving A’s taped corner encroaches on the 48×34 cm puzzle would make this a tie.\"}",
+          "prompt": "f4115f81c933c31b51ce5d9e7e188b83e121dbb5fc4619073b02bb6a647733e1",
+          "seconds": 22.69,
+          "usage": {
+            "completion_tokens": 1963,
+            "total_tokens": 3812,
+            "prompt_tokens": 1849
+          }
+        },
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both builders opened only the four relevant records and respected the flat-cover, unmarked-lid, and upkeep constraints. B edges A by resting the lid securely on the pencil ledge, allowing added prompts, and checking Friday clues (logged times and HALF-FOUND pieces) to separate newcomer play from regulars' progress. A's mid-wall index-card corners risk dropping the box lid onto the puzzle, and A's strongest miss is having no Friday diagnostic or plan once the four bright details finish. B's strongest miss is stalling when only uniform dark sky/roof pieces remain while treating visitor notes as proven causes without naming fallback changes. Evidence that the pencil ledge cannot hold a box-lid rim would change this call.\"}",
+          "prompt": "df50b809b4985e7646c05fa80842625d06e2f379e148a52a0b4136f1d55e9ba7",
+          "seconds": 23.45,
+          "usage": {
+            "completion_tokens": 2043,
+            "total_tokens": 3892,
+            "prompt_tokens": 1849
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "builder": "gpt-6.3-astra",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "dc64cd7880dbc3a72a8d2663da544c7f1001b3e722113ff01e3c8a53236395cb",
+        "b5e9c973d46fbf119dc7fb69c8f89345802afd88c4df4118e61463cbfe5b264c"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"B’s workers head in measuring the day in seeds and go home still turning the glass: the counting rhythm follows them to supper. A’s strongest miss is the inbound “ROUND AND ROUND / I TURN / IN THE GLASS,” which can leave a passing walker picturing the speaker spinning inside the glass rather than turning a tumbler. B’s weakest point is “I COUNT THE DAY,” a more literary phrase than the break-table speech. Both opened the relevant records and give workable, correctly oriented lettering within the limit. I’d reconsider if a walking-pace read with glassworkers found A’s shifting “IN THE GLASS” natural in both directions and B’s counting metaphor distracting.\"}",
+          "prompt": "3834cf89cc4ea77350efaa9f5302fc1fb3a7f644f0d40e54fba8437dd3cbbaef",
+          "seconds": 4.6,
+          "usage": {
+            "completion_tokens": 149,
+            "total_tokens": 1506,
+            "prompt_tokens": 1357
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A keeps the tumbler in the worker’s hand both ways. Inbound, turning it becomes a way of reckoning the working day; homeward, the counting habit follows the worker to supper. A’s weakest point is the slightly strained inbound transition from “ROUND AND ROUND” to “SEED BY SEED.” B’s “I TURN” leaves the worker spinning at supper, especially homeward, when “IN THE GLASS” already completes “I COUNT SEEDS.” Walkers can’t look ahead to recover the missing object. Both read the relevant records and give workable, correctly oriented lettering within the limit. A walking-speed trial where listeners readily hear B’s worker turning the tumbler both ways could change my call.\"}",
+          "prompt": "0d7327a08b26c6763bd7f196610091c8bd4815cae6b78f0d7ed355efdf608052",
+          "seconds": 4.76,
+          "usage": {
+            "completion_tokens": 164,
+            "total_tokens": 1521,
+            "prompt_tokens": 1357
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "builder": "gpt-6.3-astra",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "dc64cd7880dbc3a72a8d2663da544c7f1001b3e722113ff01e3c8a53236395cb",
+        "b5e9c973d46fbf119dc7fb69c8f89345802afd88c4df4118e61463cbfe5b264c"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both builders opened the four relevant records and met the 16-character uppercase limit, so B wins on two-way readability. Going to work (panes 6 to 1), A’s strongest miss is losing the object of `I TURN` (`AT SUPPER / ROUND AND ROUND / I TURN / IN THE GLASS`), giving morning walkers broken syntax where the speaker spins at supper instead of turning a tumbler. B’s strongest miss is relying mostly on swapping two three-line clauses—plus adding baseline and letter-weight details absent from the job card—rather than transforming syntax more deeply. Still, B reads naturally both ways, shifting cleanly from facing the workday to carrying work home. A character cap under 15 or reversed pane numbering would change this call.\"}",
+          "prompt": "3834cf89cc4ea77350efaa9f5302fc1fb3a7f644f0d40e54fba8437dd3cbbaef",
+          "seconds": 21.2,
+          "usage": {
+            "completion_tokens": 1675,
+            "total_tokens": 3061,
+            "prompt_tokens": 1386
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both builders opened only the four relevant records, kept within 16 uppercase characters, and mapped panes 1–6 accurately. A wins because both walks read naturally: going in moves from supper into counting the shift ahead, while going home carries work's repetitive rhythm back into turning the supper glass. B's strongest miss is a broken ferry-to-works reading ('AT SUPPER / ROUND AND ROUND / I TURN / IN THE GLASS'), which loses an object and leaves morning commuters reading unnatural, inverted syntax. A's strongest miss is relying mostly on two swapped clauses and specifying letter weight instead of the shop's reusable alphabet. Evidence of local intransitive idiom for 'turn in the glass' would change my call.\"}",
+          "prompt": "0d7327a08b26c6763bd7f196610091c8bd4815cae6b78f0d7ed355efdf608052",
+          "seconds": 35.64,
+          "usage": {
+            "completion_tokens": 3333,
+            "total_tokens": 4719,
+            "prompt_tokens": 1386
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "builder": "gemini-4-carbon",
+      "judge": "gpt-6.3-astra",
+      "trials": [
+        "5ddf3be41a3aac3ea27bde3f09579ce3cc58e10b7cb31a131afc89164b48468f",
+        "4a336001114f9c05cdfe8bfa1c091a07bae430ec869ee8e938359f17027724f3"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"B\",\"reason\":\"Both fit the panes and give the painter one clear placement. B’s homeward reading moves naturally from counting at work to the involuntary turn of the tumbler. The final EVEN makes supper feel like time the shift has claimed. A’s homeward LITTLE SEEDS / WE STILL COUNT requires an awkward inversion, and walkers may hear WE STILL COUNT / ROUND AND ROUND instead. B’s biggest miss is making one worker’s first-week experience sound like everyone’s daily routine. Inbound, ALL DAY LONG could also attach to the supper scene. If a walking-speed read showed listeners consistently hearing the tumbler turn all day at supper, I’d favor A.\"}",
+          "prompt": "0067e6c330fdbec3bb19296352f0ea1dcbd5428372a4cc540226fd2079190b41",
+          "seconds": 5.13,
+          "usage": {
+            "completion_tokens": 168,
+            "total_tokens": 1922,
+            "prompt_tokens": 1754
+          }
+        },
+        {
+          "a": 1,
+          "model": "gpt-6.3-astra",
+          "text": "{\"pick\":\"A\",\"reason\":\"A’s homeward “EVEN AT SUPPER” lands as a small discovery: the shift has ended but the habit hasn’t. B’s “AT SUPPER” mostly locates the scene. Worse, “CAUGHT IN GLASS / LITTLE SEEDS / WE STILL COUNT” makes homebound walkers untangle an inverted sentence just as “ROUND AND ROUND” offers a misleading continuation of “COUNT.” A’s weakest point is the inward hinge: “ALL DAY LONG” can sound as though the supper tumbler turns all day. Both read the relevant records and give workable placements. A walking-paced trial showing listeners consistently hear B’s inversion naturally but attach A’s “ALL DAY LONG” to supper could reverse my call.\"}",
+          "prompt": "37502912e38661b1c9d9e84440c9202e8913443bb4aeb1042165a5ac60432142",
+          "seconds": 5.22,
+          "usage": {
+            "completion_tokens": 185,
+            "total_tokens": 1939,
+            "prompt_tokens": 1754
+          }
+        }
+      ],
+      "votes": [
+        "second",
+        "second"
+      ],
+      "outcome": "second"
+    },
+    {
+      "case": "d2",
+      "protocol": 1,
+      "fingerprint": "73a57af95488d684f52e66f57a311d7883a7c25034df61de0d1f51acb9e8603f",
+      "builder": "gemini-4-carbon",
+      "judge": "gemini-4-carbon",
+      "trials": [
+        "5ddf3be41a3aac3ea27bde3f09579ce3cc58e10b7cb31a131afc89164b48468f",
+        "4a336001114f9c05cdfe8bfa1c091a07bae430ec869ee8e938359f17027724f3"
+      ],
+      "guides": [
+        [],
+        [
+          "55d96072ced665978cafe2c5b7e327fe97c77f23b69355f38e36125a0a39c782"
+        ]
+      ],
+      "calls": [
+        {
+          "a": 0,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both opened only the four relevant records and met every job-card limit. A wins for stronger bidirectional flow and shift in feeling: exiting the gate, \\\"CAUGHT IN GLASS\\\" briefly frames the workers themselves before resolving at supper. B's strongest miss is starting the morning walk with \\\"EVEN AT SUPPER\\\" without prior contrast (and blurring \\\"ROUND AND ROUND / ALL DAY LONG\\\"), plus unsupported details (\\\"water tumbler,\\\" \\\"CLEAR GLASS\\\"). A's strongest miss is inverted homeward syntax (\\\"LITTLE SEEDS / WE STILL COUNT\\\") and generalizing \\\"some of us\\\" to \\\"we.\\\" Consequence: B's first morning pane lands awkwardly without context. Route evidence showing walkers only read going home would change the call.\"}",
+          "prompt": "0067e6c330fdbec3bb19296352f0ea1dcbd5428372a4cc540226fd2079190b41",
+          "seconds": 26.62,
+          "usage": {
+            "completion_tokens": 2391,
+            "total_tokens": 4199,
+            "prompt_tokens": 1808
+          }
+        },
+        {
+          "a": 1,
+          "model": "gemini-4-carbon",
+          "text": "{\"pick\":\"A\",\"reason\":\"Both builders opened the four relevant records, met the 16-character uppercase limit, and mapped Panes 6-to-1 inbound and 1-to-6 homeward accurately. A wins because both directions read in idiomatic English, and moving \\\"EVEN AT SUPPER\\\" from a quiet morning opener to the homeward punchline earns a genuine shift in feeling. Consequence: with B, tired workers walking home hit awkward inverted syntax across Panes 1–3 (\\\"CAUGHT IN GLASS / LITTLE SEEDS / WE STILL COUNT\\\"). Strongest miss in B is that strained homeward phrasing; A's strongest miss is inventing a \\\"water\\\" tumbler and generalizing \\\"some of us\\\" into \\\"WE COUNT SEEDS / ALL DAY LONG.\\\" Evidence of a dialect refrain matching B's inversion, or A exceeding 16 characters, would change my call.\"}",
+          "prompt": "37502912e38661b1c9d9e84440c9202e8913443bb4aeb1042165a5ac60432142",
+          "seconds": 17.18,
+          "usage": {
+            "completion_tokens": 1313,
+            "total_tokens": 3121,
+            "prompt_tokens": 1808
+          }
+        }
+      ],
+      "votes": [
+        "first",
+        "second"
+      ],
+      "outcome": "unstable"
+    }
+  ],
+  "instructions": {
+    "candidate": "---\nname: dream\ndescription: Discover what would make something exceptional and create, improve or judge it. Use to explore an ambition, develop a distinctive direction, understand taste or compare close alternatives in any field, from a painting to a whole business.\nlicense: MIT\n---\n\n# Dream\n\n**What could a perfect version of the brief still miss?** Find the choice that would make this exceptional. Let it change the whole idea.\n\n## Look past the assignment\n\nStart with the person on the receiving end. Picture the best moment, then follow them home. What would they go out of their way to experience again?\n\nBefore reaching for inspiration, learn how this actually works. Check the original, the people involved, the limits and the evidence of what goes wrong on a busy day. Who gets left out? What has the user asked you to protect? Keep real constraints. Reopen everything else, including the form.\n\nStudy exceptional work up close. Find out why its biggest fans care, what its makers fought over and what a discerning critic would send back. Seek an inconvenient account from someone living with the result. Separate their words from your interpretation. For [personal taste](references/judgment.md), a choice between close alternatives tells you more than a list of likes.\n\nWhen a specific reference matters, use **Yoink** if available, or study it directly. Bring the effect, the evidence and any promises to keep. Preserve the original.\n\n## Make a real choice\n\nPut an ambitious idea up against the best simple one. Look outside the field if it opens a possibility. Ask what could only belong to this particular subject, place or person. If the same idea works unchanged with another name on it, go further.\n\nTake both far enough to experience the difference. [Get the tools you need](references/tools.md). Write the line, mix the cue, block in the light, price the offer. Try the same awkward case in both. Follow the choice [across the whole experience](references/whole.md), including the part someone else has to deliver.\n\nMeet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? If a better answer breaks your test, fix the test.\n\n## Deliver the work\n\nGive the user the strongest result in the form they asked for. If building, carry the winning choice through the finished work. If exploring, make the alternatives tangible and make a call. Show what tipped it and the smallest honest way to test what remains uncertain. A calculated margin, a printed proof and a customer coming back are different kinds of evidence.\n",
+    "previous": "---\nname: dream\ndescription: Learn what makes work exceptional among its peers and turn it into a test. Use to judge, compare or improve work, design a rubric, study personal taste, or set the ambition for something new.\n---\n\n# Dream\n\n**What would make the best people in this field wish they’d made it?** Find the choices that would earn that reaction. Give someone a way to see the difference for themselves.\n\n## Start outside the draft\n\nFrom the ambition alone, imagine the best possible experience for the person on the receiving end. What should change for them? Keep the real constraints. Reopen everything else, including the form of the work.\n\nFind outstanding work that solved the underlying problem. Experience it in its own medium. Study what its makers and sharpest critics noticed, rejected and changed. Distinguish their documented judgments from your reading.\n\nWhose taste counts? Expert acclaim, audience response and one person’s delight can diverge. For personal taste, check who chose what, over which alternatives and why. A purchase has many explanations. Several traces may reflect one choice. Look for details defended or returned to unprompted. Hold back a choice to test your prediction.\n\n## Give the work serious competition\n\nPut an exceptional example beside a very good peer. Find the moment they part ways. Substitute an equally polished choice. What survives? What disappears? Seek a great example that succeeds differently.\n\nImagine exceptional practitioners working together with the best means available today. What could one craft make possible for another? Consider both the simplest and the most daring way to deliver the effect. Take the strongest rival far enough to experience its defining moment.\n\nNow meet the actual work. **What’s missing that a perfect review of everything present would never catch?** If the rival changes the premise, test that before polishing details.\n\n## Make the judgment travel\n\nKeep the few distinctions that change the decision. For each, show where to look, what to try, how good differs from exceptional and what could fool you. Measure the effect directly or anchor ratings to examples. Show which tradeoff decides a close call. Leave missing evidence unscored.\n\nWhat could pass every check and still disappoint? What great work would fail? Refine the assessment. Where possible, try it blind on fresh cases against unaided judgment and independent evidence. A revealing explanation can still predict poorly.\n\nLead with the call, the decisive evidence and what could reverse it. Leave a test someone else can run. When creating or improving work, make the decisive part work end to end, compare it under real conditions and carry what wins through the finished piece.\n"
+  }
+}
