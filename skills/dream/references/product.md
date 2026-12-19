@@ -27,3 +27,9 @@ A striking full-page lesson and a generous assistant can each look perfect in is
 Change the language of the controls, then change the language of the work. Give the translation a local correction and edit the original. An editor needs to recognize the two changes, a reader needs to keep their place and an administrator needs to know which release the reader finished. Test all three after accepting and after declining. A single green check can hide a published translation that is out of date.
 
 Watch a second participant enter midway. Try a shared note, a private thought and an anonymous reply. Before typing, can each person predict who will see it? Read the other screen and the recap. A beautifully restrained editor can be missing the one word that makes it safe to write.
+
+## Check the shape of the work
+
+Try a ten-second lookup and a twenty-minute argument from the same expert. Can a regular find the exception immediately? Can a newcomer follow why it matters? Interrupt both at the relevant figure, then return through a link after the author changes their mind. Keep the figure legible, its caption attached and the correction dated. Check what the reader can still find in the previous version.
+
+Give the learner the same position twice. Change only the fact that should reverse their choice. Ask them to predict the consequence before revealing the expert’s line. Let a second person take the other branch. If the same explanation fits both endings, revise the teaching before polishing the animation.
