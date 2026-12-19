@@ -58,6 +58,12 @@ We used `gpt-6.3-astra` and `gemini-4-carbon` as both builders and critics, thro
 
 The scores measure critic preference on fictional briefs. Source choices and final answers both influence the call. They don’t measure skill discovery, live research, artistic execution, product parity or time saved. With four readings, a misleading title can sink an otherwise good answer. Even a clean sweep on two briefs would be very little evidence about the next one. No model-specific variant shipped.
 
+## What did the answer cost?
+
+Gemini’s total time on the laundromat brief was 46 seconds unaided and 26 with Dream. The poem went the other way, from 72 seconds to 185.
+
+`python3 lab/report.py --timing` shows elapsed seconds and provider-reported tokens per trial. Each row counts the two successful builder calls once, including the adapter and network. A guided trial sends the guide once per call. Failed attempts and judging are excluded. Provider load can vary. Repeat the trial before claiming a speedup.
+
 ## Run a comparison
 
 Use Python 3.10+ from this repository’s root. The [recorded answers and votes](results.json) are readable offline. The report checks case and trial hashes, selections, model IDs, review prompts, both label orders, votes and coverage. The archive includes both guides so you can reconstruct every prompt. For new runs, the report can check builder prompts if the guides are present under `skills/`. Hashes catch accidental changes. They don’t establish who ran a trial.

@@ -137,6 +137,14 @@ class TrialTests(unittest.TestCase):
             order.main()
             ask.assert_not_called()
 
+    def test_timing_does_not_count_missing_usage_as_free(self):
+        trial = self.build("answer")
+        trial["selection"].update(seconds=1.13, usage={"total_tokens": 51})
+        trial["work"].update(seconds=2.04, usage={})
+        self.assertEqual(report.timing(trial), ("1.13", "2.04", "3.17", "—"))
+        trial["work"]["usage"] = {"total_tokens": 89}
+        self.assertEqual(report.timing(trial)[3], "140")
+
     def test_invalid_selection(self):
         for choice in ["[1,2,3,3]", "[0,2,3,4]", "[1,2,3,5]", "[true,2,3,4]", "[1,2,3]", "{}"]:
             with self.assertRaises(ValueError):
