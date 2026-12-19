@@ -10,6 +10,8 @@ A field guide needs both a large, recognizable bird and a tiny difference in win
 
 Check the production version at the smallest useful size, in motion, with a long real name, with enlarged text and without color. Check the bottom action and its entire focus ring before and after scrolling. Put idle, hovered, selected, busy and unavailable controls on their real backgrounds. Can you still tell which one is chosen and which you can change? Let the person interrupt and return. A detail view should lead back to the exact comparison. If a correction changes a claim, check every place that repeats it.
 
+Aim at the painted mark. Click the first, middle and last star in a rating, then compare each fill with its focus ring and announced value. A correct hit area can hide a misplaced glyph. Scroll over a live control, a completed row and the space beside it. Does the same page move each time?
+
 ## Make the disagreement productive
 
 An engineer wants instant feedback. An editor wants the truth. A designer wants one beautiful gesture. Separate acknowledgment from acceptance. Let the object follow the hand immediately. Save the receipt for when the other person can actually use it. Try a rejection and a retry. A sound can contradict an otherwise perfect screen.
