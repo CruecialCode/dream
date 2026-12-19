@@ -19,3 +19,11 @@ When looking at a chart, trace a single mark to its records, period and populati
 Suppose a learner gets an answer wrong and then practices until they get it right. Ask what they think happens to the grade. Ask the tutor what was wrong with the first answer. Check which attempt each comment describes, including a tempting option the learner never chose. Compare the grade, the coach’s view and the next visit. Try interrupting a reply, changing exercises and coming back. A thoughtful hint can do damage if it turns up in the wrong lesson.
 
 For a more ambitious change, take [one promise through the whole experience](whole.md). Judge what someone can do and explain afterwards. Keep decisions from the example local to that job.
+
+## Open the same work twice
+
+A striking full-page lesson and a generous assistant can each look perfect in isolation. Open the assistant at the hardest sentence. Where did the sentence go? Compare a panel that pushes the text, an overlay and a temporary outline. Pin the outline, hover it, use the keyboard, enlarge the type and come back tomorrow. A good composition lets you find the sentence again without hunting. Check what moved, what stayed and where focus returned.
+
+Change the language of the controls, then change the language of the work. Give the translation a local correction and edit the original. An editor needs to recognize the two changes, a reader needs to keep their place and an administrator needs to know which release the reader finished. Test all three after accepting and after declining. A single green check can hide a published translation that is out of date.
+
+Watch a second participant enter midway. Try a shared note, a private thought and an anonymous reply. Before typing, can each person predict who will see it? Read the other screen and the recap. A beautifully restrained editor can be missing the one word that makes it safe to write.
