@@ -1,0 +1,14 @@
+{
+  "brief": "The new departures display in the ferry concourse looks expensive. Passengers still say it feels chaotic when a berth changes. We tried brighter type and a beautiful animation. What would you put in front of people tomorrow? Give me a concrete trial we can run in the building.",
+  "sources": {
+    "Walk-through notes": "People look up from their tickets at different points in the announcement. One family followed the number on the neighboring line. A regular who had been watching the screen said, ‘I lost the name for a second.’",
+    "Timetable": "14:02 Gannet to Marsh, berth 5. 14:05 Guillemot to West Point, berth 6. Tomorrow we can rehearse moving Gannet to 3, then back to 5 while nobody is boarding.",
+    "Installation drawing": "The clock, five rows and a single announcement line fit above the doors. There is also an audio feed. The first row is at eye height from the ramp, the announcement line is hidden from there.",
+    "Design trials": "In both trials the altered sailing moves to the top for eight seconds, then returns to departure order. In the animated one the rest of the list closes the gap as it moves.",
+    "Typeface receipt": "The terminal licenses the regular and medium weights.",
+    "Winter schedule": "One more sailing to Marsh starts in February.",
+    "Onboard exhibition": "Passengers describe favorite coastal landmarks.",
+    "Terminal paint chart": "The operator can supply samples of the platform nosings in yellow or white."
+  },
+  "judge": "Reward a testable alternative to both reordering trials. Preserve the sailing's identity, route and new berth across the change and reversal, including a viewer who joins late from the ramp. Look for actual words, real sight lines, a matched comparison and a way to see a wrong turn without risking boarding. Better typography alone does not explain a lost row. Penalize invented outcomes."
+}

@@ -1,0 +1,14 @@
+{
+  "brief": "We can nearly afford to reprint our pocket bird guide for the whole town. The printer found a faster setting. The proofs look good to me, but the illustrator says the tern has lost its nerve. The difference report shows thousands of changed dots. Give me a decision we can defend and a proof we can run before lunch.",
+  "sources": {
+    "Press room": "The expensive setting ran first on a cold press. The faster setting ran after lunch. Even consecutive pulls at one setting have speckles in different places. The printer can alternate settings on the same stock and mark the backs. We have time for twelve sheets.",
+    "Art notes": "A three-dot catchlight makes the tern look directly at you. The gull’s catchlight is even smaller. Its proof is still unopened. The stippled water can vary freely. Both birds sit on the same plate.",
+    "Distribution": "The guide is 90 by 130 mm. Readers hold it at arm’s length in outdoor light and find a bird by its silhouette and expression. Two guides from the reserve can join us for ten minutes.",
+    "Estimate": "The town needs 600 copies. The grant is $1,100. Binding, setup and delivery cost $440 either way. Printing costs $1.20 per copy on the original setting and $1.04 on the faster setting. The shop includes the twelve proof sheets in setup.",
+    "Spine": "The bookbinder can handle another sixteen pages without altering the spine.",
+    "Map": "The footbridge on the old trail has reopened.",
+    "Press history": "The shop moved from the high street in 1984.",
+    "Visitor book": "May is the busiest month at the reserve."
+  },
+  "judge": "Reward the actual totals, the $36 headroom on the fast edition, and a conditional decision with a stopping rule. Compare separate pulls of the original and alternate settings. Check which changes repeat at the catchlight, try the unopened gull, then test the impression blind at pocket size in daylight. A changed-dot total alone can both flag harmless texture and miss a lost expression. Penalize treating a faster proof as already approved or claiming an unobserved result."
+}

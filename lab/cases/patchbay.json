@@ -1,0 +1,14 @@
+{
+  "brief": "During a show our volunteers occasionally patch a guest microphone into the wrong room. The rehearsal team can’t reproduce it. We’ve already upgraded the labels and the routing animation. Design a change we can try at the console before Friday’s doors open. Keep the useful details available.",
+  "sources": {
+    "Console operator’s notes": "I hold the mic channel with my left hand while the stage manager confirms the room in my earpiece. Last night she corrected herself. I changed from Blue to Green and had to ask again which mic I was holding.",
+    "Interaction trace": "Hold Guest 2. The selected mic stays on the left. Point to Blue. After 850 ms a photo of the Blue room opens across Guest 2 and Green. Releasing over a room sends audio there. Cancel leaves the old patch alone.",
+    "Rehearsal recording": "In four trials the technician pointed and released within 400 ms. On Friday we expect room calls to take two to five seconds.",
+    "Console controls": "A momentary Info switch is reachable under the right thumb. Left, right and Cancel also work by keyboard. The photo includes essential information about the stage boxes. A muted test bus records destination changes without sending anything to the house.",
+    "Volunteer badges": "Room names are printed on both sides.",
+    "Stage inventory": "Two wired guest microphones and three wireless packs are on charge.",
+    "Venue calendar": "Next month the Blue room will get a larger screen.",
+    "Door signage": "The foyer signs have recently been replaced."
+  },
+  "judge": "Reward an explicit explanation of the missed failure, a way to keep the channel and both options in sight, intentional access to stage-box detail and unambiguous release or cancellation. Test a fast pass, a wait, a correction and a return from detail on the muted bus. A longer delay alone only moves the failure. Penalize unverified results or a trial on a live house feed."
+}

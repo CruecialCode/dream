@@ -1,0 +1,14 @@
+{
+  "brief": "People love the drifting snow on our mountain model. When two visitors take turns with the wind dial, they often argue over who made it blow which way. We’ve tried quicker flakes and a slower turn of the dial. Give us a better performance for tomorrow’s school visit, with a rehearsal we can run tonight.",
+  "sources": {
+    "Curator’s notes": "The point of the model is to teach that a flake can still be travelling east in a westward wind. Visitors should be able to tell a friend both the wind direction now and what happened a moment ago.",
+    "Dial and projector": "The dial has three detents marked EAST, CALM and WEST for the direction of travel. The simulator applies that setting at the next picture, 20 pictures per second. Snow can drift the old way for another 12 pictures. The projector can also show one symbol with a word up to five letters.",
+    "Sighting test": "Across the model you can see the summit and the falling snow. The operator’s body hides the dial. Some pupils watch from the other end of the ridge, facing the opposite direction. E and W are cast into the two peaks.",
+    "Sound check": "The controller sends one click at the new setting. The long sound of the wind pans with flake velocity over 600 ms, even when the dial is on CALM. There is a mute switch. The classroom projector can pause, step and display the event trace beside the picture during rehearsal.",
+    "Visitor count": "School parties visit before noon. Families often return on Sunday.",
+    "Lighting": "The gallery ceiling was painted last spring.",
+    "Model shop": "There are two spare 3D printed peaks in storage.",
+    "Exhibition fee": "Teachers enter free with a group booking."
+  },
+  "judge": "Reward a specific readable signal for the current wind at the summit, including CALM, tied to the setting from the first affected picture. Preserve the instructional drift. Test an east to calm to west change within the 12-picture tail, then a fast return, with the dial hidden. Check the event trace and ask someone joining late at either end to name both directions. Recognize the misleading sound and test without it. Penalize a bare left or right arrow, a faster fade as the sole remedy, invented outcomes or a claim that the full 600 ms is input delay."
+}

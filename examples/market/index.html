@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A little dirt · Market kit</title>
+    <style>
+      @font-face {
+        font-family: Geist;
+        src: url(../../assets/geist.woff2);
+        font-weight: 100 900;
+      }
+      @font-face {
+        font-family: Book;
+        src: url(../../assets/newsreader.woff2);
+        font-weight: 200 800;
+      }
+      :root {
+        --soil: #263820;
+        --rust: #a33c20;
+        --line: #56664c;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #d7dbd0;
+        font:
+          500 13pt/1.34 Geist,
+          Arial,
+          sans-serif;
+        color: var(--soil);
+      }
+      p,
+      h1,
+      h2 {
+        margin: 0;
+      }
+      .page {
+        width: 8.5in;
+        height: 11in;
+        background: white;
+        margin: 20px auto;
+        position: relative;
+        break-after: page;
+        overflow: hidden;
+      }
+      .page:last-child {
+        break-after: auto;
+      }
+      #poster {
+        padding: 0.55in 0.62in;
+        display: flex;
+        flex-direction: column;
+      }
+      header,
+      .price,
+      footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+      }
+      header {
+        border-bottom: 1.6pt solid;
+        padding-bottom: 16px;
+      }
+      strong {
+        font-weight: 690;
+      }
+      .wordmark {
+        font-size: 20pt;
+        font-weight: 710;
+        letter-spacing: -0.05em;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.095em;
+        font-weight: 690;
+        font-size: 10pt;
+      }
+      h1 {
+        font:
+          450 75pt/0.96 Book,
+          Georgia,
+          serif;
+        letter-spacing: -0.058em;
+        margin-top: 0.48in;
+      }
+      em {
+        color: var(--rust);
+        margin-right: 0.14em;
+      }
+      .hero {
+        font-size: 21pt;
+        letter-spacing: -0.027em;
+        margin-top: 15px;
+        max-width: 35ch;
+      }
+      .sketch {
+        display: block;
+        width: 100%;
+        height: 3.45in;
+        margin: auto 0;
+      }
+      .price {
+        border-block: 1.4pt solid;
+        padding: 18px 0;
+        line-height: 1.3;
+      }
+      .price strong {
+        font-size: 40pt;
+        line-height: 1;
+        letter-spacing: -0.055em;
+        white-space: nowrap;
+      }
+      .price div {
+        font-size: 15pt;
+        text-align: right;
+      }
+      footer {
+        font-size: 14pt;
+        padding-top: 18px;
+        letter-spacing: -0.015em;
+      }
+      .slips {
+        padding: 0.3in;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+      .slips::before,
+      .slips::after {
+        position: absolute;
+        content: '';
+      }
+      .slips::before {
+        inset: 0.25in 50%;
+        border-left: 1px dashed #999;
+      }
+      .slips::after {
+        inset: 50% 0.25in;
+        border-top: 1px dashed #999;
+      }
+      article {
+        padding: 0.21in 0.24in;
+        font-size: 10.5pt;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 5px;
+      }
+      article header {
+        padding-bottom: 7px;
+        gap: 0;
+        border-bottom: 1px solid;
+      }
+      article .wordmark {
+        font-size: 14pt;
+      }
+      article .eyebrow {
+        font-size: 8pt;
+      }
+      h2 {
+        font:
+          500 25pt/0.99 Book,
+          Georgia,
+          serif;
+        letter-spacing: -0.04em;
+        margin-top: 7px;
+      }
+      dl {
+        margin: 0;
+      }
+      dl div {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+        line-height: 2.1;
+      }
+      dd {
+        margin: 0;
+      }
+      .caution {
+        font-size: 9pt;
+        color: #404d35;
+        line-height: 1.4;
+      }
+      nav {
+        display: flex;
+        gap: 1.5rem;
+        max-width: 8.5in;
+        justify-content: space-between;
+        margin: 20px auto;
+        align-items: center;
+        padding: 0 0.75rem;
+      }
+      nav a {
+        color: inherit;
+        text-underline-offset: 3px;
+      }
+      @media screen and (max-width: 850px) {
+        .page {
+          margin: 12px auto;
+        }
+      }
+      @page {
+        size: letter;
+        margin: 0;
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        .page {
+          margin: 0;
+        }
+        nav {
+          display: none;
+        }
+        * {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="https://github.com/CruecialCode/dream/tree/main/examples/market">The Saturday pilot</a
+      ><a href="market.pdf" download>Print the PDF ↓</a>
+    </nav>
+    <section id="poster" class="page">
+      <header>
+        <span class="wordmark">A little dirt.</span><span class="eyebrow">Indoor potting mix</span>
+      </header>
+      <h1>How much soil<br />do I <em>really</em> need?</h1>
+      <p class="hero">
+        Your plant brings some with it. Tell us about the roots and the new pot. We’ll work out what fits in the
+        gap.
+      </p>
+      <svg
+        class="sketch"
+        viewBox="0 0 700 330"
+        role="img"
+        aria-label="The root ball brings its own soil. Extra mix fills the space around it. Leave room for watering."
+      >
+        <defs>
+          <pattern
+            id="pattern"
+            width="14"
+            height="14"
+            patternUnits="userSpaceOnUse"
+            patternTransform="rotate(33)"
+          >
+            <path d="M0 0V14" stroke="#bd562e" stroke-width="5" />
+          </pattern>
+        </defs>
+        <g fill="none" stroke="#263820" stroke-width="4" stroke-linejoin="round">
+          <path d="M334 150 Q335 92 296 42 M334 118 Q337 77 384 42" />
+          <path
+            d="M295 43 Q254 54 222 15 Q272 -4 295 43 M368 59 Q367 20 435 15 Q418 72 368 59 M321 84 Q272 96 257 71 Q299 43 321 84"
+            fill="#263820"
+          />
+          <path d="M194 121H483V143H194Z M206 143L242 311H435L471 143" />
+          <path d="M218 161H459L429 301H248Z" stroke="none" fill="url(#pattern)" />
+          <path
+            d="M261 159Q279 145 307 154Q333 144 357 155Q384 148 410 160L386 268Q331 285 287 268Z"
+            fill="#263820"
+          />
+          <path
+            d="M334 160Q322 205 343 229L330 265M331 174L301 203L292 228M335 196L369 214L377 254M340 225L312 247M342 234L358 256"
+            stroke="#fff"
+            stroke-width="2.5"
+          />
+          <path d="M57 185H178L305 216M623 183H510L420 211" stroke-width="1.7" />
+          <path d="M269 208L305 216" stroke="white" stroke-width="2" />
+        </g>
+        <g fill="#263820" font-size="18" font-family="Geist,Arial" font-weight="630">
+          <text x="56" y="173">Root ball</text>
+          <text x="623" y="171" text-anchor="end" fill="#a33c20">New mix</text>
+        </g>
+      </svg>
+      <div class="price">
+        <strong>$4 a litre</strong>
+        <div>Sealed 1 L packs · 450 g each<br />For general indoor plants</div>
+      </div>
+      <footer><span>Not sure? Take a measuring card. It’s lighter.</span></footer>
+    </section>
+    <section class="page slips" aria-label="Four cards to cut out">
+      <article>
+        <header><span class="wordmark">A little dirt.</span><span class="eyebrow">Take this home</span></header>
+        <h2>Before you bring<br />home a bag.</h2>
+        <p>
+          <strong>Does the pot drain?</strong> If it’s a decorative cover, the plant may just need a draining
+          pot inside.
+        </p>
+        <p>
+          <strong>Estimate the space.</strong> Leave room at the top for water. Use the old pot’s capacity only
+          if roots and soil fill it and stay together.
+        </p>
+        <dl>
+          <div>
+            <dt>New pot to the fill line</dt>
+            <dd>L</dd>
+          </div>
+          <div>
+            <dt>Minus the root ball</dt>
+            <dd>L</dd>
+          </div>
+          <div>
+            <dt><strong>Approximate gap</strong></dt>
+            <dd>L</dd>
+          </div>
+        </dl>
+        <p>3 L of space less a 2 L root ball leaves about 1 L for mix.</p>
+        <p class="caution">
+          No volume marked? Bring the empty pot or a photo with dimensions. Width alone won’t tell us. Ask first
+          for cuttings or plants with special needs.
+        </p>
+      </article>
+    </section>
+    <script>
+      const slips = document.querySelector('.slips')
+      for (let i = 1; i < 4; i++) slips.append(slips.firstElementChild.cloneNode(true))
+      const fit = () => {
+        const ratio = Math.min(1, (document.documentElement.clientWidth - 20) / 816)
+        for (const page of document.querySelectorAll('.page')) page.style.zoom = String(ratio)
+      }
+      fit()
+      addEventListener('resize', fit)
+      addEventListener('beforeprint', () => {
+        for (const page of document.querySelectorAll('.page')) page.style.zoom = '1'
+      })
+      addEventListener('afterprint', fit)
+    </script>
+  </body>
+</html>

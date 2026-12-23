@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dream"
+  short_description: "Find and build the idea that sets your work apart"
+  default_prompt: "Use $dream to find what would make this exceptional, try the strongest alternative and show me the work."
+  brand_color: "#0B1225"
+  icon_large: "./assets/eye.svg"
