@@ -1,6 +1,6 @@
 # dream
 
-I'm Josh Fabian. When you ask an agent to make something great, it usually takes the first obvious version of your brief and polishes it. The result looks neat and checks every box while missing the decision that would actually make someone care.
+When you ask an agent to make something great, it usually takes the first obvious version of your brief and polishes it. The result looks neat and checks every box while missing the decision that would actually make someone care.
 
 **Dream is my answer.** It is an open-source agent skill for discovering what would make something exceptional and creating, improving, or judging it, in any field from a painting to a whole business. Everything starts from one question: what could a perfect version of the brief still miss?
 
