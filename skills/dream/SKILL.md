@@ -36,6 +36,8 @@ For [something people make their own](references/depth.md#what-can-they-keep), g
 
 Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? If a better answer breaks your test, fix the test.
 
+When the work will be looked at, [let the picture lead](references/picture-first.md). See it finished, made from your own material, before anyone builds, and ask whether the picture can be the source instead of only the goal. If two fresh critics give the same mark after real work in between, stop polishing: the road is wrong.
+
 If a polished pass still feels wrong, [find the assumption every option kept](references/second-look.md). Change that first. Test the approach and the aftermath together.
 
 ## Deliver the work
