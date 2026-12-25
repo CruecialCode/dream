@@ -40,7 +40,7 @@ The main skill at [skills/dream/SKILL.md](skills/dream/SKILL.md) loads its refer
 Dream treats quality and direction as choices you can test, not guesswork:
 
 1. Start with the person on the receiving end and follow them from start to finish, including what goes wrong on a busy day.
-2. Learn how the subject actually works before reaching for inspiration. Keep real constraints and reopen everything else, including the form.
+2. Learn how the subject actually works before reaching for inspiration. Keep real constraints and [everything people can already do](skills/dream/references/surface.md). Reopen the rest, including the form.
 3. Study exceptional work up close: why fans care, what makers fought over, and what a critic would send back. When a specific reference matters, use Yoink if available (or study it directly) and preserve the original.
 4. Put an ambitious idea up against the best simple one. If the same idea works unchanged with another name on it, go further.
 5. Take both far enough to experience the difference under the same hard limits, across the [whole experience](skills/dream/references/whole.md) including what someone else has to deliver.
@@ -50,7 +50,7 @@ Dream treats quality and direction as choices you can test, not guesswork:
 
 ## skill and references
 
-The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Seven reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
+The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Eight reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
 
 | reference | what it covers |
 | --- | --- |
@@ -59,6 +59,7 @@ The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works
 | [`judgment.md`](skills/dream/references/judgment.md) | Sorting out whose idea of great applies across taste, expert disagreement, and what a person's yes actually covered. |
 | [`product.md`](skills/dream/references/product.md) | Directing a screen around a real decision someone can make. |
 | [`second-look.md`](skills/dream/references/second-look.md) | Diagnosing a polished version that still feels wrong by finding the assumption every option kept and changing it first. |
+| [`surface.md`](skills/dream/references/surface.md) | Making something simpler without losing anything a person could do: list the abilities first, take out words instead of functions, and let pictures be the controls. |
 | [`tools.md`](skills/dream/references/tools.md) | Picking the smallest real tool or proof that settles a decision. |
 | [`whole.md`](skills/dream/references/whole.md) | Following a choice's consequences across the whole experience, including what someone else has to deliver. |
 

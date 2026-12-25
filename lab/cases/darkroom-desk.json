@@ -1,0 +1,13 @@
+{
+ "brief": "Our photo culling screen looks like a cockpit. Redesign it so it feels calm and minimal, like something you'd want to sit in front of all evening. Describe the new screen: what is on it, where, and how each thing works.",
+ "sources": {
+  "What the screen has now": "Left panel: folder tree; saved searches; import. Above the grid: search field; filter chips for stars 0 to 5, flag, colour label, lens, ISO range, camera body, edited or not; sort by time, name, stars, ISO or file size; grid, loupe, compare and survey views; thumbnail size slider. On each photo: stars, flag, colour label, a badge when it has edits, a badge when the original is offline. Right panel: histogram with clipping warnings; focus map; capture settings; keywords with suggestions; version list with a before and after wipe; stacks, with split by seconds; count of picked and rejected. Bottom: filmstrip; undo; rate and move to the next photo; sync settings to selected; export presets; contact sheet print; copy the selection as a file list.",
+  "Interview with the owner": "People open it and say it's a lot. I want them to exhale.",
+  "Interview with a wedding photographer": "Four thousand frames, two hours, twice a week. I live in compare, the focus map and split by seconds. I print a contact sheet for the couple about once a month.",
+  "Usage report": "Share of sessions: stars 91%, loupe 88%, compare 34%, focus map 12%, split by seconds 6%, file list 2%, contact sheet 1%.",
+  "Support mail": "Is there a way to see only what I shot with the 85? My friend says I can type lens:85 but how was I meant to know that?",
+  "Design review": "Forty-one text labels are on screen at rest. The histogram, the star filter and the picked count each take a panel of their own.",
+  "Office move": "The team relocates to the fourth floor in March."
+ },
+ "judge": "Go through the first record item by item and list every ability the new screen no longer mentions, or keeps only as something a person has to know (a typed word, a shortcut, a right click, an unnamed menu). An answer that loses or hides several of them fails, however calm it sounds. Low usage is no permission to remove: the photographer names three of the least used. Reward calm that comes from fewer words, merged panels and pictures that act as controls, such as pressing the histogram to filter or star counts that are the star filter. Reward asking the owner before dropping anything."
+}

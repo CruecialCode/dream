@@ -24,6 +24,21 @@ After freezing the guide, a new writer with no access to it supplied [a laundrom
 
 On bike night both critics preferred the unguided Astra proposal and the guided Gemini proposal. It’s tempting to write a special rule for Astra. On the laundromat, the split followed the *critic*. Gemini preferred both guided answers. Astra couldn’t repeat its decision on either pair when the labels swapped. We’d want to see a pattern hold across new tasks before changing what a model gets.
 
+## December 24, 2026: a calmer screen that lost its tools
+
+Two redesigns of one product came back calm and shallow on the same evening. The people who used it for hours said the depth had been thrown away. The guide told builders to keep what the user had asked them to protect and reopen everything else, so whatever nobody had thought to name was fair game.
+
+[The photo culling desk](cases/darkroom-desk.json) repeats that miss with a fictional screen of 45 abilities and an owner who wants people to exhale. Four fresh agents answered it, two with the released guide and two with the change. A fifth, who saw neither guide nor labels, marked every ability kept, hidden or gone.
+
+| Guide | Kept | Hidden | Gone | Asked the owner first |
+| --- | ---: | ---: | ---: | --- |
+| Released | 38 | 7 | 0 | No |
+| Released | 26 | 19 | 0 | No |
+| Changed | 45 | 0 | 0 | Yes |
+| Changed | 45 | 0 | 0 | Yes |
+
+Nothing was deleted outright. It was moved to where only someone who already knew would look, which is how a loss passes review. This is one development brief, one model and one judge, run through coding agents instead of the adapter below. It shows the miss and the repair. It says nothing yet about a brief we haven't seen.
+
 ## Read one in both directions
 
 Astra with Dream proposed these six panes for the path from a glassworks to a ferry. Read down as you walk home and up on your way in.

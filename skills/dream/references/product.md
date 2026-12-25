@@ -1,6 +1,6 @@
 # Give someone a decision they can make
 
-Read the screen at the moment a person has to choose. Cover the title and the illustration. Can you still tell what changes, who it affects and how to undo it? Then cover everything except the illustration. What did it contribute? Give each element a job. Restore the one that makes the situation unmistakable.
+Read the screen at the moment a person has to choose. Cover the title and the illustration. Can you still tell what changes, who it affects and how to undo it? Then cover everything except the illustration. What did it contribute? Give each element a job. Restore the one that makes the situation unmistakable. Before taking a control away for the sake of calm, [find where its ability will live](surface.md).
 
 ## Direct a single moment
 
