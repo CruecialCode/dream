@@ -32,6 +32,10 @@ Make the first visit obvious without charging the thousandth. A quiet screen and
 
 Take ten real jobs from someone who works in it for hours. Do each in both versions. Count presses, keys and the times you had to stop and read. A job that got longer is unfinished. Then hand a newcomer three of them cold.
 
+People describe these jobs to each other all day. Read what they post when a tool lets them down. They say what they were holding, which word they typed and what they went back to doing on paper. Count how often each job comes up, then finish it their way, with their own list or photo, late in the evening. One rebuild had found a home for more than nine in ten of two thousand old abilities. A tester with fifty-five of these jobs could finish twenty-eight. The inventory shows that little was lost. It can't tell you whether anyone gets home.
+
+Open the answer as well. A button can carry the right words and lead to the wrong room.
+
 Give the regular the new one and ask a single question. “What can't you do any more?” Write down the pause before they answer.
 
 Go back to the list. Every line has a place, no more steps than before, and a picture or a recording of it working. If the calm came from the missing lines, you made a smaller product. Start again from the dial.

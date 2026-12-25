@@ -40,4 +40,4 @@ If a polished pass still feels wrong, [find the assumption every option kept](re
 
 ## Deliver the work
 
-Give the user the strongest result in the form they asked for. If building, carry the winning choice through the finished work. If it replaces something, show the old list with every line accounted for. If exploring, make the alternatives tangible and make a call. Show what tipped it and the smallest honest way to test what remains uncertain. A calculated margin, a printed proof and a customer coming back are different kinds of evidence.
+Give the user the strongest result in the form they asked for. If building, carry the winning choice through the finished work, and put the first part that stands into the place where they will use it. Until then a picture of progress is a promise. If it replaces something, show the old list with every line accounted for. If exploring, make the alternatives tangible and make a call. Show what tipped it and the smallest honest way to test what remains uncertain. A calculated margin, a printed proof and a customer coming back are different kinds of evidence.
