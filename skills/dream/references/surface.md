@@ -38,6 +38,8 @@ Open the answer as well. A button can carry the right words and lead to the wron
 
 Catch the work on a busy day. Fill the list with a season’s worth of history, leave a draft open, quit and come back. Reach for an older item while the first results are arriving. Does the same item stay under your hand? Did you keep your place and your draft? When two people share the work, trade seats and check what each can see.
 
+Now change the audience. Start a new group with the same work. Leave a distinctive phrase in the first group and look for it in the second. Read the titles, previews and change history too. A private comment can become the name of a version. Make sure the first group still has the credit and context it needs.
+
 Give the regular the new one and ask a single question. “What can't you do any more?” Write down the pause before they answer.
 
 Go back to the list. Every line has a place, no more steps than before, and a picture or a recording of it working. If the calm came from the missing lines, you made a smaller product. Start again from the dial.
