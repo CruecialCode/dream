@@ -40,6 +40,8 @@ When the work will be looked at, [let the picture lead](references/picture-first
 
 For a recurring character, [direct a response](references/whole.md#a-performance-with-something-at-stake) that belongs to this body and this moment. Board the hardest contact. Then try the scene after a different entrance, interrupt it and come back. Does the character still seem to remember what happened?
 
+For original editable characters and other 3D work, follow the [3D reconstruction notes](references/3d-reconstruction.md). Keep neutral clay studies and interchangeable layers, separate measured reference from design invention, and test the saved mesh at held-out cameras in the real engine.
+
 If a polished pass still feels wrong, [find the assumption every option kept](references/second-look.md). Change that first. Test the approach and the aftermath together.
 
 ## Deliver the work
