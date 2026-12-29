@@ -38,9 +38,7 @@ Meet the work without its explanation, at the size, speed and cost that matter. 
 
 When the work will be looked at, [let the picture lead](references/picture-first.md). See it finished, made from your own material, before anyone builds, and ask whether the picture can be the source instead of only the goal. If two fresh critics give the same mark after real work in between, stop polishing: the road is wrong.
 
-For a generated character or companion, direct the person inside the image before directing the effect around it. Record what the body can do, what it wants, what resists it, and what consequence it registers. Board the peak as a still, then judge the motion, sound, loop, and neighboring scenes together. An effect that is beautiful in isolation can make the character less alive in sequence.
-
-For original editable characters and other 3D work, follow the [3D reconstruction notes](references/3d-reconstruction.md). Keep neutral clay studies and interchangeable layers, separate measured reference from design invention, and test the saved mesh at held-out cameras in the real engine.
+For a recurring character, [direct a response](references/whole.md#a-performance-with-something-at-stake) that belongs to this body and this moment. Board the hardest contact. Then try the scene after a different entrance, interrupt it and come back. Does the character still seem to remember what happened?
 
 If a polished pass still feels wrong, [find the assumption every option kept](references/second-look.md). Change that first. Test the approach and the aftermath together.
 
