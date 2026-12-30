@@ -50,13 +50,14 @@ Dream treats quality and direction as choices you can test, not guesswork:
 
 ## skill and references
 
-The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Eight reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
+The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Nine reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
 
 | reference | what it covers |
 | --- | --- |
 | [`competition.md`](skills/dream/references/competition.md) | Folding a successful service into a larger product so a regular would switch: start with the rival's strongest design intact, find the behavior that pays for the business, and use the advantage only the host can offer. |
 | [`depth.md`](skills/dream/references/depth.md) | Working through two good ideas that cannot both win. |
 | [`judgment.md`](skills/dream/references/judgment.md) | Sorting out whose idea of great applies across taste, expert disagreement, and what a person's yes actually covered. |
+| [`picture-first.md`](skills/dream/references/picture-first.md) | Seeing visual work finished from your own material before building, solving from the picture itself, and stopping when two fresh critics give the same mark. |
 | [`product.md`](skills/dream/references/product.md) | Directing a screen around a real decision someone can make. |
 | [`second-look.md`](skills/dream/references/second-look.md) | Diagnosing a polished version that still feels wrong by finding the assumption every option kept and changing it first. |
 | [`surface.md`](skills/dream/references/surface.md) | Making something simpler without losing anything a person could do: list the abilities first, take out words instead of functions, and let pictures be the controls. |
@@ -67,7 +68,7 @@ The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works
 
 Dream works on its own, and it pairs directly with Yoink ([yoink-skills](https://github.com/CruecialCode/yoink-skills) for the portable skills, or [yoink](https://github.com/CruecialCode/yoink) for the development repository and workbench).
 
-Yoink studies an existing reference and stops at a faithful baseline so you know what actually made the original work before you change it. Dream keeps that faithful baseline intact and takes a separate version in a new direction on purpose. Keeping faithful reproduction and deliberate departure separate stops you from accidentally breaking what worked while trying to improve it.
+Yoink captures the observed reference and stops at a faithful baseline so you know what actually made the original work before you change it. Dream keeps three things separate: that faithful baseline untouched, the promises and abilities floor you committed to keep, and original Dream choices built on a separate copy. Never grading a Dream departure by likeness to Yoink stops you from accidentally breaking what worked or pulling an original direction back toward the copy.
 
 ## maintenance
 

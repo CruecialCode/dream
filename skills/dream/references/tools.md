@@ -33,6 +33,8 @@ When a take earns one moment, keep it and branch there. Try a different material
 
 Give the elaborate tool a simple rival. Mark a few positions by hand and compare both versions on the frames in between, with the camera fixed. Then try another performance. If the simple version follows the hand better, spend the next hour on the fold it missed.
 
+Before running a probe, prototype or comparison, write down the observable result that would kill your favorite option. A test that cannot fail only confirms what you already hoped. Keep at least one held-out case, real constraint or fresh critic outside the loop that built the candidate so the work cannot tune itself to the test.
+
 ## When you know which one is yours
 
 For two comparable exports, make a private copy of each, hide their origins and let someone else randomize the order. Give the critic the situation and one question. “Which ending makes you listen for footsteps?” is easier to answer than “Is it better?” Record the answer before revealing the labels. Repeat in the other order with a fresh listener.

@@ -33,3 +33,9 @@ Choose a critic who could spot the costly mistake. A printer can catch a vanishi
 Give them the work and the situation before your rationale. Ask what they saw, heard or tried, where they first had trouble, what they would protect and what would change their mind. In a comparison, match presentation and hide authorship where possible. Check the disputed moment yourself. When evidence is missing, keep it open.
 
 For a reusable standard, give the next reviewer a close pair, the point where the judgment changes, a plausible false positive and a great exception. Make the tradeoff explicit. A beautiful overall score cannot rescue a ticket that sends someone to the wrong station.
+
+## Carry the choice forward
+
+Before exploring from scratch, read the project's existing design principles and goals, and cite only the ones that actually changed a choice. If a better direction breaks a standing principle or goal, put the conflict in front of the owner with a concrete pair rather than quietly bending around it.
+
+When the owner ratifies a taste call that will come up again, write the durable rule back to the project's own principles or goals, not into Dream. Record four things: the close pair, what the yes covered, the tradeoff priority and the reversal condition. Future autonomous work tests itself against that record instead of drifting back to generic defaults.
