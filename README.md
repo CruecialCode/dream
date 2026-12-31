@@ -50,7 +50,7 @@ Dream treats quality and direction as choices you can test, not guesswork:
 
 ## skill and references
 
-The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Nine reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
+The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Ten reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
 
 | reference | what it covers |
 | --- | --- |
@@ -60,6 +60,7 @@ The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works
 | [`picture-first.md`](skills/dream/references/picture-first.md) | Seeing visual work finished from your own material before building, solving from the picture itself, and stopping when two fresh critics give the same mark. |
 | [`product.md`](skills/dream/references/product.md) | Directing a screen around a real decision someone can make. |
 | [`second-look.md`](skills/dream/references/second-look.md) | Diagnosing a polished version that still feels wrong by finding the assumption every option kept and changing it first. |
+| [`simulacrum.md`](skills/dream/references/simulacrum.md) | Testing finished work blind against a panel of conflicting user personas (newcomer, daily regular, ambitious maker, perfectionist) tied to design principles, project goals and empirical research. |
 | [`surface.md`](skills/dream/references/surface.md) | Making something simpler without losing anything a person could do: list the abilities first, take out words instead of functions, and let pictures be the controls. |
 | [`tools.md`](skills/dream/references/tools.md) | Picking the smallest real tool or proof that settles a decision. |
 | [`whole.md`](skills/dream/references/whole.md) | Following a choice's consequences across the whole experience, including what someone else has to deliver. |

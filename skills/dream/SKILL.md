@@ -34,7 +34,7 @@ Take both far enough to experience the difference. [Get the tools you need](refe
 
 For [something people make their own](references/depth.md#what-can-they-keep), give a beginner a whole result worth keeping. Let an expert change one unlikely detail without losing the rest. Try both on the same piece, then find it again in its smallest or most exposed use.
 
-Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? If a better answer breaks your test, fix the test.
+Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? For interactive or expressive work, put real artifacts before a [simulacrum panel](references/simulacrum.md) of conflicting personas—impatient newcomer, daily regular, ambitious maker, detail perfectionist—and let their friction steer the next pass against the project's design principles, goals and empirical checks. If a better answer breaks your test, fix the test.
 
 When the work will be looked at, [let the picture lead](references/picture-first.md). See it finished, made from your own material, before anyone builds, and ask whether the picture can be the source instead of only the goal. If two fresh critics give the same mark after real work in between, stop polishing: the road is wrong.
 
