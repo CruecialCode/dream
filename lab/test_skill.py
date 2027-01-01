@@ -25,7 +25,14 @@ README_REF_RE = re.compile(
 SKILL_MAX_BYTES = 7000
 REF_MIN_BYTES = 100
 REF_MAX_BYTES = 7000
-TOTAL_REFS_MAX_BYTES = 43000
+TOTAL_REFS_MAX_BYTES = 47000
+GREATNESS = "greatness.md"
+GREATNESS_ENTRY_DOCS = (SKILL_REL, REFS_REL / "judgment.md", REFS_REL / "simulacrum.md")
+GREATNESS_STEPS = (
+    "trace-a-choice-to-its-teachers", "compile-it-into-stages", "direct-by-taking-away",
+    "build-the-judge-who-would-send-it-back", "run-the-loop",
+)
+GREATNESS_PAGE = ["MASTERS", "PRINCIPLE", "STAGES", "BAR", "KILL"]
 
 
 def tracked_files(root: Path, rel_dir: str) -> list[Path]:
@@ -188,6 +195,25 @@ def validate_structure_and_budgets(skill_path: Path, refs: list[Path]) -> None:
         raise ValueError(f"total references size {total} > {TOTAL_REFS_MAX_BYTES}")
 
 
+def validate_greatness_loop(root: Path) -> None:
+    """The study, its one-page record and its judge stay reachable and in working order."""
+    guide = root / REFS_REL / GREATNESS
+    text = guide.read_text(encoding="utf-8")
+    slugs = [github_slug(h) for h in re.findall(r"^## (.+)$", strip_fences(text), re.MULTILINE)]
+    if slugs != list(GREATNESS_STEPS):
+        raise ValueError(f"{GREATNESS}: steps {slugs} != {list(GREATNESS_STEPS)}")
+    page = re.search(r"^```text\n(.*?)^```$", text, re.MULTILINE | re.DOTALL)
+    fields = re.findall(r"^([A-Z]+)\s", page.group(1), re.MULTILINE) if page else []
+    if fields != GREATNESS_PAGE:
+        raise ValueError(f"{GREATNESS}: study page fields {fields} != {GREATNESS_PAGE}")
+    for rel in GREATNESS_ENTRY_DOCS:
+        links = LINK_RE.findall(strip_fences((root / rel).read_text(encoding="utf-8")))
+        if not any(Path(link.partition("#")[0]).name == GREATNESS for link in links):
+            raise ValueError(f"{rel.name}: no route to {GREATNESS}")
+    if "simulacrum.md" not in LINK_RE.findall(strip_fences(text)):
+        raise ValueError(f"{GREATNESS}: no route on to simulacrum.md")
+
+
 class SkillIntegrityTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -215,6 +241,33 @@ class SkillIntegrityTests(unittest.TestCase):
 
     def test_reference_structure_and_byte_budgets(self):
         validate_structure_and_budgets(self.skill, self.refs)
+
+    def test_greatness_loop_is_reachable_and_complete(self):
+        validate_greatness_loop(REPO_ROOT)
+
+    def test_greatness_validator_is_able_to_fail(self):
+        docs = [*GREATNESS_ENTRY_DOCS, REFS_REL / GREATNESS]
+        breaks = [
+            (SKILL_REL, GREATNESS, "depth.md", "SKILL.md: no route"),
+            (REFS_REL / "judgment.md", GREATNESS, "depth.md", "judgment.md: no route"),
+            (REFS_REL / "simulacrum.md", GREATNESS, "depth.md", "simulacrum.md: no route"),
+            (REFS_REL / GREATNESS, "## Run the loop", "## Hope", "steps"),
+            (REFS_REL / GREATNESS, "KILL  ", "NOTE  ", "study page fields"),
+            (REFS_REL / GREATNESS, "```text", "```", "study page fields"),
+            (REFS_REL / GREATNESS, "(simulacrum.md)", "(depth.md)", "no route on"),
+        ]
+        for rel, old, new, error in breaks:
+            with self.subTest(doc=rel.name, old=old), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / REFS_REL).mkdir(parents=True)
+                for doc in docs:
+                    (root / doc).write_bytes((REPO_ROOT / doc).read_bytes())
+                validate_greatness_loop(root)
+                text = (root / rel).read_text(encoding="utf-8")
+                self.assertIn(old, text)
+                (root / rel).write_text(text.replace(old, new), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, error):
+                    validate_greatness_loop(root)
 
     def test_validators_are_able_to_fail(self):
         with tempfile.TemporaryDirectory() as tmp:

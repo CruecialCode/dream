@@ -4,7 +4,7 @@ A jacket designer, a bookseller and the person who keeps the book on the nightst
 
 ## Find an expert disagreement
 
-Find an excellent piece, a polished near neighbor and a very different success. Experience each in its intended conditions. Seek out the maker's working materials and a knowledgeable dissent. What did someone painstakingly redo? What did a fan return to, quote, repair or teach a friend? Verify the source and distinguish its claim from your reading.
+Find an excellent piece, a polished near neighbor and a very different success. Experience each in its intended conditions. [Trace the difference to its teachers](greatness.md#trace-a-choice-to-its-teachers) and seek a knowledgeable dissent. What did someone painstakingly redo? What did a fan return to, quote, repair or teach a friend? Verify the source and distinguish its claim from your reading.
 
 Locate the smallest choice that explains the difference. Trade it between the works, or try the nearest substitute. If the effect stays, look for a stronger explanation. If the choice fails elsewhere, find the condition it depended on. The best answer may be a deliberate exception.
 
@@ -32,7 +32,7 @@ Choose a critic who could spot the costly mistake. A printer can catch a vanishi
 
 Give them the work and the situation before your rationale. Ask what they saw, heard or tried, where they first had trouble, what they would protect and what would change their mind. In a comparison, match presentation and hide authorship where possible. Check the disputed moment yourself. When evidence is missing, keep it open.
 
-For a reusable standard, give the next reviewer a close pair, the point where the judgment changes, a plausible false positive and a great exception. Make the tradeoff explicit. A beautiful overall score cannot rescue a ticket that sends someone to the wrong station.
+To ask whether the best in a field would sign it, [build that judge](greatness.md#build-the-judge-who-would-send-it-back). For any reusable standard, give the next reviewer a close pair, the point where the judgment changes, a plausible false positive and a great exception. Make the tradeoff explicit. A beautiful overall score cannot rescue a ticket that sends someone to the wrong station.
 
 ## Carry the choice forward
 

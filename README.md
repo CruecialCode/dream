@@ -41,21 +41,22 @@ Dream treats quality and direction as choices you can test, not guesswork:
 
 1. Start with the person on the receiving end and follow them from start to finish, including what goes wrong on a busy day.
 2. Learn how the subject actually works before reaching for inspiration. Keep real constraints and [everything people can already do](skills/dream/references/surface.md). Reopen the rest, including the form.
-3. Study exceptional work up close: why fans care, what makers fought over, and what a critic would send back. When a specific reference matters, use Yoink if available (or study it directly) and preserve the original.
+3. [Decompile greatness](skills/dream/references/greatness.md): trace what masters do back to who taught them, compile the cause into stages a model can run, and build the judge who would send back a fake. When a specific reference matters, use Yoink if available (or study it directly) and preserve the original.
 4. Put an ambitious idea up against the best simple one. If the same idea works unchanged with another name on it, go further.
 5. Take both far enough to experience the difference under the same hard limits, across the [whole experience](skills/dream/references/whole.md) including what someone else has to deliver.
-6. Meet the work without its explanation, and remove the detail you credit to see if it was actually doing the work.
+6. Meet the work without its explanation, take away what is only busy, and remove the detail you credit to see if it was actually doing the work.
 7. If a polished pass still feels wrong, take a [second look](skills/dream/references/second-look.md): find the assumption every option kept and change that first.
 8. Deliver the strongest result in the form asked for, or make the alternatives tangible, make a call, show what tipped it, and give the smallest honest [way to test](skills/dream/references/tools.md) what remains uncertain.
 
 ## skill and references
 
-The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Ten reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
+The main skill lives at [skills/dream/SKILL.md](skills/dream/SKILL.md) and works alone. Eleven reference guides live beside it in `skills/dream/references/` and load automatically when a task calls for them.
 
 | reference | what it covers |
 | --- | --- |
 | [`competition.md`](skills/dream/references/competition.md) | Folding a successful service into a larger product so a regular would switch: start with the rival's strongest design intact, find the behavior that pays for the business, and use the advantage only the host can offer. |
 | [`depth.md`](skills/dream/references/depth.md) | Working through two good ideas that cannot both win. |
+| [`greatness.md`](skills/dream/references/greatness.md) | Tracing masterful work to its causes, compiling them into staged production, directing by taking away, and building a tested judge for that exact field that can reject polished work. |
 | [`judgment.md`](skills/dream/references/judgment.md) | Sorting out whose idea of great applies across taste, expert disagreement, and what a person's yes actually covered. |
 | [`picture-first.md`](skills/dream/references/picture-first.md) | Seeing visual work finished from your own material before building, solving from the picture itself, and stopping when two fresh critics give the same mark. |
 | [`product.md`](skills/dream/references/product.md) | Directing a screen around a real decision someone can make. |

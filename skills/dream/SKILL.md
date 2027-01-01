@@ -1,6 +1,6 @@
 ---
 name: dream
-description: Discover what would make something exceptional and create, improve or judge it. Use to explore an ambition, develop a distinctive direction, understand taste, turn research into original work or compare close alternatives in any field, from a painting to a whole business.
+description: Discover what would make something exceptional and create, improve or judge it. Use to explore an ambition, develop a distinctive direction, understand taste, decompile masterful work, turn research into original work or compare close alternatives in any field, from a painting to a whole business.
 license: MIT
 ---
 
@@ -14,7 +14,7 @@ Start with the person on the receiving end. Picture the best moment, then follow
 
 Before reaching for inspiration, learn how this actually works. Check the original, the people involved, the limits, standing design principles and goals and what goes wrong on a busy day. Who gets left out? What must you protect? Cite only rules that changed a choice. Keep real constraints and [everything people can already do](references/surface.md). Reopen the rest, including the form.
 
-Study exceptional work up close. Find out why its biggest fans care, what its makers fought over and what a discerning critic would send back. Seek an inconvenient account from someone living with the result. Separate their words from your interpretation. For [personal taste](references/judgment.md), a choice between close alternatives tells you more than a list of likes.
+**[Decompile greatness](references/greatness.md) before you make anything.** Study two or three masters and who taught them. Find the cause under the style, compile it into stages and build the judge who would send back a fake. Learn why the biggest fans care. Seek an inconvenient account from someone living with the result. Separate their words from your interpretation. For [personal taste](references/judgment.md), a choice between close alternatives tells you more than a list of likes.
 
 When a specific reference matters, use **Yoink** if available, or study it directly; if it left `handoff.json`, read its principles, goals, probes and open seams. Never blur the observed reference and faithful baseline, the effect and abilities you promised to keep, and Dream choices on a separate copy. Leave the baseline untouched; never grade a Dream departure by likeness to it. For a revision, establish [exactly what the person chose](references/judgment.md#what-did-the-yes-cover).
 
@@ -34,7 +34,7 @@ Take both far enough to experience the difference. [Get the tools you need](refe
 
 For [something people make their own](references/depth.md#what-can-they-keep), give a beginner a whole result worth keeping. Let an expert change one unlikely detail without losing the rest. Try both on the same piece, then find it again in its smallest or most exposed use.
 
-Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? For interactive or expressive work, put real artifacts before a [simulacrum panel](references/simulacrum.md) of conflicting personas—impatient newcomer, daily regular, ambitious maker, detail perfectionist—and let their friction steer the next pass against the project's design principles, goals and empirical checks. If a better answer breaks your test, fix the test.
+Meet the work without its explanation, at the size, speed and cost that matter. Remove the detail you credit. What goes away? What would make the other idea win? [Take away what is only busy](references/greatness.md#direct-by-taking-away), then face a fresh judge. A single fake tell sinks it. If people will use or feel it, let a [simulacrum panel](references/simulacrum.md) steer the next pass against the project's principles, goals and empirical checks. If a better answer breaks your test, fix the test.
 
 When the work will be looked at, [let the picture lead](references/picture-first.md). See it finished, made from your own material, before anyone builds, and ask whether the picture can be the source instead of only the goal. If two fresh critics give the same mark after real work in between, stop polishing: the road is wrong.
 
